@@ -684,5 +684,113 @@
     ],
     "teaser": "/media/episode-05-teaser.mp4",
     "teaserDuration": 52
+  },
+  {
+    "number": 6,
+    "guest": "Srijan Anand",
+    "title": "Electrical engineering. ML. Quant.",
+    "description": "Srijan, an IIT Kanpur electrical engineering graduate and quant analyst at Squarepoint Capital, shares how he moved into coding, ML research and quant. A conversation about DSA, quant interviews, breaking in from outside a top campus, and how quant firms use AI.",
+    "topics": [
+      "Quant",
+      "Machine learning",
+      "Careers"
+    ],
+    "role": "Quant analyst · Squarepoint Capital",
+    "image": "/assets/episode-06-srijan-anand.jpg",
+    "videoId": "ysKihy5KgA0",
+    "duration": "95 min",
+    "status": "Watch now",
+    "chapters": [
+      {
+        "time": "00:00",
+        "seconds": 0,
+        "title": "Highlights and intro"
+      },
+      {
+        "time": "00:42",
+        "seconds": 42,
+        "title": "Meet Srijan Anand"
+      },
+      {
+        "time": "01:35",
+        "seconds": 95,
+        "title": "From electrical engineering to coding and ML"
+      },
+      {
+        "time": "11:44",
+        "seconds": 704,
+        "title": "How Srijan prepared for DSA and coding interviews"
+      },
+      {
+        "time": "17:26",
+        "seconds": 1046,
+        "title": "ML projects, research, and internships"
+      },
+      {
+        "time": "32:01",
+        "seconds": 1921,
+        "title": "Placements outside your degree branch"
+      },
+      {
+        "time": "38:31",
+        "seconds": 2311,
+        "title": "What a quant researcher does"
+      },
+      {
+        "time": "45:48",
+        "seconds": 2748,
+        "title": "Preparing for quant interviews"
+      },
+      {
+        "time": "57:18",
+        "seconds": 3438,
+        "title": "Getting quant interviews from outside a top campus"
+      },
+      {
+        "time": "1:05:55",
+        "seconds": 3955,
+        "title": "How quant firms use AI"
+      },
+      {
+        "time": "1:11:59",
+        "seconds": 4319,
+        "title": "Retail traders, hedge funds, and short selling"
+      },
+      {
+        "time": "1:20:35",
+        "seconds": 4835,
+        "title": "What helped Srijan and what he would change"
+      },
+      {
+        "time": "1:27:38",
+        "seconds": 5258,
+        "title": "Research interests and career goals"
+      },
+      {
+        "time": "1:33:27",
+        "seconds": 5607,
+        "title": "Closing advice for students"
+      }
+    ],
+    "links": [
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/srijananand/"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/srijan050"
+      },
+      {
+        "name": "X",
+        "url": "https://x.com/SrijanAnand10"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://www.instagram.com/srijann.77/"
+      }
+    ],
+    "teaser": "/media/episode-06-teaser.mp4",
+    "teaserDuration": 36
   }
 ]
