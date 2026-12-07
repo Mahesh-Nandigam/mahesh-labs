@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
+import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 import type { Chapter } from "@/lib/episodes";
 import { PlayerIcon } from "./player-icons";
 import { PlaybackSpeed } from "./playback-speed";
@@ -111,6 +111,9 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
   const onTime = useRef(onTimeChange);
   const [isReady, setIsReady] = useState(false);
   const [nativeControls, setNativeControls] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const settingsId = useId();
+  const settingsButton = useRef<HTMLButtonElement>(null);
   const [fullscreen, setFullscreen] = useState(false);
   const [canFullscreen, setCanFullscreen] = useState(false);
   const [message, setMessage] = useState("");
@@ -269,7 +272,7 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
     try {
       if (document.fullscreenElement === shell.current) await document.exitFullscreen();
       else await shell.current?.requestFullscreen();
-    } catch { setMessage("Fullscreen isn’t available in this browser. Try the video’s fullscreen control in YouTube settings."); }
+    } catch { setMessage("Fullscreen isn’t available in this browser. Try the fullscreen button inside the video after showing YouTube controls."); }
   }
 
   function toggleNativeControls() {
@@ -277,11 +280,23 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
       requestedSeconds.current = player.current.getCurrentTime();
       const state = player.current.getPlayerState();
       shouldPlay.current = state === 1 || state === 3;
+      preferences.current = {
+        volume: player.current.getVolume(),
+        muted: player.current.isMuted(),
+        rate: player.current.getPlaybackRate(),
+      };
     }
+    settingsButton.current?.focus();
     setNativeControls((previous) => !previous);
   }
 
   function handleKey(event: KeyboardEvent<HTMLDivElement>) {
+    if (event.key === "Escape" && settingsOpen && event.target instanceof HTMLElement && event.target.closest(".player-settings, .player-settings-panel")) {
+      event.preventDefault();
+      setSettingsOpen(false);
+      settingsButton.current?.focus();
+      return;
+    }
     if (event.target instanceof HTMLElement && event.target.closest("button, input, select, a")) return;
     if (event.altKey || event.ctrlKey || event.metaKey) return;
     switch (event.key.toLowerCase()) {
@@ -295,6 +310,7 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
 
   const chapter = [...chapters].reverse().find((item) => playback.time >= item.seconds);
   const busy = started && !isReady && !message;
+  const watchUrl = `https://www.youtube.com/watch?v=${videoId}&t=${Math.floor(playback.time)}s`;
   const progressStyle = { "--progress": `${playback.duration ? playback.time / playback.duration * 100 : 0}%`, "--buffered": `${playback.buffered * 100}%` } as CSSProperties;
 
   return <div className="youtube-player" ref={shell} role="region" aria-label={title} tabIndex={0} onKeyDown={handleKey}>
@@ -326,12 +342,21 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
             <input type="range" min="0" max="100" step="1" value={playback.muted ? 0 : playback.volume} disabled={!isReady} aria-label="Volume" onChange={(event) => { const volume = Number(event.target.value); player.current?.setVolume(volume); player.current?.unMute(); setPlayback((previous) => ({ ...previous, volume, muted: false })); }} />
           </div>
           <PlaybackSpeed value={playback.rate} rates={playback.rates} disabled={!isReady} onChange={(rate) => player.current?.setPlaybackRate(rate)} />
-          <button className="player-control player-settings" type="button" disabled={!isReady} aria-label={nativeControls ? "Hide YouTube controls" : "Show YouTube controls for captions and quality"} aria-pressed={nativeControls} title="YouTube settings: captions and quality" onClick={toggleNativeControls}><PlayerIcon name="settings" /></button>
+          <button className="player-control player-settings" type="button" ref={settingsButton} aria-label="Captions and quality" aria-expanded={settingsOpen} aria-controls={settingsId} title="Captions and quality" onClick={() => setSettingsOpen((open) => !open)}><PlayerIcon name="settings" /></button>
           {canFullscreen && <button className="player-control" type="button" onClick={toggleFullscreen} aria-label={fullscreen ? "Exit fullscreen" : "Enter fullscreen"} title={fullscreen ? "Exit fullscreen" : "Fullscreen"}><PlayerIcon name={fullscreen ? "minimize" : "fullscreen"} /></button>}
         </div>
       </div>
+      <div className="player-settings-panel" id={settingsId} hidden={!settingsOpen}>
+        <p aria-live="polite">{nativeControls
+          ? "Use CC for captions or the gear inside the video for quality. If those controls are hidden, press Play."
+          : "Show YouTube controls to change captions and video quality."}</p>
+        <button type="button" onClick={toggleNativeControls} disabled={started && !isReady}>
+          {nativeControls ? "Hide YouTube controls" : "Show YouTube controls"}
+        </button>
+        <a href={watchUrl} target="_blank" rel="noopener noreferrer">Open on YouTube at this time</a>
+      </div>
       <p className="sr-only" role="status">{busy ? "Loading video" : ""}</p>
-      {message && <p className="player-message" role="status">{message} <a href={`https://www.youtube.com/watch?v=${videoId}`} target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>}
+      {message && <p className="player-message" role="status">{message} <a href={watchUrl} target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>}
     </div>
   </div>;
 }
