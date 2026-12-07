@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 import type { Chapter } from "@/lib/episodes";
 import { PlayerIcon } from "./player-icons";
 import { PlaybackSpeed } from "./playback-speed";
@@ -106,14 +106,9 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
   const ready = useRef(false);
   const nativeFallback = useRef(false);
   const requestedSeconds = useRef(seconds);
-  const shouldPlay = useRef(true);
   const preferences = useRef({ volume: 100, muted: false, rate: 1 });
   const onTime = useRef(onTimeChange);
   const [isReady, setIsReady] = useState(false);
-  const [nativeControls, setNativeControls] = useState(false);
-  const [settingsOpen, setSettingsOpen] = useState(false);
-  const settingsId = useId();
-  const settingsButton = useRef<HTMLButtonElement>(null);
   const [fullscreen, setFullscreen] = useState(false);
   const [canFullscreen, setCanFullscreen] = useState(false);
   const [message, setMessage] = useState("");
@@ -142,7 +137,7 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
 
     function makeFrame(useNativeControls: boolean) {
       const frame = document.createElement("iframe");
-      const params = new URLSearchParams({ autoplay: shouldPlay.current ? "1" : "0", controls: useNativeControls ? "1" : "0", rel: "0", playsinline: "1", enablejsapi: "1", origin: window.location.origin, start: String(Math.floor(requestedSeconds.current)) });
+      const params = new URLSearchParams({ autoplay: "1", controls: useNativeControls ? "1" : "0", rel: "0", playsinline: "1", enablejsapi: "1", origin: window.location.origin, start: String(Math.floor(requestedSeconds.current)) });
       frame.src = `https://www.youtube-nocookie.com/embed/${videoId}?${params}`;
       frame.title = title;
       frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
@@ -179,7 +174,7 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
       onTime.current(time);
     }
 
-    const frame = makeFrame(nativeControls);
+    const frame = makeFrame(false);
     iframe.current = frame;
     host.current?.replaceChildren(frame);
     readyTimeout = setTimeout(() => fallback("Use the video’s controls while the custom player is unavailable."), 18000);
@@ -197,8 +192,7 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
           else target.unMute();
           target.setPlaybackRate(preferences.current.rate);
           target.seekTo(requestedSeconds.current, true);
-          if (shouldPlay.current) target.playVideo();
-          else target.pauseVideo();
+          target.playVideo();
           sync(target);
           timer = setInterval(() => sync(target), 250);
         },
@@ -225,11 +219,10 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
       host.current?.replaceChildren();
       iframe.current = null;
     };
-  }, [videoId, title, started, nativeControls]);
+  }, [videoId, title, started]);
 
   useEffect(() => {
     requestedSeconds.current = seconds;
-    shouldPlay.current = true;
     if (ready.current && player.current) {
       player.current.seekTo(seconds, true);
       player.current.playVideo();
@@ -272,31 +265,10 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
     try {
       if (document.fullscreenElement === shell.current) await document.exitFullscreen();
       else await shell.current?.requestFullscreen();
-    } catch { setMessage("Fullscreen isn’t available in this browser. Try the fullscreen button inside the video after showing YouTube controls."); }
-  }
-
-  function toggleNativeControls() {
-    if (player.current && ready.current) {
-      requestedSeconds.current = player.current.getCurrentTime();
-      const state = player.current.getPlayerState();
-      shouldPlay.current = state === 1 || state === 3;
-      preferences.current = {
-        volume: player.current.getVolume(),
-        muted: player.current.isMuted(),
-        rate: player.current.getPlaybackRate(),
-      };
-    }
-    settingsButton.current?.focus();
-    setNativeControls((previous) => !previous);
+    } catch { setMessage("Fullscreen isn’t available in this browser."); }
   }
 
   function handleKey(event: KeyboardEvent<HTMLDivElement>) {
-    if (event.key === "Escape" && settingsOpen && event.target instanceof HTMLElement && event.target.closest(".player-settings, .player-settings-panel")) {
-      event.preventDefault();
-      setSettingsOpen(false);
-      settingsButton.current?.focus();
-      return;
-    }
     if (event.target instanceof HTMLElement && event.target.closest("button, input, select, a")) return;
     if (event.altKey || event.ctrlKey || event.metaKey) return;
     switch (event.key.toLowerCase()) {
@@ -342,18 +314,8 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
             <input type="range" min="0" max="100" step="1" value={playback.muted ? 0 : playback.volume} disabled={!isReady} aria-label="Volume" onChange={(event) => { const volume = Number(event.target.value); player.current?.setVolume(volume); player.current?.unMute(); setPlayback((previous) => ({ ...previous, volume, muted: false })); }} />
           </div>
           <PlaybackSpeed value={playback.rate} rates={playback.rates} disabled={!isReady} onChange={(rate) => player.current?.setPlaybackRate(rate)} />
-          <button className="player-control player-settings" type="button" ref={settingsButton} aria-label="Captions and quality" aria-expanded={settingsOpen} aria-controls={settingsId} title="Captions and quality" onClick={() => setSettingsOpen((open) => !open)}><PlayerIcon name="settings" /></button>
           {canFullscreen && <button className="player-control" type="button" onClick={toggleFullscreen} aria-label={fullscreen ? "Exit fullscreen" : "Enter fullscreen"} title={fullscreen ? "Exit fullscreen" : "Fullscreen"}><PlayerIcon name={fullscreen ? "minimize" : "fullscreen"} /></button>}
         </div>
-      </div>
-      <div className="player-settings-panel" id={settingsId} hidden={!settingsOpen}>
-        <p aria-live="polite">{nativeControls
-          ? "Use CC for captions or the gear inside the video for quality. If those controls are hidden, press Play."
-          : "Show YouTube controls to change captions and video quality."}</p>
-        <button type="button" onClick={toggleNativeControls} disabled={started && !isReady}>
-          {nativeControls ? "Hide YouTube controls" : "Show YouTube controls"}
-        </button>
-        <a href={watchUrl} target="_blank" rel="noopener noreferrer">Open on YouTube at this time</a>
       </div>
       <p className="sr-only" role="status">{busy ? "Loading video" : ""}</p>
       {message && <p className="player-message" role="status">{message} <a href={watchUrl} target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>}
