@@ -16,10 +16,11 @@ export function BlogArticle({
   const date = post.publishedAt ? new Date(post.publishedAt) : null;
   return (
     <main id="main" className="blog-article wrap">
-      <Link className="text-link" href={editorHref || "/blog/"}>
-        {editorHref ? "Back to editor" : "The MaheshLabs blog"}
-      </Link>
       <header className="blog-article-heading">
+        <Link className="blog-back-link" href={editorHref || "/blog/"}>
+          <span aria-hidden="true">←</span>
+          {editorHref ? "Back to editor" : "Back to blog"}
+        </Link>
         <div className="blog-tags">
           {post.tags.map((tag) => (
             <Link href={`/blog/?${new URLSearchParams({ tag })}`} key={tag}>
