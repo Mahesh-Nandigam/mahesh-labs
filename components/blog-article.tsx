@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { tableOfContents, type BlogPost } from "@/lib/blog";
 import { creators } from "@/lib/creators";
+import { BlogContents } from "@/components/blog-contents";
 import { BlogMarkdown } from "@/components/blog-markdown";
 
 export function BlogArticle({
@@ -79,22 +80,7 @@ export function BlogArticle({
             <Link href="/#newsletter">Join the MaheshLabs newsletter</Link>
           </div>
         </article>
-        {contents.length > 0 && (
-          <aside className="blog-toc">
-            <p>IN THIS ARTICLE</p>
-            <nav aria-label="Table of contents">
-              {contents.map((item) => (
-                <a
-                  key={item.id}
-                  className={item.level === 3 ? "nested" : ""}
-                  href={`#${item.id}`}
-                >
-                  {item.title}
-                </a>
-              ))}
-            </nav>
-          </aside>
-        )}
+        {contents.length > 0 && <BlogContents contents={contents} />}
       </div>
     </main>
   );
