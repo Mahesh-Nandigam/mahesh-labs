@@ -319,6 +319,19 @@ try {
   assert.equal(postResponse.status, 201);
   postId = (await postResponse.json()).id;
   assert.equal((await request(`/blog/${postSlug}/`)).status, 404);
+  const previewPath = `/admin/blog/${postId}/preview/`;
+  const anonymousPreview = await request(previewPath, "GET", undefined, false);
+  assert.equal(anonymousPreview.status, 307);
+  assert.match(anonymousPreview.headers.get("location") || "", /\/admin\/sign-in\/$/);
+  assert.ok(!(await anonymousPreview.text()).includes(marker));
+  const draftPreview = await request(previewPath);
+  assert.equal(draftPreview.status, 200);
+  assert.match(draftPreview.headers.get("cache-control") || "", /no-store/);
+  const draftHtml = await draftPreview.text();
+  assert.ok(draftHtml.includes(marker));
+  assert.ok(draftHtml.includes("Draft preview"));
+  assert.ok(draftHtml.includes('id="first-section"'));
+  assert.ok(!draftHtml.includes("<script>alert(1)</script>"));
   const postRevision = (
     await pool.query(
       "SELECT updated_at::text AS revision FROM studio_posts WHERE id=$1",
@@ -338,7 +351,7 @@ try {
   assert.ok(articleHtml.includes('id="first-section-1"'));
   assert.ok(!articleHtml.includes("<script>alert(1)</script>"));
   assert.ok((await (await request("/blog/")).text()).includes(marker));
-  pass("Blog draft privacy, publishing, safe Markdown, and table of contents");
+  pass("Blog draft preview privacy, publishing, safe Markdown, and table of contents");
   const ip = "rate-" + randomUUID();
   for (let i = 0; i < 5; i++)
     assert.equal(

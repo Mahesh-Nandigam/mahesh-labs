@@ -104,6 +104,16 @@ export function BlogEditor({
           </p>
         </div>
         <div className="studio-form-actions">
+          {id && !published && (
+            <Link
+              className="studio-button secondary"
+              href={`/admin/blog/${id}/preview/`}
+              target="_blank"
+              rel="noopener"
+            >
+              Preview saved article
+            </Link>
+          )}
           {id && published && (
             <Link
               className="studio-button secondary"
