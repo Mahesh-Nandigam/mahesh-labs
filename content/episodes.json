@@ -792,5 +792,42 @@
     ],
     "teaser": "/media/episode-06-teaser.mp4",
     "teaserDuration": 36
+  },
+  {
+    "number": 8,
+    "guest": "Chaitany Patel",
+    "title": "He almost skipped GSoC. What changed his mind?",
+    "description": "Chaitany Patel had no plans to apply for Google Summer of Code until his mentor encouraged him to try. He shares how his public pull requests helped maintainers trust him with a GSoC 2026 project in his final year of college.",
+    "topics": [
+      "GSoC",
+      "Open source",
+      "Careers"
+    ],
+    "role": "GSoC 2026 · German Center for Open Source AI",
+    "image": "/assets/episode-08-chaitany-patel.jpg",
+    "videoId": null,
+    "duration": "54 min",
+    "status": "Episode preview",
+    "chapters": [],
+    "links": [
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/chaitany-patel/"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/patelchaitany"
+      },
+      {
+        "name": "X",
+        "url": "https://x.com/Chintu5251"
+      },
+      {
+        "name": "Website",
+        "url": "https://chaitany.vercel.app/"
+      }
+    ],
+    "teaser": "/media/episode-08-teaser.mp4",
+    "teaserDuration": 55
   }
 ]
