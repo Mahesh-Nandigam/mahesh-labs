@@ -1,5 +1,5 @@
 "use client";
-import Image from "next/image";
+import { newsletterTemplate } from "@/lib/newsletter-template";
 import { useState } from "react";
 import { StudioLink as Link } from "@/components/admin/studio-link";
 import { useRouter } from "next/navigation";
@@ -164,39 +164,19 @@ export function NewsletterEditor({ initial, episodes = [], delivery }: { initial
             <strong>{draft.subject || "Your email subject"}</strong>
             <small>{draft.preheader || "Preview text appears here"}</small>
           </div>
-          <article className="studio-email-paper">
-            <div className="studio-email-wordmark">
-              <Image src="/assets/logo.svg" width={230} height={52} alt="Mahesh Labs" />
-              <span>FOR CURIOUS MINDS</span>
-            </div>
-            <h2>{draft.subject || "Something worth opening."}</h2>
-            {draft.body ? (
-              draft.body
-                .split(/\n\s*\n/)
-                .map((paragraph, i) => <p key={i}>{paragraph}</p>)
-            ) : (
-              <p className="studio-muted">
-                Your letter will take shape here as you write.
-              </p>
-            )}
-            {/^https?:\/\//.test(draft.earlyAccessUrl) && (
-              <a
-                className="studio-button"
-                href={draft.earlyAccessUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Watch early
-              </a>
-            )}
-            {draft.earlyAccessEpisode && <p className="studio-help">A personal “Watch early” button will open episode {draft.earlyAccessEpisode}.</p>}
-            <footer>
-              You’re receiving this because you signed up for MaheshLabs
-              updates.
-              <br />
-              Every delivered email includes an unsubscribe link.
-            </footer>
-          </article>
+          <iframe
+            className="studio-email-paper"
+            title="Newsletter preview"
+            sandbox=""
+            srcDoc={newsletterTemplate({
+              ...draft,
+              subject: draft.subject || "Something worth opening.",
+              body: draft.body || "Your letter will take shape here as you write.",
+            }, {
+              preview: true,
+              watchUrl: draft.earlyAccessEpisode ? `https://maheshlabs.io/episodes/${draft.earlyAccessEpisode}/` : undefined,
+            }).html}
+          />
           <p className="studio-help">
             Send a test to check the final email in your inbox.
           </p>

@@ -86,6 +86,14 @@ try {
   cookie = "";
   pass("Public data omits private playback; reader access is scoped to one episode and rechecks subscription");
   const rendered = templates.newsletterTemplate(draft, { watchUrl: "https://example.com/watch?a=1&b=2", unsubscribeUrl: "https://example.com/unsubscribe" });
+  assert.ok(rendered.html.includes('src="https://example.com/assets/newsletter-logo.png"'));
+  assert.ok(rendered.html.includes('alt="Mahesh Labs"'));
+  assert.ok(rendered.html.includes("Watch episode 90 early"));
+  assert.ok(rendered.html.includes('href="https://example.com/unsubscribe"'));
+  const testMail = templates.newsletterTemplate({ ...draft, earlyAccessEpisode: null }, { test: true });
+  assert.equal(testMail.subject, "[Test] A day early");
+  assert.ok(!testMail.html.includes("Watch early"));
+  assert.ok(testMail.html.includes("Test email"));
   assert.ok(rendered.html.includes("&lt;script&gt;"));
   assert.ok(!rendered.html.includes("<script>"));
   assert.ok(rendered.html.includes("a=1&amp;b=2"));
