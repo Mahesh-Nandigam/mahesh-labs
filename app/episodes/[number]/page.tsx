@@ -43,7 +43,7 @@ export default async function EpisodePage({ params }: Props) {
       <article className="episode-page-content">
         {unlocked && <p className="preview-note" role="status">Subscriber early access · available to everyone on {new Date(episode.publicReleaseAt!).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" })} IST.</p>}
         {!episode.videoId && episode.publicReleaseAt && <p className="preview-note">The full episode arrives on {new Date(episode.publicReleaseAt).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" })} IST. Subscribers can watch one day early using their email link.</p>}
-        <EpisodePlayer key={episode.number} episode={episode} />
+        <EpisodePlayer key={episode.number} episode={episode} embeddedOnly={!!unlocked} />
         {!episode.videoId && episode.publicReleaseAt && Date.now() >= releaseTime(episode) - earlyAccessWindow && Date.now() < releaseTime(episode) && <EarlyAccessForm episode={episode.number} />}
         <div className="dialog-body">
           <p className="eyebrow">
@@ -60,7 +60,7 @@ export default async function EpisodePage({ params }: Props) {
                 : "This conversation is in the works. Subscribe to catch it when it goes live."}
             </p>
           )}
-          <EpisodeActions episode={episode} />
+          <EpisodeActions embeddedOnly={!!unlocked} episode={episode} />
           <div className="episode-guest-profile">
             <aside>
               <h2>Meet {episode.guest}</h2>

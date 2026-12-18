@@ -87,7 +87,8 @@ function formatTime(seconds: number) {
   return minutes >= 60 ? `${Math.floor(minutes / 60)}:${String(minutes % 60).padStart(2, "0")}:${remainder}` : `${minutes}:${remainder}`;
 }
 
-export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters, started, onStart, seconds, seekRequest, onTimeChange }: {
+export function YouTubePlayer({ embeddedOnly = false, videoId, title, poster, durationLabel, chapters, started, onStart, seconds, seekRequest, onTimeChange }: {
+  embeddedOnly?: boolean;
   videoId: string;
   title: string;
   poster: string;
@@ -204,7 +205,7 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
         },
         onPlaybackRateChange: ({ target }) => { if (ready.current) sync(target); },
         onAutoplayBlocked: () => { if (!cancelled) setMessage("Press play to continue."); },
-        onError: () => fallback("Having trouble playing? Try the video’s controls or watch on YouTube."),
+        onError: () => fallback("Having trouble playing? Try the video’s controls."),
       } });
       player.current = instance;
     }).catch(() => fallback("Use the video’s controls while the custom player is unavailable."));
@@ -318,7 +319,7 @@ export function YouTubePlayer({ videoId, title, poster, durationLabel, chapters,
         </div>
       </div>
       <p className="sr-only" role="status">{busy ? "Loading video" : ""}</p>
-      {message && <p className="player-message" role="status">{message} <a href={watchUrl} target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>}
+      {message && <p className="player-message" role="status">{message} {!embeddedOnly && <a href={watchUrl} target="_blank" rel="noopener noreferrer">Watch on YouTube</a>}</p>}
     </div>
   </div>;
 }

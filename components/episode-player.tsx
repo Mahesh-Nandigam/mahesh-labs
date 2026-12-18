@@ -6,7 +6,7 @@ import { episodePath, subscribeUrl, videoUrl, type Episode } from "@/lib/episode
 import { PlayIcon } from "./icons";
 import { YouTubePlayer } from "./youtube-player";
 
-export function EpisodePlayer({ episode }: { episode: Episode }) {
+export function EpisodePlayer({ episode, embeddedOnly = false }: { episode: Episode; embeddedOnly?: boolean }) {
   const [playing, setPlaying] = useState(false);
   const [seconds, setSeconds] = useState(0);
   const [seekRequest, setSeekRequest] = useState(0);
@@ -41,7 +41,7 @@ export function EpisodePlayer({ episode }: { episode: Episode }) {
   return <div className={`episode-watch${episode.chapters.length ? " has-chapters" : ""}`}>
     <div className="episode-media">
     {episode.videoId ? (
-      <YouTubePlayer videoId={episode.videoId} title={`${episode.guest || `Episode ${episode.number}`} on MaheshLabs`} poster={episode.image} durationLabel={episode.duration} chapters={episode.chapters} started={playing} onStart={() => setPlaying(true)} seconds={seconds} seekRequest={seekRequest} onTimeChange={updateChapter} />
+      <YouTubePlayer embeddedOnly={embeddedOnly} videoId={episode.videoId} title={`${episode.guest || `Episode ${episode.number}`} on MaheshLabs`} poster={episode.image} durationLabel={episode.duration} chapters={episode.chapters} started={playing} onStart={() => setPlaying(true)} seconds={seconds} seekRequest={seekRequest} onTimeChange={updateChapter} />
     ) : <div className="dialog-media">{playing && episode.teaser ? (
       <video className="episode-teaser" controls autoPlay playsInline preload="metadata" poster={episode.image} aria-label={`Episode ${episode.number} teaser with ${episode.guest}`}>
         <source src={episode.teaser} type="video/mp4" />
@@ -76,7 +76,7 @@ export function EpisodePlayer({ episode }: { episode: Episode }) {
   </div>;
 }
 
-export function EpisodeActions({ episode }: { episode: Episode }) {
+export function EpisodeActions({ episode, embeddedOnly = false }: { episode: Episode; embeddedOnly?: boolean }) {
   const [copied, setCopied] = useState(false);
   const [fallbackUrl, setFallbackUrl] = useState("");
   const fallback = useRef<HTMLInputElement>(null);
@@ -93,7 +93,7 @@ export function EpisodeActions({ episode }: { episode: Episode }) {
 
   return <>
     <div className="dialog-actions">
-      <a className="button button-blue" href={videoUrl(episode) || subscribeUrl} target="_blank" rel="noopener noreferrer">{episode.videoId ? "Watch on YouTube" : "Subscribe on YouTube"}</a>
+      {!embeddedOnly && <a className="button button-blue" href={videoUrl(episode) || subscribeUrl} target="_blank" rel="noopener noreferrer">{episode.videoId ? "Watch on YouTube" : "Subscribe on YouTube"}</a>}
       {episode.videoId && <button className="button button-outline" type="button" onClick={share}>{copied ? "Link copied" : "Copy episode link"}</button>}
     </div>
     {episode.videoId && <span className="sr-only" role="status">{copied ? "Episode link copied." : ""}</span>}
