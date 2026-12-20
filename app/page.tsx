@@ -5,6 +5,7 @@ import {
   OurTeam,
   Connect,
 } from "@/components/home-sections";
+import { GsocBanner } from "@/components/gsoc-banner";
 import { EpisodeArchive } from "@/components/episode-archive";
 import { ChapterSearch } from "@/components/chapter-search";
 import { LegacyEpisodeLinks } from "@/components/legacy-episode-links";
@@ -27,6 +28,7 @@ export default async function HomePage() {
     <main id="main">
       <Hero episodes={episodes} content={content} />
       <TopicRibbon />
+      <GsocBanner />
       <EpisodeArchive episodes={episodes} preview />
       <OurStory content={content} />
       <ChapterSearch episodes={episodes} />

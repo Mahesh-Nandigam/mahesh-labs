@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { subscribeUrl } from "@/lib/episodes";
-import { GsocTitle } from "./gsoc-title";
+import { GsocSun, GsocTitle } from "./gsoc-title";
 import styles from "./gsoc-navigation.module.css";
 
 export function Header() {
@@ -114,26 +114,7 @@ export function Header() {
             aria-current={currentSection("/gsoc/2027")}
             onNavigate={() => navigateTo()}
           >
-            <svg
-              className={styles.sun}
-              aria-hidden="true"
-              viewBox="0 0 200 200"
-              width="22"
-              height="22"
-            >
-              <path
-                className={styles.rays}
-                fill="#f9ac00"
-                d="M100 0 129 29H171V71L200 100 171 129V171H129L100 200 71 171H29V129L0 100 29 71V29H71Z"
-              />
-              <circle cx="100" cy="100" r="57.5" fill="#e37402" />
-              <path
-                d="m83 83-15 16 15 16m34-32 15 16-15 16m-8-42-15 53"
-                fill="none"
-                stroke="white"
-                strokeWidth="8.5"
-              />
-            </svg>
+            <GsocSun />
             <GsocTitle />
           </Link>
           <Link

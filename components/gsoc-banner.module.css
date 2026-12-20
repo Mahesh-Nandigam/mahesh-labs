@@ -1,0 +1,121 @@
+.banner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(20px, 2.5vw, 40px);
+  margin-top: clamp(28px, 3vw, 44px);
+  padding: 20px clamp(24px, 3vw, 48px) 20px clamp(20px, 2vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fcfaf4;
+}
+
+.banner + :global(.episodes-section) {
+  padding-top: clamp(40px, 4vw, 60px);
+}
+
+.art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(108px, 11vw, 152px);
+  aspect-ratio: 152 / 104;
+  font-size: clamp(40px, 3.65vw, 50px);
+}
+.trail {
+  position: absolute;
+  width: 100%;
+}
+.art svg:last-child {
+  margin: 0;
+  position: relative;
+}
+.copy h2 {
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 1.12;
+  letter-spacing: -0.05em;
+}
+.copy em {
+  color: var(--blue);
+  letter-spacing: -0.035em;
+  font-size: 1.07em;
+  white-space: nowrap;
+}
+.copy p {
+  margin-top: 7px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #525751;
+  text-wrap: pretty;
+}
+.action {
+  display: inline-flex;
+  justify-self: start;
+  align-items: center;
+  gap: 12px;
+  background: var(--blue);
+  color: white;
+  padding: 12px 21px;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.banner:is(:hover, :focus-visible) .action {
+  background: #1549b4;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .action svg {
+    transition: transform 200ms ease;
+  }
+  .banner:is(:hover, :focus-visible) .action svg {
+    transform: translateX(3px);
+  }
+}
+@media (max-width: 900px) {
+  .banner {
+    grid-template-columns: auto 1fr;
+    gap: 10px 20px;
+  }
+  .art {
+    grid-row: span 2;
+  }
+  .action {
+    color: var(--blue);
+    padding: 0;
+    gap: 7px;
+  }
+  .action,
+  .banner:is(:hover, :focus-visible) .action {
+    background: transparent;
+  }
+}
+@media (max-width: 600px) {
+  .banner {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 20px;
+  }
+  .art {
+    grid-column: 2;
+    grid-row: 1;
+    width: 78px;
+    font-size: 30px;
+  }
+  .copy {
+    display: contents;
+  }
+  .copy h2 {
+    grid-area: 1 / 1;
+  }
+  .copy em {
+    display: block;
+  }
+  .copy p,
+  .action {
+    grid-column: 1 / -1;
+  }
+  .copy p {
+    font-size: 14px;
+    margin: 0;
+  }
+}
