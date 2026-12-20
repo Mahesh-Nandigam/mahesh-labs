@@ -8,7 +8,8 @@
     ],
     "url": "https://github.com/AFLplusplus/Website/tree/main/docs",
     "repo": "AFLplusplus/Website",
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "AerospaceResearch.net": {
     "kind": "local",
@@ -17,7 +18,8 @@
       "Try AerospaceResearch’s VisMa mathematics project in a fresh Python 3 environment. Run `pip3 install visualmath`, then `visma` to start the shell.",
       "Enter `simplify(2 + x + 11)`. Check that the output combines the two constants into 13 and retains x."
     ],
-    "repo": "aerospaceresearch/visma"
+    "repo": "aerospaceresearch/visma",
+    "legacy": true
   },
   "Android Graphics Tools Team": {
     "kind": "local",
@@ -28,7 +30,8 @@
       "Click Get Started and check that the launch screen opens. Stop here for a desktop-only check. Recording requires a compatible Android device."
     ],
     "url": "https://developer.android.com/agi/start",
-    "repo": "google/agi"
+    "repo": "google/agi",
+    "legacy": true
   },
   "AsyncAPI": {
     "kind": "local",
@@ -237,7 +240,8 @@
     ],
     "url": "https://github.com/ganeti/docs",
     "repo": "ganeti/docs",
-    "target": "Documentation"
+    "target": "Documentation",
+    "legacy": true
   },
   "Gentoo Foundation": {
     "kind": "local",
@@ -356,7 +360,8 @@
       "In a project-specific Ruby environment run `gem install jekyll jekyll-theme-slate` for the site generator and its configured theme or plugin. Run `jekyll serve` and open the local address it prints.",
       "Check the project title and a heading in `index.md` against the preview. This is the collaboration’s program page."
     ],
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "MapAction": {
     "kind": "local",
@@ -365,7 +370,8 @@
       "Choose MapAction’s mapactionpy_controller project. In a fresh Python environment run `python -m pip install mapactionpy_controller`.",
       "Run `mapchef --help` and check that it lists the available commands. This check needs no event records or field data."
     ],
-    "repo": "mapaction/mapactionpy_controller"
+    "repo": "mapaction/mapactionpy_controller",
+    "legacy": true
   },
   "Media Cloud": {
     "kind": "local",
@@ -423,7 +429,8 @@
       "Run `bundle update` in the checkout followed by `bundle exec jekyll serve`. Check that the welcome page in the local preview includes the community discussion links."
     ],
     "repo": "open2c/open2c.github.io",
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "Open Ephys": {
     "kind": "local",
@@ -493,7 +500,8 @@
       "Choose the standalone P2PSP simulator. Clone its repository and install the requirements.txt packages plus colorama in an isolated Python 3 environment. The sample script imports colorama separately.",
       "Open the src directory and run `python3 simulator.py run --number_of_rounds 50`. Check that the simulation reports activity and completes the specified rounds."
     ],
-    "repo": "P2PSP/simulator"
+    "repo": "P2PSP/simulator",
+    "legacy": true
   },
   "Peragro": {
     "kind": "local",
@@ -678,7 +686,8 @@
     ],
     "url": "https://github.com/ucscXena/ucscxena.github.io",
     "repo": "ucscXena/ucscxena.github.io",
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "Wayland": {
     "kind": "local",
@@ -732,7 +741,8 @@
       "Use a disposable Python virtual environment for the older coala 0.11 documentation. Run `pip3 install coala-bears` to install the analyzer and its checks.",
       "Run `coala --help` and look for file and bear options. If dependencies fail to resolve, check the guide’s compatibility notes before changing your Python environment."
     ],
-    "repo": "coala/coala"
+    "repo": "coala/coala",
+    "legacy": true
   },
   "freifunk": {
     "kind": "local",
@@ -762,7 +772,8 @@
       "Choose FLINT.Example and install Docker. In the example repository root, use the guide’s Docker build command to create the local image.",
       "Run the point example with the command for your operating system and the included Run_Env folder. Check for an on-screen result and CSV files in Run_Env."
     ],
-    "repo": "moja-global/FLINT.Example"
+    "repo": "moja-global/FLINT.Example",
+    "legacy": true
   },
   "phpMyAdmin": {
     "kind": "local",
@@ -863,7 +874,8 @@
       "Start a private preview with `python3 -m http.server 8000 --bind 127.0.0.1`. Visit `127.0.0.1:8000` in your browser. Stop the server with Ctrl+C when finished.",
       "Open the C3G Learning Resources homepage and follow its FAQ. Compare a heading with the copy in `faq.html`."
     ],
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "Celluloid": {
     "kind": "local",
@@ -933,7 +945,8 @@
     ],
     "url": "https://github.com/deepchem/deepchem.github.io",
     "repo": "deepchem/deepchem.github.io",
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "Digital Impact Alliance (DIAL) at UN Foundation": {
     "kind": "local",
@@ -1064,7 +1077,8 @@
       "Open the local address printed by Vite. Check for the `WebIME embed preview` page title."
     ],
     "url": "https://github.com/varnamproject/webIME/blob/HEAD/README.md",
-    "repo": "varnamproject/webIME"
+    "repo": "varnamproject/webIME",
+    "legacy": true
   },
   "InterMine": {
     "kind": "local",
@@ -1074,7 +1088,8 @@
       "Start the Docusaurus preview with `yarn start`. Choose a page from the sidebar and check that the Markdown headings appear in the same order in your browser."
     ],
     "repo": "intermine/im-docs",
-    "target": "Documentation"
+    "target": "Documentation",
+    "legacy": true
   },
   "JSK Robotics Laboratory / The University of Tokyo": {
     "kind": "local",
@@ -1143,7 +1158,8 @@
       "Check for `build/index.html` and the compiled assets. This checks the frontend build only. The live map and submissions need separate service accounts."
     ],
     "url": "https://github.com/monum/crowdsourced-map/blob/HEAD/README.md",
-    "repo": "monum/crowdsourced-map"
+    "repo": "monum/crowdsourced-map",
+    "legacy": true
   },
   "MediaPipe": {
     "kind": "local",
@@ -1278,7 +1294,8 @@
       "Run `docker build --no-cache -t tiago_tutorials_docker .` in the `tiago_tutorials` directory.",
       "Check for `tiago_tutorials_docker` in your local image list. This image is for tutorials only."
     ],
-    "repo": "pal-robotics/tiago_tutorials"
+    "repo": "pal-robotics/tiago_tutorials",
+    "legacy": true
   },
   "Physical Web Project": {
     "kind": "local",
@@ -1310,7 +1327,8 @@
       "Open `127.0.0.1:8080/examples/index.html`. Drag a marker on the example image and check that the image changes shape."
     ],
     "url": "https://github.com/publiclab/Leaflet.DistortableImage",
-    "repo": "publiclab/Leaflet.DistortableImage"
+    "repo": "publiclab/Leaflet.DistortableImage",
+    "legacy": true
   },
   "Quill.org": {
     "kind": "local",
@@ -1319,7 +1337,8 @@
       "Run `node` to open the JavaScript prompt. Enter `require(\"quill-string-normalizer\").stringNormalize(\"“Hello”\")` and check that the curly quotation marks become straight ones."
     ],
     "url": "https://github.com/empirical-org/quill-string-normalizer",
-    "repo": "empirical-org/quill-string-normalizer"
+    "repo": "empirical-org/quill-string-normalizer",
+    "legacy": true
   },
   "React Native Elements": {
     "kind": "local",
@@ -1411,7 +1430,8 @@
       "Create a local `.env` from `.env.template` and follow the guide’s test configuration instructions.",
       "Run `python -m unittest discover tests` and check the number of tests and failures."
     ],
-    "repo": "anitab-org/mentorship-backend"
+    "repo": "anitab-org/mentorship-backend",
+    "legacy": true
   },
   "The FreeBSD Project": {
     "kind": "local",
@@ -1453,7 +1473,8 @@
     ],
     "url": "https://github.com/tungstenfabric/docs",
     "repo": "tungstenfabric/docs",
-    "target": "Documentation"
+    "target": "Documentation",
+    "legacy": true
   },
   "Unicode, Inc.": {
     "kind": "local",
@@ -1612,7 +1633,8 @@
       "Install Rust with Cargo and clone `apertus-open-source-cinema/axiom-recorder`.",
       "From the repository root run `cargo build --release --all`. Try `target/release/cli from-cli --help` and check for the pipeline arguments before using any camera hardware."
     ],
-    "repo": "apertus-open-source-cinema/axiom-recorder"
+    "repo": "apertus-open-source-cinema/axiom-recorder",
+    "legacy": true
   },
   "Berkman Klein Center for Internet and Society": {
     "kind": "local",
@@ -1705,7 +1727,8 @@
     ],
     "url": "https://github.com/HelikarLab/ccNetViz-logo",
     "repo": "HelikarLab/ccNetViz-logo",
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "Creative Commons": {
     "kind": "local",
@@ -1763,7 +1786,8 @@
       "Use the Eta source guide for your operating system. Install Stack and a Java development kit, and check that `javac` and `java` are available.",
       "Clone the project with submodules and follow the platform installation steps. Check `eta --version` and `etlas --version` in a new terminal."
     ],
-    "repo": "typelead/eta"
+    "repo": "typelead/eta",
+    "legacy": true
   },
   "FRRouting": {
     "kind": "local",
@@ -1874,7 +1898,8 @@
       "Open a terminal in the project root and run `docker-compose up`.",
       "After startup, visit `localhost:8082/ui/index.php` and check that the visualization interface loads."
     ],
-    "repo": "softvis-research/Getaviz"
+    "repo": "softvis-research/Getaviz",
+    "legacy": true
   },
   "Internet Health Report": {
     "kind": "local",
@@ -1917,7 +1942,8 @@
       "For content work, install Hugo and clone the LEAP website. You only need Node.js and npm if you plan to change styles or scripts.",
       "In the site folder, run `hugo server` and open `localhost:1313`. Find one page heading in the source and check that a local text edit appears in the preview."
     ],
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "Liquid Galaxy project": {
     "kind": "local",
@@ -1927,7 +1953,8 @@
       "Follow the README’s Maps SDK instructions for your own local API key. Keep it out of commits. Run `flutter pub get` and `flutter doctor`.",
       "With the emulator running, use `flutter run` and check that the controller opens on the tablet."
     ],
-    "repo": "LiquidGalaxyLAB/Super-Liquid-Galaxy-Controller"
+    "repo": "LiquidGalaxyLAB/Super-Liquid-Galaxy-Controller",
+    "legacy": true
   },
   "MZmine": {
     "kind": "local",
@@ -1980,7 +2007,8 @@
       "To preview the project website, install Ruby and Bundler. Clone `OWASP/www-project-modsecurity` and open the folder containing its GitHub Pages Gemfile.",
       "Run `bundle install`, then `bundle exec jekyll serve`. Open the local URL and compare the page title with `index.md`. Check the linked site’s shared theme if the layout differs."
     ],
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "National Resource for Network Biology (NRNB)": {
     "kind": "local",
@@ -2021,7 +2049,8 @@
       "With Git, CMake and a C++ compiler installed, run `git clone https://github.com/krips89/opendetection.git` and `cd opendetection`.",
       "Run `mkdir build`, `cd build`, `cmake ..` and `make`. Check that compilation finishes without errors before attempting a system install."
     ],
-    "repo": "krips89/opendetection"
+    "repo": "krips89/opendetection",
+    "legacy": true
   },
   "Open Roberta": {
     "kind": "local",
@@ -2062,7 +2091,8 @@
       "To preview the older OpenKeychain website, use an isolated Ruby environment compatible with the Jekyll 3.4 series pinned in its Gemfile. Install Bundler, clone `open-keychain/openkeychain.org` and enter its folder.",
       "Run `bundle install` and `bundle exec jekyll serve`. Check the local homepage against `index.md`. If your Ruby version cannot resolve these legacy dependencies, use the translation walkthrough below."
     ],
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "OpenMined": {
     "kind": "local",
@@ -2180,7 +2210,8 @@
       "Open a fresh Conda environment for Shogun. Run `conda install -c conda-forge shogun` to get the library and its Python interface.",
       "Run `conda list shogun` and check that you see the installed version. If Conda cannot find a compatible package, review the platform options in the guide."
     ],
-    "repo": "shogun-toolbox/shogun"
+    "repo": "shogun-toolbox/shogun",
+    "legacy": true
   },
   "Software and Computational Systems Lab at LMU Munich": {
     "kind": "local",
@@ -2199,7 +2230,8 @@
     "steps": [
       "Try the St. Jude Cloud team’s documentation generator in a fresh Python environment. The project requires Python 3.8 or later. Create a virtual environment with `python -m venv .venv` and activate it.",
       "Run `python -m pip install wdldoc`, then `python -m pip show wdldoc` and confirm the installed version. Compare the sample Markdown output with the formatting section of the guide. No account or research data is needed."
-    ]
+    ],
+    "legacy": true
   },
   "Stratosphere Laboratory, Czech Technical University in Prague": {
     "kind": "local",
@@ -2323,7 +2355,8 @@
     ],
     "url": "https://github.com/camicroscope/camicroscope.github.io",
     "repo": "camicroscope/camicroscope.github.io",
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "eunomia-bpf": {
     "kind": "local",
@@ -2333,7 +2366,8 @@
       "The eunomia-bpf project moved its documentation to a new site. This exercise previews the historical book only. Install mdBook and clone `eunomia-bpf/eunomia-bpf.github.io`.",
       "Open the folder containing `book.toml` and run `mdbook build`. Open `book/index.html` and compare the chapter list against `src/SUMMARY.md`. Follow the migration notice in the README before proposing updates."
     ],
-    "target": "Documentation"
+    "target": "Documentation",
+    "legacy": true
   },
   "languagetool.org": {
     "kind": "local",
@@ -2353,7 +2387,8 @@
       "Change a heading in your local copy and save the file. Check that the preview reloads with your new heading."
     ],
     "repo": "lowRISC/lowrisc-web",
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "ownCloud": {
     "kind": "local",
@@ -2374,7 +2409,8 @@
     ],
     "url": "https://github.com/strace/strace.io",
     "repo": "strace/strace.io",
-    "target": "Website"
+    "target": "Website",
+    "legacy": true
   },
   "xrdesktop": {
     "kind": "local",

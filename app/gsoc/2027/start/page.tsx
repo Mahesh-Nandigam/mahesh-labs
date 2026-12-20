@@ -1,3 +1,4 @@
+import { activityCoverage } from "@/lib/gsoc";
 import { External, GuideNav } from "../guide-links";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -193,17 +194,28 @@ export default function Start() {
         </p>
         <h3 className={s.subhead}>Repository activity · 20 Dec 2026</h3>
         <p>
-          We chose one public example for each of the 519 entries. A group may
-          share a repository, work on many projects or host its reviews
-          elsewhere. For older entries we sometimes used a past project, a
-          mirror or program materials. Follow the linked commit to check which
-          project we sampled.
+          We verified one active public repository for{" "}
+          {activityCoverage.verified} of {activityCoverage.total} entries. We
+          checked the project’s connection to the organization, looked for an
+          active upstream and required a default branch commit from 21 September
+          through 19 December 2026 UTC. We excluded archived repositories.
         </p>
         <p>
-          For 500 GitHub entries we checked the latest default branch commit
-          through 19 December and counted commits from 20 November through 19
-          December 2026 UTC. For 19 entries on other hosts we linked the latest
-          commit we could verify. Those entries have no GitHub sample.
+          The other {activityCoverage.total - activityCoverage.verified} entries
+          are marked unverified. Teams may work elsewhere or release less
+          frequently. A setup example can be useful for practice even if the
+          team now works in a different repository. Activity in one project
+          can’t tell you whether a team is accepting contributions or
+          participating in GSoC.
+        </p>
+        <p>
+          Follow the linked commit for each verified example. We counted commits
+          from 20 November through 19 December 2026 UTC on GitHub. Our GitHub
+          review and issue sample covers {activityCoverage.sampled} directory
+          entries. On guides with a repository picker, we also checked{" "}
+          {activityCoverage.choices} additional repositories. The activity
+          section follows your selection. We excluded mirrors and projects on
+          other hosts from those comparisons.
         </p>
         <p>
           We screened the newest 40 pull requests per GitHub repository, or

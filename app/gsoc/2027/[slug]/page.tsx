@@ -2,7 +2,12 @@ import { External, GuideNav } from "../guide-links";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { organization, type Details, type Research } from "@/lib/gsoc";
+import {
+  activityFor,
+  organization,
+  type Details,
+  type Research,
+} from "@/lib/gsoc";
 import { guideKinds, parseFilters, query, type Params } from "../filters";
 import { GsocTitle } from "@/components/gsoc-title";
 import { Logo, Save } from "../shared";
@@ -181,7 +186,9 @@ function GettingStarted({ entry, repo }: { entry: Details; repo: string }) {
     [profile.source, "Archive entry"],
   ].find(([url]) => url && url !== setupUrl && url !== official);
   const closed = ["Opted out", "Invite only", "Core out"].includes(org.status);
-  const practiceOnly = archive || closed || primary?.legacy;
+  const historical = primary?.legacy ?? intro?.legacy ?? setup?.legacy;
+  const practiceOnly =
+    archive || closed || historical || !entry.snapshot.verified;
   const repoRules = research && research.ai !== "Check" ? research : undefined;
   const rules =
     custom?.aiUrl ||
@@ -192,8 +199,13 @@ function GettingStarted({ entry, repo }: { entry: Details; repo: string }) {
   const otherRules = !policy && repos.find((r) => r.ai !== "Check");
   const target = primary?.target || intro?.target || setup?.target;
   const example = primary?.repo || repo;
+  const activityProject = entry.snapshot.verified
+    ? entry.snapshot.project
+    : undefined;
   const separateActivity =
-    example && example.toLowerCase() !== entry.snapshot.project.toLowerCase();
+    activityProject &&
+    example &&
+    example.toLowerCase() !== activityProject.toLowerCase();
   const title =
     target === "Website"
       ? "Preview the website locally"
@@ -211,18 +223,24 @@ function GettingStarted({ entry, repo }: { entry: Details; repo: string }) {
       <section className={s.section} id="setup">
         <p className="eyebrow">01 · {guideKinds[kind]}</p>
         <h2>{title}</h2>
-        {primary?.legacy && (
+        {historical && (
           <p className={s.note}>
             <strong>Historical setup.</strong> This example may need older
             tools. Use a separate practice environment and check which version
             the team supports today.
           </p>
         )}
+        {!entry.snapshot.verified && !archive && !historical && (
+          <p className={s.note}>
+            Use this exercise for practice. Check with the community before
+            working on a change. The{" "}
+            <a href="#activity">active repository is unverified</a>.
+          </p>
+        )}
         {separateActivity && !archive && (
           <p className={s.note}>
-            This guide uses <strong>{example}</strong>. The{" "}
-            <a href="#activity">activity sample</a> covers{" "}
-            {entry.snapshot.project}.
+            The setup steps below are for <strong>{example}</strong>. For recent
+            work, see <a href="#activity">{activityProject}</a>.
           </p>
         )}
         {intro?.installUrl ? (
@@ -528,7 +546,11 @@ function GettingStarted({ entry, repo }: { entry: Details; repo: string }) {
           {!practiceOnly && (
             <External href={tracker}>Browse unassigned issues</External>
           )}
-          {practiceOnly ? (
+          {practiceOnly && entry.snapshot.verified && !closed && !archive ? (
+            <External href={entry.snapshot.url}>
+              Explore {entry.snapshot.project}
+            </External>
+          ) : practiceOnly ? (
             <Link href="/gsoc/2027/?setup=1">Explore hands-on guides →</Link>
           ) : (
             <Link href="/gsoc/2027/start/#check">
@@ -585,6 +607,7 @@ export default async function OrgPage({ params, searchParams }: Props) {
     match?.repo ||
     paths[0] ||
     "";
+  const snapshot = activityFor(entry.snapshot, repo);
   const browserExercise =
     summary.original === "browser" &&
     (!entry.guide || entry.guide.repo === repo);
@@ -622,7 +645,7 @@ export default async function OrgPage({ params, searchParams }: Props) {
         </div>
       </div>
       <div className={s.detailLayout}>
-        <aside className={s.sidebar}>
+        <aside className={s.sidebar} aria-label="Organization overview">
           <h2>
             <GsocTitle />
           </h2>
@@ -662,7 +685,12 @@ export default async function OrgPage({ params, searchParams }: Props) {
           <p>{org.years.join(" · ")}</p>
           <h3>Repository activity</h3>
           <div className={s.links}>
-            <a href="#activity">{summary.recent.project}&nbsp;↓</a>
+            <a href="#activity">
+              {snapshot.verified
+                ? snapshot.project
+                : "Active repository unverified"}
+              &nbsp;↓
+            </a>
           </div>
           <div className={s.sources}>
             <External href={profile.source}>
@@ -686,7 +714,9 @@ export default async function OrgPage({ params, searchParams }: Props) {
               <p className="eyebrow">
                 {paths.length > 1
                   ? "Choose a repository"
-                  : "Example repository"}
+                  : summary.legacy
+                    ? "Historical setup example"
+                    : "Setup example"}
               </p>
               {paths.length > 1 ? (
                 <div>
@@ -709,7 +739,7 @@ export default async function OrgPage({ params, searchParams }: Props) {
               </small>
             </div>
           )}
-          <GettingStarted entry={entry} repo={repo} />
+          <GettingStarted entry={{ ...entry, snapshot }} repo={repo} />
           <PastProjects projects={projects} />
         </div>
       </div>

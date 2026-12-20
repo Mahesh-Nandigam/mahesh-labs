@@ -101,7 +101,10 @@ function ComparisonTable({
 
 function Compare({ orgs, filters }: { orgs: Summary[]; filters: Filters }) {
   if (!orgs.length) return null;
-  const path = (o: Summary) => `/gsoc/2027/${o.slug}/${query(filters)}`;
+  const suffix = query(filters);
+  const path = (o: Summary, repo?: string) =>
+    `/gsoc/2027/${o.slug}/${suffix}` +
+    (repo ? `${suffix ? "&" : "?"}repo=${encodeURIComponent(repo)}` : "");
   const ratio = (n?: number | null, total?: number | null) =>
     total && n != null ? `${n} / ${total}` : "—";
   const earlier = orgs.flatMap((o) =>
@@ -110,10 +113,7 @@ function Compare({ orgs, filters }: { orgs: Summary[]; filters: Filters }) {
       return {
         key: o.slug + repo,
         title: (
-          <Link
-            prefetch={false}
-            href={path(o) + "&repo=" + encodeURIComponent(repo) + "#project"}
-          >
+          <Link prefetch={false} href={path(o, repo) + "#project"}>
             {repo}
           </Link>
         ),
@@ -168,10 +168,10 @@ function Compare({ orgs, filters }: { orgs: Summary[]; filters: Filters }) {
       <details className={s.compare} open>
         <summary>Repository activity · 20 Dec 2026</summary>
         <p>
-          One repository per organization. Replies and merges are counted within
-          seven days of an outside pull request (PR). PR reference counts
-          unassigned issues that referenced an open PR. A dash means there’s no
-          comparable sample.
+          One active repository per organization where verified. Replies and
+          merges are counted within seven days of an outside pull request (PR).
+          PR reference counts unassigned issues that referenced an open PR. A
+          dash means there’s no comparable sample.
         </p>
         <ComparisonTable
           label="Compare repository activity"
@@ -188,18 +188,28 @@ function Compare({ orgs, filters }: { orgs: Summary[]; filters: Filters }) {
               key: o.slug,
               title: (
                 <>
-                  <Link prefetch={false} href={path(o) + "#activity"}>
-                    {r.project}
+                  <Link
+                    prefetch={false}
+                    href={
+                      path(o, o.repos.length > 1 ? r?.project : undefined) +
+                      "#activity"
+                    }
+                  >
+                    {r?.project ?? o.name}
                   </Link>
-                  {r.label !== "Project" && <small>{r.label}</small>}
+                  {r?.label !== "Project" && (
+                    <small>{r?.label ?? "Repository unverified"}</small>
+                  )}
                 </>
               ),
-              values: [
-                shortDate(r.last),
-                ratio(r.replies, r.prs),
-                ratio(r.merged, r.prs),
-                ratio(r.linked, r.free),
-              ],
+              values: r
+                ? [
+                    shortDate(r.last),
+                    ratio(r.replies, r.prs),
+                    ratio(r.merged, r.prs),
+                    ratio(r.linked, r.free),
+                  ]
+                : ["—", "—", "—", "—"],
             };
           })}
         />
@@ -552,12 +562,16 @@ export default function Directory({
                     ))}
                 </div>
                 <small className={s.commitDate}>
-                  {o.recent.label === "Archived"
-                    ? "Archived · last commit "
-                    : o.recent.label.toLowerCase().includes("mirror")
-                      ? "Mirror · last commit "
-                      : "Last commit · "}
-                  {shortDate(o.recent.last)}
+                  {o.recent ? (
+                    <>
+                      {o.recent.label === "Mirror"
+                        ? "Mirror · last commit "
+                        : "Last commit · "}
+                      {shortDate(o.recent.last)}
+                    </>
+                  ) : (
+                    "Repository unverified"
+                  )}
                 </small>
                 <div className={s.cardFoot}>
                   <span data-kind={statusGroup(o.status)}>

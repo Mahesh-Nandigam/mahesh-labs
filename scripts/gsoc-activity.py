@@ -3,8 +3,9 @@
 Run from website with a new output path, for example
     python3 scripts/gsoc-activity.py candidate.json --slug api-dash beeware-project
 
-Omit --slug to refresh all listed GitHub repositories. Review the candidate
-before publication. Commit and pull request windows are fixed. Open issues,
+Omit --slug to refresh all verified GitHub project samples, including repository
+choices. Review mirrors, unverified entries and other hosts separately.
+Commit and pull request windows are fixed. Open issues,
 references, team affiliations and repository settings reflect the time of
 the request. An open PR reference does not necessarily mean an issue is taken.
 """
@@ -19,6 +20,7 @@ from pathlib import Path
 
 SNAPSHOT = Path(__file__).resolve().parents[1] / "content/gsoc/activity.json"
 PROJECT = re.compile(r"https://github\.com/([\w-]+/[\w.-]+)/?", re.ASCII)
+ACTIVE_FROM = "2026-09-21"
 COMMITS_FROM = "2026-11-20T00:00:00Z"
 COMMITS_UNTIL = "2026-12-19T23:59:59Z"
 PRS_FROM, PRS_UNTIL = "2026-11-19", "2026-12-11"
@@ -32,7 +34,7 @@ AUTOMATION = re.compile(
 # Never request comment text or issue titles. Logins are used in memory only.
 FIELDS = """
 fragment Activity on Repository {
-  nameWithOwner visibility isArchived hasIssuesEnabled
+  nameWithOwner visibility isArchived isDisabled hasIssuesEnabled
   defaultBranchRef { target { ... on Commit {
     newest: history(first: 1, until: $until) { nodes { committedDate url } }
     period: history(first: 1, since: $since, until: $until) { totalCount }
@@ -164,9 +166,12 @@ def refresh_batch(projects):
             raise ValueError(f"No default branch commit by the cutoff for {project}.")
         head = branch["target"]
         commit = head["newest"]["nodes"][0]
+        last = utc(commit["committedDate"]).date().isoformat()
+        if repo["isArchived"] or repo["isDisabled"] or last < ACTIVE_FROM:
+            raise ValueError(f"Recheck {project} before publishing or mark it unverified.")
         yield project, {
-            "archived": repo["isArchived"],
-            "last": utc(commit["committedDate"]).date().isoformat(),
+            "archived": False,
+            "last": last,
             "evidence": commit["url"], "commits": head["period"]["totalCount"],
             "tracker": repo["hasIssuesEnabled"],
             "sample": measures(data[f"p{i}"], repo["issues"]["nodes"]),
@@ -178,15 +183,18 @@ def refresh(records, slugs):
     for slug in slugs:
         if slug not in records:
             raise ValueError(f"Unknown organization slug {slug}.")
-        record = records[slug]
-        match = PROJECT.fullmatch(record["url"])
-        if not match:
-            if record["url"].startswith("https://github.com/"):
-                raise ValueError(f"Expected a GitHub repository URL for {slug}.")
-            continue
-        if match[1] != record["project"]:
-            raise ValueError(f"Repository name and URL disagree for {slug}.")
-        by_project.setdefault(match[1], []).append(record)
+        primary = records[slug]
+        for record in [primary, *primary.get("choices", {}).values()]:
+            if not record["verified"] or record["scope"] == "Mirror":
+                continue
+            match = PROJECT.fullmatch(record["url"])
+            if not match:
+                if record["url"].startswith("https://github.com/"):
+                    raise ValueError(f"Expected a GitHub repository URL for {slug}.")
+                continue
+            if match[1] != record["project"]:
+                raise ValueError(f"Repository name and URL disagree for {slug}.")
+            by_project.setdefault(match[1], []).append(record)
 
     # Keep the nested GraphQL connections small and reuse shared samples.
     projects = list(by_project)
@@ -196,10 +204,8 @@ def refresh(records, slugs):
         batch = projects[offset:offset + 3]
         print(f"Refreshing {', '.join(batch)}", flush=True)
         for project, fields in refresh_batch(batch):
-            sample = fields.pop("sample")
             for record in by_project[project]:
                 record.update(fields)
-                record.setdefault("sample", {}).update(sample)
     return len(projects)
 
 

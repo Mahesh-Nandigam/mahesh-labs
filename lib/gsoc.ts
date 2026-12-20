@@ -24,27 +24,57 @@ type AdditionalGuide = {
   url: string;
   steps: string[];
 };
-export type ActivitySnapshot = {
-  url: string;
-  project: string;
-  scope: string;
-  archived?: boolean;
-  last: string;
-  evidence: string;
-  commits?: number;
-  tracker?: boolean;
-  sample?: {
-    found: number;
-    screened: number;
-    prs: number[];
-    replies: number[];
-    merged: number[];
-    issues: number;
-    free: number[];
-    linked: number[];
-  };
+export type ActivitySnapshot =
+  | {
+      verified: false;
+      source: string;
+      reason: "archived" | "stale" | "context" | "unconfirmed";
+      note?: string;
+    }
+  | {
+      verified: true;
+      source: string;
+      url: string;
+      project: string;
+      scope: string;
+      archived: false;
+      last: string;
+      evidence: string;
+      commits?: number;
+      tracker?: boolean;
+      sample?: {
+        found: number;
+        screened: number;
+        prs: number[];
+        replies: number[];
+        merged: number[];
+        issues: number;
+        free: number[];
+        linked: number[];
+      };
+    };
+type OrganizationActivity = ActivitySnapshot & {
+  choices?: Record<string, ActivitySnapshot>;
 };
-const snapshots: Record<string, ActivitySnapshot> = activity;
+const snapshots = activity as Record<string, OrganizationActivity>;
+
+export function activityFor(
+  snapshot: OrganizationActivity,
+  repo: string,
+): ActivitySnapshot {
+  return snapshot.choices?.[repo] ?? snapshot;
+}
+
+export const activityCoverage = {
+  verified: Object.values(snapshots).filter((s) => s.verified).length,
+  sampled: Object.values(snapshots).filter((s) => s.verified && s.sample)
+    .length,
+  total: Object.keys(snapshots).length,
+  choices: Object.values(snapshots).reduce(
+    (n, s) => n + Object.keys(s.choices ?? {}).length,
+    0,
+  ),
+};
 const alternatives: Record<string, AdditionalGuide> = additional as Record<
   string,
   AdditionalGuide
@@ -65,6 +95,7 @@ type Profile = {
   topics: string[];
 };
 type Setup = {
+  legacy?: boolean;
   repo: string;
   url: string;
   steps: string[];
@@ -72,6 +103,7 @@ type Setup = {
   target?: string;
 };
 type Introduction = {
+  legacy?: boolean;
   kind: string;
   target?: string;
   url: string;
@@ -225,8 +257,9 @@ function summarize(org: Organization) {
       ? original
       : (alt?.kind ?? original);
   const hasSetup = kind === "local" || kind === "browser";
-  const snapshot = snapshots[org.slug];
-  const sample = snapshot.sample;
+  const record = snapshots[org.slug];
+  const snapshot = record.verified ? record : undefined;
+  const sample = snapshot?.sample;
   const hasRules = !!(
     guide?.aiUrl ||
     (intro?.ai && intro.aiUrl) ||
@@ -244,7 +277,9 @@ function summarize(org: Organization) {
     topics,
     kind,
     original,
-    legacy: Boolean(alt?.legacy),
+    legacy: Boolean(
+      alt?.legacy ?? intro?.legacy ?? setupsByName[org.name]?.[0].legacy,
+    ),
     setupLabel:
       alt?.target || intro?.target || setupsByName[org.name]?.[0].target,
     hasSetup,
@@ -256,23 +291,25 @@ function summarize(org: Organization) {
           guide?.repo,
           intro?.repo,
           alt?.repo,
-          snapshot.project,
+          snapshot?.project,
           ...(setupsByName[org.name]?.map((s) => s.repo) ?? []),
         ].filter(Boolean),
       ),
     ],
     repos: repos.map((repo) => repo.repo),
     // Send counts to the directory. The numbered evidence stays on the server.
-    recent: {
-      project: snapshot.project,
-      last: snapshot.last,
-      label: snapshot.archived ? "Archived" : snapshot.scope,
-      prs: sample?.prs.length,
-      replies: sample?.replies.length,
-      merged: sample?.merged.length,
-      free: sample?.free.length,
-      linked: sample?.linked.length,
-    },
+    recent: snapshot
+      ? {
+          project: snapshot.project,
+          last: snapshot.last,
+          label: snapshot.scope,
+          prs: sample?.prs.length,
+          replies: sample?.replies.length,
+          merged: sample?.merged.length,
+          free: sample?.free.length,
+          linked: sample?.linked.length,
+        }
+      : null,
     activity: repos.map((r) => [
       r.prs,
       r.replies,

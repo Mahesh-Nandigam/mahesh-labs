@@ -20,7 +20,8 @@
     "firstStep": "Try the Münster example with fewer tracks. Compare the geometry column in the result with the paths on the map.",
     "kind": "local",
     "repo": "enviroCar/envirocar-py",
-    "installUrl": "https://jupyter.org/install"
+    "installUrl": "https://jupyter.org/install",
+    "legacy": true
   },
   "AFLplusplus": {
     "kind": "archive",
@@ -115,7 +116,8 @@
     ],
     "firstStep": "Compare the Features list with what a new visitor can see before joining a mentorship. Identify one term that needs a clearer definition.",
     "repo": "anitab-org/mentorship-backend",
-    "contributionUrl": "https://github.com/anitab-org/mentorship-backend/blob/HEAD/README.md#contributing"
+    "contributionUrl": "https://github.com/anitab-org/mentorship-backend/blob/HEAD/README.md#contributing",
+    "legacy": true
   },
   "Apache DataFusion": {
     "kind": "local",
@@ -154,7 +156,8 @@
     ],
     "firstStep": "Run `make` and compare the resulting tools with the configuration options. Explain which option controls simulator generation.",
     "repo": "ArchC/ArchC",
-    "contributionUrl": "https://github.com/ArchC/ArchC/blob/HEAD/CONTRIBUTING.md"
+    "contributionUrl": "https://github.com/ArchC/ArchC/blob/HEAD/CONTRIBUTING.md",
+    "legacy": true
   },
   "Arduino": {
     "kind": "local",
@@ -248,7 +251,8 @@
       "Run `make test` in the project directory to run the Go tests."
     ],
     "firstStep": "Compare the Makefile targets for testing and building. Write down which one checks behavior without launching the dashboard.",
-    "repo": "bench-routes/bench-routes"
+    "repo": "bench-routes/bench-routes",
+    "legacy": true
   },
   "Berkman Klein Center for Internet and Society": {
     "kind": "orientation",
@@ -316,7 +320,8 @@
       "If configuration succeeds, run `make` and stop before the system installation step."
     ],
     "firstStep": "Record the Qt and CMake versions you used. Compare the release flags with the Windows example and identify which steps are platform-specific.",
-    "repo": "BuildmLearn/BuildmLearn-Toolkit"
+    "repo": "BuildmLearn/BuildmLearn-Toolkit",
+    "legacy": true
   },
   "Buildroot": {
     "kind": "local",
@@ -698,7 +703,8 @@
       "Use the guide’s etcdctl example to store the value 1 under key A, then read A back."
     ],
     "firstStep": "Replace 1 with another value and repeat the read. Describe the difference between the write confirmation and the value returned.",
-    "repo": "xline-kv/Xline"
+    "repo": "xline-kv/Xline",
+    "legacy": true
   },
   "Debian": {
     "url": "https://www.debian.org/CD/live/",
@@ -1310,7 +1316,8 @@
       "Open the local example at `localhost:8080/api/vocab` and inspect the documentation it returns."
     ],
     "firstStep": "Find one entry in the example vocabulary and trace it to a definition in the examples directory. Describe the entry for someone reading the API for the first time.",
-    "repo": "HTTP-APIs/hydrus"
+    "repo": "HTTP-APIs/hydrus",
+    "legacy": true
   },
   "INCF": {
     "url": "https://www.incf.org",
@@ -1514,7 +1521,8 @@
     ],
     "firstStep": "Trace a sample request from the client to the executor. Mark where its input becomes an output.",
     "repo": "jina-ai/jina",
-    "contributionUrl": "https://github.com/jina-ai/jina/blob/HEAD/CONTRIBUTING.md"
+    "contributionUrl": "https://github.com/jina-ai/jina/blob/HEAD/CONTRIBUTING.md",
+    "legacy": true
   },
   "K-9 Mail": {
     "kind": "local",
@@ -2361,7 +2369,8 @@
       "Run `yarn start` and visit `localhost:4200`."
     ],
     "firstStep": "Pick a label on the first screen and trace it back to the frontend’s localization files.",
-    "repo": "fossasia/open-event-frontend"
+    "repo": "fossasia/open-event-frontend",
+    "legacy": true
   },
   "Orange – Data Mining Fruitful & Fun": {
     "kind": "local",
@@ -2848,7 +2857,8 @@
     "firstStep": "Add another value to the example and compare the vector’s labels with its values.",
     "repo": "SciRuby/daru",
     "contributionUrl": "https://github.com/SciRuby/daru/blob/HEAD/CONTRIBUTING.md",
-    "installUrl": "https://www.ruby-lang.org/en/documentation/installation/"
+    "installUrl": "https://www.ruby-lang.org/en/documentation/installation/",
+    "legacy": true
   },
   "Ruby on Rails": {
     "kind": "local",
@@ -2870,7 +2880,8 @@
       "Run `npm install` and `npm start` in the client directory."
     ],
     "firstStep": "Use two practice pictures you own and create labels for them. Note where the project displays recent labeling activity.",
-    "repo": "scorelab/LabelLab"
+    "repo": "scorelab/LabelLab",
+    "legacy": true
   },
   "SPDX": {
     "kind": "browser",
@@ -3120,7 +3131,8 @@
     ],
     "firstStep": "Compare a screen from the onboarding flow with the list of mentor and mentee options. Look for a UI test that covers the choice.",
     "repo": "anitab-org/mentorship-android",
-    "contributionUrl": "https://github.com/anitab-org/mentorship-android/blob/HEAD/README.md"
+    "contributionUrl": "https://github.com/anitab-org/mentorship-android/blob/HEAD/README.md",
+    "legacy": true
   },
   "Systers, an Anita Borg Institute community": {
     "kind": "browser",
@@ -3499,7 +3511,8 @@
       "Run `cmake .` followed by `make` on a system with Make installed."
     ],
     "firstStep": "Try `make doc` with the documentation prerequisites installed. Find where the example explains its dependency on ViSP.",
-    "repo": "lagadic/visp_started"
+    "repo": "lagadic/visp_started",
+    "legacy": true
   },
   "WSO2": {
     "kind": "local",
@@ -3520,7 +3533,8 @@
       "Open a scratch file named `example.swhkd`."
     ],
     "firstStep": "Compare the same sample text in `example.swhkd` and a plain text file. Check whether `swhkdrc` gets the same highlighting.",
-    "repo": "waycrate/swhkd-vim"
+    "repo": "waycrate/swhkd-vim",
+    "legacy": true
   },
   "Wayland": {
     "kind": "browser",
@@ -3645,7 +3659,8 @@
     ],
     "firstStep": "Find a country by name and move with the arrow keys. Compare the spoken position with the map after each move.",
     "repo": "zendalona/world-map-explorer-v2",
-    "installUrl": "https://nodejs.org/en/download"
+    "installUrl": "https://nodejs.org/en/download",
+    "legacy": true
   },
   "Zenodo": {
     "kind": "browser",
@@ -3960,7 +3975,8 @@
       "Open `localhost:4200`. A compatible Cineast backend is needed for real search results."
     ],
     "firstStep": "Find the API settings in the frontend configuration. Explain which part displays results and which part searches a collection.",
-    "repo": "vitrivr/vitrivr-ng"
+    "repo": "vitrivr/vitrivr-ng",
+    "legacy": true
   },
   "wxWidgets": {
     "kind": "local",

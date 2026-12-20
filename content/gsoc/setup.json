@@ -216,7 +216,8 @@
         "Generate translations with `yarn l10n:generate`.",
         "Run `yarn start` and open `localhost:4200`."
       ],
-      "firstStep": "Compare the event listing and detail page for a sample event with a long title. Try a narrow window and record where the title wraps."
+      "firstStep": "Compare the event listing and detail page for a sample event with a long title. Try a narrow window and record where the title wraps.",
+      "legacy": true
     }
   ],
   "FOSSology": [
