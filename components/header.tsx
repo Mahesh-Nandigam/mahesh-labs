@@ -5,8 +5,15 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { subscribeUrl } from "@/lib/episodes";
+import { showGsocGuideLinks } from "@/lib/site";
 import { GsocSun, GsocTitle } from "./gsoc-title";
-import styles from "./gsoc-navigation.module.css";
+import {
+  BlogIcon,
+  ConversationsIcon,
+  NewsletterIcon,
+  SocialsIcon,
+} from "./navigation-icons";
+import styles from "./header.module.css";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -107,16 +114,19 @@ export function Header() {
             }
             onNavigate={() => navigateTo("#episodes")}
           >
+            <ConversationsIcon />
             Conversations
           </Link>
-          <Link
-            href="/gsoc/2027/"
-            aria-current={currentSection("/gsoc/2027")}
-            onNavigate={() => navigateTo()}
-          >
-            <GsocSun />
-            <GsocTitle />
-          </Link>
+          {showGsocGuideLinks && (
+            <Link
+              href="/gsoc/2027/"
+              aria-current={currentSection("/gsoc/2027")}
+              onNavigate={() => navigateTo()}
+            >
+              <GsocSun />
+              <GsocTitle />
+            </Link>
+          )}
           <Link
             href="/#newsletter"
             aria-current={
@@ -126,6 +136,7 @@ export function Header() {
             }
             onNavigate={() => navigateTo("#newsletter")}
           >
+            <NewsletterIcon />
             Newsletter
           </Link>
           <Link
@@ -133,6 +144,7 @@ export function Header() {
             aria-current={currentSection("/blog")}
             onNavigate={() => navigateTo()}
           >
+            <BlogIcon />
             Blog
           </Link>
           <Link
@@ -140,6 +152,7 @@ export function Header() {
             aria-current={currentSection("/socials")}
             onNavigate={() => navigateTo()}
           >
+            <SocialsIcon />
             Socials
           </Link>
         </nav>

@@ -2,7 +2,6 @@
   flex: none;
   width: 1.55em;
   height: 1.55em;
-  margin-inline-end: 0.4em;
 }
 
 @keyframes sunrise {
@@ -93,12 +92,4 @@ h1 .gold {
 }
 h1 .green {
   color: #15834b;
-}
-
-@media (min-width: 961px) {
-  header .shell nav {
-    margin-inline-start: auto;
-    gap: clamp(1.25rem, 4vw - 1rem, 2.125rem);
-    white-space: nowrap;
-  }
 }
