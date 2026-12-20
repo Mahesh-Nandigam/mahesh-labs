@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { subscribeUrl } from "@/lib/episodes";
+import { showGsocGuideLinks } from "@/lib/site";
 import { GsocSun, GsocTitle } from "./gsoc-title";
 import {
   BlogIcon,
@@ -116,14 +117,16 @@ export function Header() {
             <ConversationsIcon />
             Conversations
           </Link>
-          <Link
-            href="/gsoc/2027/"
-            aria-current={currentSection("/gsoc/2027")}
-            onNavigate={() => navigateTo()}
-          >
-            <GsocSun />
-            <GsocTitle />
-          </Link>
+          {showGsocGuideLinks && (
+            <Link
+              href="/gsoc/2027/"
+              aria-current={currentSection("/gsoc/2027")}
+              onNavigate={() => navigateTo()}
+            >
+              <GsocSun />
+              <GsocTitle />
+            </Link>
+          )}
           <Link
             href="/#newsletter"
             aria-current={

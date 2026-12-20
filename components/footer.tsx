@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { showGsocGuideLinks } from "@/lib/site";
 import { GsocTitle } from "./gsoc-title";
 
 export function Footer() {
@@ -27,9 +28,11 @@ export function Footer() {
             X / Twitter
           </a>
           <Link href="/blog/">Blog</Link>
-          <Link href="/gsoc/2027/">
-            <GsocTitle />
-          </Link>
+          {showGsocGuideLinks && (
+            <Link href="/gsoc/2027/">
+              <GsocTitle />
+            </Link>
+          )}
           <Link href="/#connect">Get in touch</Link>
         </div>
       </div>

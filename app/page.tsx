@@ -10,6 +10,7 @@ import { EpisodeArchive } from "@/components/episode-archive";
 import { ChapterSearch } from "@/components/chapter-search";
 import { LegacyEpisodeLinks } from "@/components/legacy-episode-links";
 import { getPublicEpisodes } from "@/lib/content-store";
+import { showGsocGuideLinks } from "@/lib/site";
 import { NewsletterSignup } from "@/components/newsletter-signup";
 import content from "@/content/homepage.json";
 
@@ -28,7 +29,7 @@ export default async function HomePage() {
     <main id="main">
       <Hero episodes={episodes} content={content} />
       <TopicRibbon />
-      <GsocBanner />
+      {showGsocGuideLinks && <GsocBanner />}
       <EpisodeArchive episodes={episodes} preview />
       <OurStory content={content} />
       <ChapterSearch episodes={episodes} />
