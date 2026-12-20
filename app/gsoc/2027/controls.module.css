@@ -1,0 +1,354 @@
+/* All listboxes are anchored in the layout so the popup follows its field. */
+.anchor,
+.search {
+  position: relative;
+  min-width: 0;
+}
+.picker {
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.control,
+.search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  min-height: 44px;
+  background: var(--light);
+  color: var(--ink);
+  padding: 0 13px;
+  box-shadow: 0 1px 2px #28210704;
+  transition:
+    border-color 140ms ease,
+    box-shadow 140ms ease,
+    background-color 140ms ease;
+}
+.control {
+  text-align: left;
+}
+.control > svg,
+.search > svg {
+  flex: none;
+  color: var(--text);
+}
+.control > span {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.control > svg:last-child {
+  pointer-events: none;
+  transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.control[data-open="true"] > svg:last-child {
+  transform: rotate(180deg);
+}
+.filter .control[data-filled="true"] {
+  background: var(--tint);
+  border-color: #a8bce8;
+  color: #1d4da9;
+  font-weight: 550;
+}
+.control[data-open="true"],
+.search:focus-within,
+.control:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #245bcc1a;
+  background: #fffefa;
+}
+.control:has(input) {
+  position: relative;
+  padding: 0;
+}
+.control:has(input) > svg {
+  position: absolute;
+  right: 13px;
+}
+.filter .control > svg:first-child {
+  left: 11px;
+  width: 17px;
+  height: 17px;
+  color: currentColor;
+  pointer-events: none;
+}
+.filter .control input {
+  padding-left: 34px;
+}
+.control input,
+.search input {
+  border: 0;
+  padding: 0;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  color: inherit;
+  font: inherit;
+  line-height: 1.4;
+}
+.control input {
+  height: 42px;
+  cursor: pointer;
+  caret-color: transparent;
+  text-overflow: ellipsis;
+  padding: 0 34px 0 13px;
+}
+.control[data-open="true"] input {
+  cursor: text;
+  caret-color: auto;
+}
+.search {
+  flex: 1;
+  gap: 12px;
+  border-radius: 14px;
+  padding: 0 14px 0 17px;
+  min-height: 54px;
+}
+.search > svg {
+  width: 23px;
+  height: 23px;
+}
+.search > svg,
+.search > kbd {
+  pointer-events: none;
+}
+.search input {
+  height: 52px;
+  font-size: 16px;
+}
+.search input::placeholder,
+.control input::placeholder {
+  color: #686c66;
+  opacity: 1;
+}
+.search kbd {
+  display: grid;
+  place-items: center;
+  flex: none;
+  font: 500 14px var(--sans);
+  border-radius: 6px;
+  border: 1px solid var(--stroke);
+  color: var(--muted);
+  background: var(--paper);
+  width: 25px;
+  height: 26px;
+}
+.clear {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin-right: -6px;
+  flex: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+}
+.sort .control {
+  min-height: 40px;
+  width: auto;
+  font-size: 13px;
+  font-weight: 550;
+  gap: 9px;
+  border-radius: 99px;
+  padding: 0 14px;
+  background: var(--light);
+}
+.page .control {
+  min-height: 40px;
+  gap: 5px;
+  width: auto;
+  min-width: 63px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.page .control > span {
+  text-align: center;
+}
+.page .control:has(input) {
+  width: 65px;
+  padding: 0;
+  font-variant-numeric: tabular-nums;
+}
+.page .control input {
+  padding: 0 24px 0 5px;
+  text-align: center;
+  font-size: 16px;
+}
+.page .control:has(input) > svg {
+  right: 8px;
+}
+.popup {
+  position: absolute;
+  inset-inline-start: 0;
+  top: calc(100% + 6px);
+  z-index: 8;
+  background: #fffdf8;
+  border: 1px solid var(--stroke);
+  border-radius: 14px;
+  box-shadow:
+    0 14px 36px -10px #221a0e2b,
+    0 2px 6px #221a0e0a;
+  width: max(100%, 212px);
+  overflow: auto;
+  max-height: 296px;
+  padding: 5px;
+  overscroll-behavior: contain;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 450;
+  color: var(--ink);
+  scrollbar-width: thin;
+  scrollbar-color: #c8c6bd transparent;
+}
+.popup[data-side="above"] {
+  top: auto;
+  bottom: calc(100% + 6px);
+}
+.page .popup {
+  width: 94px;
+}
+.sort .popup {
+  left: auto;
+  right: 0;
+}
+.search .popup {
+  width: 100%;
+  max-width: 690px;
+  padding: 7px;
+}
+.caption {
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+}
+.option {
+  display: flex;
+  gap: 10px;
+  min-height: 39px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.option > svg {
+  flex: none;
+}
+.option[aria-selected="true"] {
+  color: var(--blue);
+  font-weight: 600;
+}
+.option[data-active="true"] {
+  background: var(--tint);
+  color: #1d4da9;
+}
+.search a.option {
+  justify-content: flex-start;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.search .option > span:first-child {
+  width: 40px;
+  height: 40px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+.search .option > svg {
+  margin-left: auto;
+  color: var(--muted);
+}
+.search .option small {
+  margin-top: 2px;
+  font-weight: 400;
+}
+.noMatches {
+  color: var(--text);
+  padding: 10px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .control:hover,
+  .search:hover {
+    border-color: #839dd2;
+  }
+  .clear:hover {
+    background: var(--tint);
+    color: var(--blue);
+  }
+}
+@media (max-width: 850px) {
+  .filter:nth-child(odd) .popup {
+    left: auto;
+    right: 0;
+  }
+  .filter .control,
+  .filter .popup {
+    font-size: 16px;
+  }
+  .option {
+    min-height: 44px;
+  }
+}
+@media (max-width: 640px) {
+  .sort {
+    margin-left: auto;
+  }
+  .search {
+    flex-basis: 100%;
+    min-height: 48px;
+    gap: 9px;
+    padding: 0 13px;
+  }
+  .search input {
+    height: 46px;
+  }
+  .search input::placeholder {
+    font-size: 14px;
+  }
+  .sort .control {
+    font-size: 12px;
+    gap: 6px;
+    padding: 0 10px;
+  }
+  .page .control {
+    min-width: 54px;
+    padding: 0 7px;
+  }
+}
+@media (max-width: 440px) {
+  .sort .control {
+    background: transparent;
+    border-color: transparent;
+    padding: 0 0 0 4px;
+    box-shadow: none;
+  }
+  .search input::placeholder {
+    font-size: 13px;
+  }
+}
+@media (pointer: coarse), (max-width: 640px) {
+  .search kbd {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .control,
+  .control > svg:last-child,
+  .search {
+    transition: none;
+  }
+}

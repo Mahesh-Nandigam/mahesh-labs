@@ -5,12 +5,44 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { subscribeUrl } from "@/lib/episodes";
+import { GsocTitle } from "./gsoc-title";
+import styles from "./gsoc-navigation.module.css";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [hash, setHash] = useState("");
   const menuButton = useRef<HTMLButtonElement>(null);
   const navigation = useRef<HTMLElement>(null);
   const pathname = usePathname();
+  const page = pathname.replace(/\/$/, "");
+
+  useEffect(() => {
+    // Link also updates the fragment with pushState, including from the footer.
+    const historyEntries =
+      "navigation" in window && window.navigation instanceof EventTarget
+        ? window.navigation
+        : undefined;
+    function syncLocation() {
+      setHash(window.location.hash);
+      setMenuOpen(false);
+    }
+    syncLocation();
+    // Next writes history during its insertion effect. Sync after that commit.
+    function afterHistoryWrite() {
+      queueMicrotask(syncLocation);
+    }
+    historyEntries?.addEventListener("currententrychange", afterHistoryWrite);
+    window.addEventListener("hashchange", syncLocation);
+    window.addEventListener("popstate", syncLocation);
+    return () => {
+      historyEntries?.removeEventListener(
+        "currententrychange",
+        afterHistoryWrite,
+      );
+      window.removeEventListener("hashchange", syncLocation);
+      window.removeEventListener("popstate", syncLocation);
+    };
+  }, [pathname]);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -21,18 +53,35 @@ export function Header() {
         menuButton.current?.focus();
       }
     };
+    const desktop = window.matchMedia("(min-width: 961px)");
+    const closeMenu = () => setMenuOpen(false);
     document.addEventListener("keydown", closeOnEscape);
-    return () => document.removeEventListener("keydown", closeOnEscape);
+    desktop.addEventListener("change", closeMenu);
+    return () => {
+      document.removeEventListener("keydown", closeOnEscape);
+      desktop.removeEventListener("change", closeMenu);
+    };
   }, [menuOpen]);
+
+  function currentSection(path: string) {
+    if (page === path) return "page";
+    if (page.startsWith(path + "/")) return "location";
+  }
+
+  // Also update same-page links in browsers without the Navigation API.
+  function navigateTo(fragment = "") {
+    setMenuOpen(false);
+    setHash(fragment);
+  }
 
   return (
     <header className="site-header">
-      <div className="nav-shell wrap">
+      <div className={`nav-shell wrap ${styles.shell}`}>
         <Link
           className="brand"
           href="/"
           aria-label="MaheshLabs home"
-          onClick={() => setMenuOpen(false)}
+          onNavigate={() => navigateTo()}
         >
           <Image
             src="/assets/wordmark.svg"
@@ -48,33 +97,47 @@ export function Header() {
           className={menuOpen ? "is-open" : ""}
           aria-label="Main navigation"
         >
-          <Link href="/#episodes" onClick={() => setMenuOpen(false)}>
-            The conversations
+          <Link
+            href="/#episodes"
+            aria-current={
+              (pathname === "/" && hash === "#episodes") ||
+              currentSection("/episodes")
+                ? "location"
+                : undefined
+            }
+            onNavigate={() => navigateTo("#episodes")}
+          >
+            Conversations
           </Link>
-          <Link href="/#about" onClick={() => setMenuOpen(false)}>
-            Our story
+          <Link
+            href="/gsoc/2027/"
+            aria-current={currentSection("/gsoc/2027")}
+            onNavigate={() => navigateTo()}
+          >
+            <GsocTitle />
           </Link>
-          <Link href="/#newsletter" onClick={() => setMenuOpen(false)}>
+          <Link
+            href="/#newsletter"
+            aria-current={
+              pathname === "/" && hash === "#newsletter"
+                ? "location"
+                : undefined
+            }
+            onNavigate={() => navigateTo("#newsletter")}
+          >
             Newsletter
-          </Link>
-          <Link href="/#team" onClick={() => setMenuOpen(false)}>
-            The creators
           </Link>
           <Link
             href="/blog/"
-            aria-current={pathname === "/blog" || pathname === "/blog/" ? "page" : pathname.startsWith("/blog/") ? "location" : undefined}
-            onClick={() => setMenuOpen(false)}
+            aria-current={currentSection("/blog")}
+            onNavigate={() => navigateTo()}
           >
             Blog
           </Link>
           <Link
             href="/socials/"
-            aria-current={
-              pathname === "/socials" || pathname === "/socials/"
-                ? "page"
-                : undefined
-            }
-            onClick={() => setMenuOpen(false)}
+            aria-current={currentSection("/socials")}
+            onNavigate={() => navigateTo()}
           >
             Socials
           </Link>

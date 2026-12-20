@@ -1,0 +1,2389 @@
+{
+  "AFLplusplus": {
+    "kind": "local",
+    "steps": [
+      "Preview the published AFLplusplus homepage only. With Git and Python 3, run `git clone --depth 1 https://github.com/AFLplusplus/Website.git`. Leave submodules out.",
+      "Run `python3 -m http.server 8000 --bind 127.0.0.1 --directory Website/docs` to serve the prebuilt Hugo pages.",
+      "Open `127.0.0.1:8000` and check that the project heading and logo appear. Press `Ctrl+C` in the terminal to stop the preview."
+    ],
+    "url": "https://github.com/AFLplusplus/Website/tree/main/docs",
+    "repo": "AFLplusplus/Website",
+    "target": "Website"
+  },
+  "AerospaceResearch.net": {
+    "kind": "local",
+    "url": "https://github.com/aerospaceresearch/visma/blob/HEAD/README.md",
+    "steps": [
+      "Try AerospaceResearch’s VisMa mathematics project in a fresh Python 3 environment. Run `pip3 install visualmath`, then `visma` to start the shell.",
+      "Enter `simplify(2 + x + 11)`. Check that the output combines the two constants into 13 and retains x."
+    ],
+    "repo": "aerospaceresearch/visma"
+  },
+  "Android Graphics Tools Team": {
+    "kind": "local",
+    "steps": [
+      "Try Android GPU Inspector, an open source desktop tool for Android graphics. The Android team now recommends Android Performance Analyzer for system profiling.",
+      "Download the SDK Platform-Tools for your computer. Unpack the ZIP and locate `adb` or `adb.exe` in the `platform-tools` folder.",
+      "Install Android GPU Inspector from its release page. Launch it and enter the path to that file on the welcome screen.",
+      "Click Get Started and check that the launch screen opens. Stop here for a desktop-only check. Recording requires a compatible Android device."
+    ],
+    "url": "https://developer.android.com/agi/start",
+    "repo": "google/agi"
+  },
+  "AsyncAPI": {
+    "kind": "local",
+    "url": "https://github.com/asyncapi/studio/blob/HEAD/README.md",
+    "steps": [
+      "Clone the AsyncAPI Studio repository and open its root folder. Use Node.js 18.17 or later and pnpm 8 or later.",
+      "Run `pnpm install` followed by `pnpm run studio`. Open the address printed in the terminal and check that the document editor appears."
+    ],
+    "repo": "asyncapi/studio"
+  },
+  "BioGears": {
+    "kind": "orientation",
+    "url": "https://www.biogearsengine.com/",
+    "steps": [
+      "Start with the BioGears homepage and open the FAQ. The site introduces a specialist research platform, so this exercise stays with its public documentation.",
+      "Compare the Showcase and Documentation menus. Check which one introduces the project to visitors and which contains longer reading."
+    ],
+    "preview": {
+      "url": "https://github.com/BioGearsEngine/core/tree/HEAD/share/doc/markdown",
+      "steps": [
+        "Prepare an editorial preview of the BioGears software credits and license only. Install Pandoc, then use Download raw file to save `Credits.md` and `License.md` in one empty folder.",
+        "From that folder run `pandoc -f markdown -s --toc Credits.md License.md -o acknowledgements.html`.",
+        "Open `acknowledgements.html`. Check that the contents include Third Party Credits and License. Project-specific formatting can differ from the published manual."
+      ]
+    }
+  },
+  "Boston University / XIA": {
+    "kind": "local",
+    "steps": [
+      "Preview Boston University’s historical Linux XIA wiki. Install Git, Ruby and the build prerequisites listed in Gollum’s installation guide for your system.",
+      "Run `gem install gollum wikicloth` to add the wiki server and MediaWiki support. Run `git clone https://github.com/AltraMayor/XIA-for-Linux.wiki.git` to get the complete wiki.",
+      "Run `cd XIA-for-Linux.wiki` and `gollum --host 127.0.0.1 --no-edit` to serve a read-only copy.",
+      "Open `127.0.0.1:4567`. Follow Other news on the homepage and find the April 2018 announcement naming Boston University and XIA."
+    ],
+    "url": "https://github.com/AltraMayor/XIA-for-Linux/wiki/Other-news",
+    "repo": "AltraMayor/XIA-for-Linux",
+    "target": "Documentation",
+    "legacy": true
+  },
+  "CHAOSS": {
+    "kind": "local",
+    "url": "https://github.com/chaoss/CollectOSS/blob/HEAD/README.md",
+    "steps": [
+      "Choose CollectOSS, the current CHAOSS project that succeeded Augur. Clone its repository and install Docker with Compose.",
+      "Copy environment.txt to .env in the checkout and follow the README to fill in the required local settings.",
+      "Run `docker compose up` and inspect the startup messages. In a second terminal run `docker compose ps` and check that the required services remain running."
+    ],
+    "repo": "chaoss/CollectOSS"
+  },
+  "Cadasta": {
+    "kind": "local",
+    "steps": [
+      "Use the 2018 Cadasta user manual for a documentation exercise. Install Git and Python 3, then run `git clone --depth 1 https://github.com/Cadasta/cadasta-docs.git`.",
+      "Serve the existing GitBook output with `python3 -m http.server 8000 --bind 127.0.0.1 --directory cadasta-docs/_book`.",
+      "Open `127.0.0.1:8000`, choose English or Español and check that the introduction opens. Press `Ctrl+C` to stop. The manual describes a historical platform."
+    ],
+    "url": "https://github.com/Cadasta/cadasta-docs/tree/master/_book",
+    "repo": "Cadasta/cadasta-docs",
+    "target": "Documentation",
+    "legacy": true
+  },
+  "Casbin": {
+    "kind": "local",
+    "url": "https://github.com/apache/casbin-website/blob/HEAD/README.md",
+    "steps": [
+      "Preview Apache Casbin’s documentation website with Git, Node.js 20 or later and Yarn Classic. Clone apache/casbin-website and enter the checkout.",
+      "Run `yarn install` and `yarn start`. Open the local Docusaurus preview and check that you can find Contributing from the navigation."
+    ],
+    "repo": "apache/casbin-website",
+    "target": "Documentation"
+  },
+  "Center for Translational Data Science": {
+    "kind": "local",
+    "url": "https://github.com/uc-cdis/gen3.org/blob/HEAD/README.md",
+    "steps": [
+      "Try the center’s public Gen3 website. On macOS with Homebrew, run `brew install hugo asciidoctor` and clone uc-cdis/gen3.org.",
+      "From the website directory run `hugo server -D -b localhost`. Visit the address Hugo prints and check that the homepage and a linked introduction load."
+    ],
+    "repo": "uc-cdis/gen3.org",
+    "target": "Website"
+  },
+  "Cilium": {
+    "kind": "local",
+    "url": "https://github.com/cilium/cilium.io/blob/HEAD/README.md",
+    "steps": [
+      "Work on Cilium’s public website in a fresh copy of cilium/cilium.io. Install Node.js and run `npm install` in the project directory.",
+      "Copy .env.example to .env and run `npm run start`. Open the local Gatsby preview and check that a blog post’s title and date match its listing."
+    ],
+    "repo": "cilium/cilium.io",
+    "target": "Website"
+  },
+  "CloudCV": {
+    "kind": "local",
+    "url": "https://github.com/Cloud-CV/EvalAI/blob/HEAD/README.md",
+    "steps": [
+      "Install Docker and the Compose command used in the EvalAI README. Clone Cloud-CV/EvalAI and open the project folder.",
+      "Run `docker-compose up --build` for the default development services. Open `127.0.0.1:8888` and check that EvalAI loads before exploring the challenge pages."
+    ],
+    "repo": "Cloud-CV/EvalAI"
+  },
+  "Conversations.im": {
+    "kind": "local",
+    "steps": [
+      "On an Android device, check the minimum Android version shown for the current Conversations release in F-Droid. The project also links to a paid Google Play edition.",
+      "In the F-Droid client, find Conversations and verify the package ID `eu.siacs.conversations` before choosing Install.",
+      "Open the app and check that its welcome or account screen appears. Stop here for a first look at the interface. No account creation or messages are needed."
+    ],
+    "url": "https://f-droid.org/packages/eu.siacs.conversations/"
+  },
+  "Cuneiform Digital Library Initiative (CDLI)": {
+    "kind": "local",
+    "url": "https://gitlab.com/cdli/framework/-/blob/phoenix/develop/dev/README.md",
+    "steps": [
+      "On macOS, install Python 3, Docker and Docker Compose v2. Clone CDLI’s GitLab framework repository and select the phoenix/develop branch.",
+      "From its dev directory, run `./cdli.py --help` and check the list of environment commands. This verifies the command-line interface before configuring the separate project database."
+    ]
+  },
+  "Data for the Common Good": {
+    "kind": "local",
+    "url": "https://github.com/chicagopcdc/docs.pedscommons.org/blob/HEAD/README.md",
+    "steps": [
+      "Clone chicagopcdc/docs.pedscommons.org to preview the team’s public documentation. Create a Python environment with `python -m venv env` and activate it.",
+      "Run `pip install -r requirements.txt`, then `mkdocs serve`. Open the preview and check that a sidebar link takes you to the expected heading."
+    ],
+    "repo": "chicagopcdc/docs.pedscommons.org",
+    "target": "Documentation"
+  },
+  "Developers Italia": {
+    "kind": "local",
+    "url": "https://github.com/italia/developers-italia-website/blob/HEAD/README.md",
+    "steps": [
+      "For the Developers Italia website, install Bun and clone the developers-italia-website repository. Run `bun install` in the root directory.",
+      "Run `bun astro -- --help` and check for the Astro command list. This verifies local tooling without requiring a DatoCMS connection."
+    ],
+    "repo": "italia/developers-italia-website",
+    "target": "Website"
+  },
+  "EROFS filesystem": {
+    "kind": "local",
+    "url": "https://erofs.docs.kernel.org/en/latest/install.html",
+    "steps": [
+      "Install the erofs-utils package with your Linux distribution’s package manager. On macOS, use `brew install erofs-utils`.",
+      "Check the package manager’s installed list for erofs-utils and its version. You can confirm the tools are present without creating an image or changing a disk."
+    ],
+    "repo": "erofs/docs"
+  },
+  "Elm Software Foundation": {
+    "kind": "local",
+    "url": "https://guide.elm-lang.org/install/elm.html",
+    "steps": [
+      "Install Elm for your operating system using the guide. Open a terminal in an empty practice directory and run `elm init`.",
+      "Accept the project prompt. Check that the directory now contains elm.json and a src folder for your first Elm file."
+    ],
+    "repo": "elm/compiler"
+  },
+  "FLARE": {
+    "kind": "orientation",
+    "url": "https://github.com/mandiant/flare-gsoc",
+    "steps": [
+      "Read the public FLARE GSoC repository overview for the 2026 cycle. The page is a program guide with no general desktop setup.",
+      "Identify the links for prior work, ideas and contributor guidance. Check which one explains where applicants should ask general questions."
+    ],
+    "repo": "mandiant/flare-gsoc",
+    "preview": {
+      "url": "https://github.com/mandiant/flare-gsoc/blob/2026/doc/contributor-guidance.md",
+      "steps": [
+        "For an editorial preview of FLARE’s 2026 contributor handbook, install Pandoc. Save `contributor-guidance.md` from the 2026 branch using Download raw file.",
+        "From the folder containing the file run `pandoc -f gfm -s --toc contributor-guidance.md -o handbook.html`.",
+        "Open `handbook.html` and check that the contents link to AI Tooling Guidance and Application Template. The handbook describes the 2026 cycle only."
+      ]
+    }
+  },
+  "Fedora Project": {
+    "kind": "local",
+    "url": "https://fedora-messaging.readthedocs.io/en/stable/contributing.html",
+    "steps": [
+      "Choose Fedora Messaging from the Fedora infrastructure projects. Clone the repository and prepare Python, Poetry and tox in an isolated development environment.",
+      "From the repository root, run `tox -e py311-unittest` with Python 3.11. Check the unit-test summary for failed tests before trying an integration environment."
+    ],
+    "repo": "fedora-infra/fedora-messaging"
+  },
+  "Free UK Genealogy": {
+    "kind": "local",
+    "url": "https://github.com/FreeUKGen/style-guide/blob/HEAD/README.md",
+    "steps": [
+      "Get Free UK Genealogy’s FreeBMD style guide. Install the Sass command-line tool and check it with `sass --version`.",
+      "Copy the guide’s short custom properties example into practice.scss and run `sass practice.scss practice.css`. Check that the resulting CSS contains the body color variables."
+    ],
+    "repo": "FreeUKGen/style-guide"
+  },
+  "GDevelop": {
+    "kind": "local",
+    "url": "https://gdevelop.io/download",
+    "steps": [
+      "Choose Download the desktop app on GDevelop’s download page and install the build for your computer.",
+      "Start the editor and create a blank project. Open a scene and check that you can find the object list before trying the Sprite lesson."
+    ],
+    "repo": "4ian/GDevelop"
+  },
+  "Ganeti": {
+    "kind": "local",
+    "steps": [
+      "Preview Ganeti’s published documentation without setting up a server cluster. Install Git and Python 3, then run `git clone --depth 1 https://github.com/ganeti/docs.git ganeti-docs`.",
+      "Serve the prebuilt pages with `python3 -m http.server 8000 --bind 127.0.0.1 --directory ganeti-docs`.",
+      "Open `127.0.0.1:8000`. In the documentation table select the `doc` link for 3.1 and verify that the manual opens under `docs/ganeti/3.1/html`. Press `Ctrl+C` to stop."
+    ],
+    "url": "https://github.com/ganeti/docs",
+    "repo": "ganeti/docs",
+    "target": "Documentation"
+  },
+  "Gentoo Foundation": {
+    "kind": "local",
+    "url": "https://wiki.gentoo.org/wiki/Handbook:AMD64/Working/Portage",
+    "steps": [
+      "Use a Gentoo environment with Portage already installed. Run `emerge --search pdf` to reproduce the package search in the Gentoo Handbook.",
+      "Try `emerge --searchdesc pdf` and find a package that matches through its description. Both commands let you explore packages without installing them."
+    ],
+    "repo": "gentoo/gentoo"
+  },
+  "Global Alliance for Genomics and Health": {
+    "kind": "local",
+    "steps": [
+      "For GA4GH’s public standards landing page, clone `ga4gh/gks.github.io` and activate a new Python virtual environment in the checkout.",
+      "Run `python -m pip install mkdocs-material` to install MkDocs and the theme named in `mkdocs.yml`.",
+      "Run `mkdocs serve` and open the local preview. Check the GA4GH Genomic Knowledge Standards heading against `docs/index.md`."
+    ],
+    "url": "https://github.com/ga4gh/gks.github.io/blob/HEAD/mkdocs.yml",
+    "repo": "ga4gh/gks.github.io",
+    "target": "Website"
+  },
+  "GraphQL Foundation": {
+    "kind": "local",
+    "url": "https://www.graphql-js.org/docs/getting-started/",
+    "steps": [
+      "Install Node.js 22 or newer. In a fresh directory run `npm init -y` and then `npm install graphql --save`.",
+      "Copy the getting-started example into server.js alongside package.json. Run `node server.js` and check that the hello field returns the greeting."
+    ],
+    "repo": "graphql/graphql-js"
+  },
+  "HumanAI": {
+    "kind": "local",
+    "url": "https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll",
+    "steps": [
+      "Clone the HumanAI Foundation website. Install Ruby, Bundler and Jekyll using GitHub’s local preview guide, then run `bundle install` beside the site’s Gemfile.",
+      "Run `bundle exec jekyll serve`. Open the local address and check whether the 2026 GSoC activities page appears in the preview."
+    ],
+    "repo": "humanai-foundation/humanai-foundation.github.io",
+    "target": "Website"
+  },
+  "Inclusive Design Institute": {
+    "kind": "local",
+    "url": "https://github.com/inclusive-design/guide.inclusivedesign.ca/blob/HEAD/README.md",
+    "steps": [
+      "Clone the Inclusive Design Guide website and install Node.js with npm. From the repository root run `npm install`.",
+      "Run `npm start` for Eleventy’s development preview. Open the displayed address and check that Activities contains the Collaborative Art Warmup."
+    ],
+    "repo": "inclusive-design/guide.inclusivedesign.ca",
+    "target": "Documentation"
+  },
+  "Institute for Artificial Intelligence": {
+    "kind": "local",
+    "url": "https://github.com/cram2/cognitive_robot_abstract_machine/blob/HEAD/README.md",
+    "steps": [
+      "In a clean development environment, clone CRAM with its submodules. Follow the README’s Python environment and ROS workspace instructions.",
+      "Install dependencies using the documented `uv sync --active` workflow, including any test prerequisites for your chosen environment.",
+      "Run the sample `pytest test/coraplex_test` from the checkout. Check the summary for passed, skipped and failed tests."
+    ],
+    "repo": "cram2/cognitive_robot_abstract_machine"
+  },
+  "Internet Systems Consortium": {
+    "kind": "local",
+    "steps": [
+      "Use Git to check out the `v1.10.0` tag of `isc-projects/stork` to match this version of ISC’s documentation guide. Activate a Python 3.10 virtual environment.",
+      "From the repository root, run `python -m pip install -r doc/src/requirements.txt` to get the pinned Sphinx tools.",
+      "Run `sphinx-build -M html doc doc/_build` for the handbook only. Open `doc/_build/html/index.html` and check that the table of contents renders."
+    ],
+    "url": "https://stork.readthedocs.io/en/v1.10.0/devel.html#generating-documentation",
+    "repo": "isc-projects/stork",
+    "target": "Documentation"
+  },
+  "Jenkins X": {
+    "kind": "local",
+    "url": "https://jenkins-x.io/v3/admin/setup/jx3/",
+    "steps": [
+      "Download the jx command-line program for your operating system using the linked release instructions. Put the executable in a folder on your PATH.",
+      "Open a fresh terminal and run `jx --help`. Check that it prints the command list before considering any cluster setup."
+    ],
+    "repo": "jenkins-x/jx"
+  },
+  "KolibriOS Project Team": {
+    "kind": "local",
+    "url": "https://wiki.kolibrios.org/wiki/Setting_up_QEMU/",
+    "steps": [
+      "Install QEMU and obtain a KolibriOS floppy image from the project download linked in the wiki.",
+      "Use the wiki’s virtual machine instructions to boot the downloaded kolibri.img as a virtual floppy. Use only disposable image files.",
+      "Check that the guest reaches its graphical desktop and that you can open its text editor without installing an operating system on your own drive."
+    ],
+    "repo": "KolibriOS/kolibrios"
+  },
+  "Libre Space Foundation": {
+    "kind": "local",
+    "url": "https://gitlab.com/librespacefoundation/satnogs/satnogs-db/-/blob/master/docs/installation-docker.rst",
+    "steps": [
+      "For Libre Space’s SatNOGS DB, install Docker Compose and npm. Clone satnogs-db and copy env-dist to .env in your local checkout.",
+      "Run `npm install`, then `./node_modules/.bin/gulp` and `docker compose up -d --build`.",
+      "Initialize the demo records with `docker compose exec web djangoctl.sh initialize`. Open `localhost:8000` and check that the example database appears."
+    ]
+  },
+  "LuaRocks": {
+    "kind": "local",
+    "url": "https://github.com/luarocks/luarocks/blob/main/docs/installation_instructions_for_unix.md",
+    "steps": [
+      "On a Unix-like system, install Lua with its development files and unpack a LuaRocks release. Open its source directory.",
+      "Follow the configure and make steps, using the guide’s prefix option for a folder you own. Complete the local installation with `make install`.",
+      "Run the installed `luarocks` command with no arguments and check that its settings show the Lua installation you chose."
+    ],
+    "repo": "luarocks/luarocks"
+  },
+  "MZmine and MS-DIAL": {
+    "kind": "local",
+    "repo": "MZmine-MS-DIAL-GSoC/MZmine-MS-DIAL-GSoC.github.io",
+    "url": "https://github.com/MZmine-MS-DIAL-GSoC/MZmine-MS-DIAL-GSoC.github.io/blob/HEAD/_config.yml",
+    "steps": [
+      "To work on the MZmine and MS-DIAL website, install Git and Ruby with RubyGems. Clone `MZmine-MS-DIAL-GSoC/MZmine-MS-DIAL-GSoC.github.io` and open the folder containing `_config.yml`.",
+      "In a project-specific Ruby environment run `gem install jekyll jekyll-theme-slate` for the site generator and its configured theme or plugin. Run `jekyll serve` and open the local address it prints.",
+      "Check the project title and a heading in `index.md` against the preview. This is the collaboration’s program page."
+    ],
+    "target": "Website"
+  },
+  "MapAction": {
+    "kind": "local",
+    "url": "https://github.com/mapaction/mapactionpy_controller/blob/HEAD/README.md",
+    "steps": [
+      "Choose MapAction’s mapactionpy_controller project. In a fresh Python environment run `python -m pip install mapactionpy_controller`.",
+      "Run `mapchef --help` and check that it lists the available commands. This check needs no event records or field data."
+    ],
+    "repo": "mapaction/mapactionpy_controller"
+  },
+  "Media Cloud": {
+    "kind": "local",
+    "url": "https://github.com/mediacloud/api-client/blob/HEAD/README.md",
+    "steps": [
+      "Set up Media Cloud’s Python client in a fresh virtual environment using `python -m pip install mediacloud`.",
+      "Open Python and enter `import mediacloud.api`. An import without errors confirms the client is installed. The live search examples require an API key."
+    ],
+    "repo": "mediacloud/api-client"
+  },
+  "Micro Electronics Research Lab - UITU": {
+    "kind": "local",
+    "url": "https://github.com/merledu/nucleusrv/blob/HEAD/README.md",
+    "steps": [
+      "Choose MERL’s NucleusRV project. Clone its repository with submodules and prepare the RISC-V GNU toolchain and Verilator as listed in the README.",
+      "Follow Running RISC-V Architectural Tests to create a Python virtual environment and install the test packages.",
+      "Run `python3 run_riscv_arch_tests.py` and inspect the report for one completed test. The exercise uses a simulator."
+    ],
+    "repo": "merledu/nucleusrv"
+  },
+  "Moodle": {
+    "kind": "local",
+    "url": "https://github.com/moodlehq/moodle-docker/blob/HEAD/README.md",
+    "steps": [
+      "Get the moodle-docker development environment and install Docker with Compose. Use Quick start to select PostgreSQL and point MOODLE_DOCKER_WWWROOT at a fresh Moodle checkout.",
+      "Copy the supplied Docker configuration template into that checkout as config.php. Run `bin/moodle-docker-compose up -d`.",
+      "Run `bin/moodle-docker-wait-for-db`. Confirm it finishes successfully before following the guide’s test instructions."
+    ],
+    "repo": "moodle/moodle"
+  },
+  "Netfilter project": {
+    "kind": "orientation",
+    "url": "https://www.netfilter.org",
+    "steps": [
+      "Start with About and History on the Netfilter project site. Use the public project background for this introduction and leave system configuration unchanged.",
+      "Compare Coreteam and Workshop. Find where a reader would look for the names of project organizers and where they would look for community events."
+    ],
+    "limit": "Netfilter describes its public website’s DocBook templates and lists published documentation. We could not verify a current website source checkout with working local build instructions."
+  },
+  "OWASP Foundation": {
+    "kind": "local",
+    "url": "https://github.com/OWASP/owasp.github.io/blob/HEAD/CONTRIBUTING.md",
+    "steps": [
+      "Preview the OWASP Foundation’s public homepage. Clone OWASP/owasp.github.io and follow the contributor guide’s Jekyll setup link to install Ruby and Bundler.",
+      "Run `bundle install` and `bundle exec jekyll serve` from the folder containing the Gemfile. Check the local homepage for links to Chapters and Events."
+    ],
+    "repo": "OWASP/owasp.github.io",
+    "target": "Website"
+  },
+  "Open Chromosome Collective": {
+    "kind": "local",
+    "url": "https://github.com/open2c/open2c.github.io/blob/HEAD/README.md",
+    "steps": [
+      "For the Open2C community website, install Ruby and Bundler and clone open2c/open2c.github.io into a fresh directory.",
+      "Run `bundle update` in the checkout followed by `bundle exec jekyll serve`. Check that the welcome page in the local preview includes the community discussion links."
+    ],
+    "repo": "open2c/open2c.github.io",
+    "target": "Website"
+  },
+  "Open Ephys": {
+    "kind": "local",
+    "url": "https://github.com/open-ephys/gui-docs/blob/HEAD/README.rst",
+    "steps": [
+      "Choose the Open Ephys GUI documentation repository. Install Python 3, Pipenv and Make, then run `pipenv install` in the folder containing the Pipfile.",
+      "Build the handbook with `pipenv run make html`. Open the generated index under docs/html and verify that its table of contents links to the expected pages."
+    ],
+    "repo": "open-ephys/gui-docs",
+    "target": "Documentation"
+  },
+  "Open Science Initiative for Perfusion Imaging": {
+    "kind": "local",
+    "url": "https://github.com/OSIPI/osipi.github.io/blob/HEAD/Readme.md",
+    "steps": [
+      "Clone the OSIPI documentation website. Create a Python environment with `python -m venv venv` and activate it following the instructions for your system.",
+      "Run `pip install -r requirements.txt`, then `mkdocs serve`. Open `127.0.0.1:8000` and check that the navigation and introductory text appear."
+    ],
+    "repo": "OSIPI/osipi.github.io",
+    "target": "Documentation"
+  },
+  "OpenAFS": {
+    "kind": "local",
+    "repo": "openafs/openafs",
+    "url": "https://github.com/openafs/openafs/blob/HEAD/doc/man-pages/pod1/afs.pod.template",
+    "steps": [
+      "To preview the introductory manual page, install Git and Perl with the `pod2html` utility. Clone `openafs/openafs`, open the checkout and change to `doc/man-pages/pod1`.",
+      "Run `pod2html --infile=afs.pod.template --outfile=afs-preview.html`. Open `afs-preview.html` and compare its Name and Description headings with the source. This preview may leave cross-references unresolved."
+    ],
+    "target": "Documentation"
+  },
+  "OpenEMR": {
+    "kind": "local",
+    "url": "https://github.com/openemr/website-openemr/blob/HEAD/README.md",
+    "steps": [
+      "Preview the public OpenEMR website on your computer. Install Hugo Extended and npm, then clone openemr/website-openemr.",
+      "Run `npm install` inside themes/openemr. Return to the repository root and run `hugo server -F` to include scheduled pages.",
+      "Visit `localhost:1313` and check the event listings. This preview uses the website content and needs no clinical records."
+    ],
+    "repo": "openemr/website-openemr",
+    "target": "Website"
+  },
+  "OpenMS": {
+    "kind": "local",
+    "steps": [
+      "For the OpenMS public website, install Git, Make and Hugo Extended 0.155.0, the version used by the site build. Clone `OpenMS/OpenMS-website`.",
+      "Enter the checkout and run `git submodule update --init --recursive` to fetch the theme. Start the preview with `make serve`.",
+      "Open `localhost:1313` and check that the home page renders with its styles."
+    ],
+    "url": "https://github.com/OpenMS/OpenMS-website/blob/HEAD/README.md",
+    "repo": "OpenMS/OpenMS-website",
+    "target": "Website"
+  },
+  "OpenSIPS": {
+    "kind": "local",
+    "url": "https://github.com/OpenSIPS/opensips/blob/HEAD/INSTALL",
+    "steps": [
+      "Download an OpenSIPS source release and check the build requirements for your operating system, including GNU Make, a C compiler, Bison and Flex.",
+      "From the extracted source directory run `make opensips`. Check that the core binary builds successfully and stop there, before installing a telephony service."
+    ],
+    "repo": "OpenSIPS/opensips"
+  },
+  "P2PSP.org": {
+    "kind": "local",
+    "url": "https://github.com/P2PSP/simulator",
+    "steps": [
+      "Choose the standalone P2PSP simulator. Clone its repository and install the requirements.txt packages plus colorama in an isolated Python 3 environment. The sample script imports colorama separately.",
+      "Open the src directory and run `python3 simulator.py run --number_of_rounds 50`. Check that the simulation reports activity and completes the specified rounds."
+    ],
+    "repo": "P2PSP/simulator"
+  },
+  "Peragro": {
+    "kind": "local",
+    "steps": [
+      "For Peragro’s historical interface, install Git and use an isolated Node.js and npm environment compatible with Webpack 1. Clone `peragro/peragro-ui`.",
+      "Run `npm install` in the checkout. On Linux or macOS use `./node_modules/.bin/webpack` to run the project’s own compiler.",
+      "Check for `build/bundle.js`. This is a frontend compilation exercise. The original backend and old dependencies may no longer work."
+    ],
+    "url": "https://github.com/peragro/peragro-ui/blob/HEAD/README.md",
+    "repo": "peragro/peragro-ui",
+    "legacy": true
+  },
+  "PowerDNS": {
+    "kind": "local",
+    "repo": "PowerDNS/pdns",
+    "url": "https://github.com/PowerDNS/pdns/blob/HEAD/docs/Makefile.sphinx",
+    "steps": [
+      "Preview PowerDNS’s Authoritative Server manual using Git, GNU Make and Python 3 with venv support. Clone `PowerDNS/pdns` and open its `docs` folder.",
+      "Run `make -f Makefile.sphinx help`. The Makefile creates a virtual environment and installs its documentation requirements. Look for the HTML target.",
+      "Run `make -f Makefile.sphinx html`. Open `_build/html/index.html` and compare the contents list with the source headings."
+    ],
+    "target": "Documentation"
+  },
+  "Project WikiLoop": {
+    "kind": "local",
+    "url": "https://github.com/wikiloop/doublecheck/blob/HEAD/README.md",
+    "steps": [
+      "Clone WikiLoop DoubleCheck and install Node.js and pnpm. Run `pnpm install` and `pnpm build` in the checkout.",
+      "Run `pnpm test` and inspect the summary for each package. The test suite lets you check your setup without editing Wikipedia."
+    ],
+    "repo": "wikiloop/doublecheck"
+  },
+  "Qubes OS": {
+    "kind": "local",
+    "repo": "QubesOS/qubes-doc",
+    "url": "https://doc.qubes-os.org/en/latest/developer/general/how-to-edit-the-rst-documentation.html",
+    "steps": [
+      "For a preview of the Qubes OS handbook, clone `QubesOS/qubes-doc`. From the folder containing `requirements.txt`, run `python3 -m venv .venv` and `source .venv/bin/activate` in a Bash shell.",
+      "Run `pip install -r requirements.txt sphinx-lint sphinx-autobuild`. Check the documentation with `sphinx-lint -i .venv .`.",
+      "Build the pages with `sphinx-build -v -b html . _build/html`. Open `_build/html/index.html` and compare one heading with the source."
+    ],
+    "target": "Documentation"
+  },
+  "Radare": {
+    "kind": "local",
+    "repo": "radareorg/radare.org",
+    "url": "https://github.com/radareorg/radare.org/blob/HEAD/n/index.html",
+    "steps": [
+      "Install Python 3 and Git. For the public website, clone `radareorg/radare.org`, then open its root folder in your terminal. Check that `n/index.html` is there.",
+      "Start a private preview with `python3 -m http.server 8000 --bind 127.0.0.1`. Visit `127.0.0.1:8000` in your browser. Stop the server with Ctrl+C when finished.",
+      "Open the local `/n/` page. Compare its browser title with the title in `n/index.html` and confirm that a small local text edit appears after a refresh."
+    ],
+    "target": "Website"
+  },
+  "Red Hen Lab": {
+    "kind": "local",
+    "url": "https://archive.mpi.nl/tla/elan/download",
+    "steps": [
+      "For Red Hen’s annotation exercises, install ELAN from The Language Archive using the download for your operating system.",
+      "Launch ELAN and check that the annotation editor opens. Find the option to open an existing document before using a local practice file from the annotation tutorial."
+    ]
+  },
+  "Rspamd": {
+    "kind": "local",
+    "repo": "rspamd/docs.rspamd.com",
+    "url": "https://github.com/rspamd/docs.rspamd.com/blob/HEAD/package.json",
+    "steps": [
+      "For the current Rspamd documentation, use Git, Node.js and npm in a Unix-style shell. Clone `rspamd/docs.rspamd.com` and open the directory containing `package-lock.json`.",
+      "Run `npm ci` to install the locked dependencies and `npm start` to launch Docusaurus. Open the local address it prints. Find a heading under `docs` and check that a local text change appears in the preview."
+    ],
+    "target": "Documentation"
+  },
+  "Salesforce": {
+    "kind": "local",
+    "url": "https://github.com/salesforce/TransmogrifAI/blob/HEAD/README.md",
+    "steps": [
+      "Use an isolated practice project for the older Salesforce TransmogrifAI release. Match version 0.7.0 with Spark 2.4, Scala 2.11 and Java 8 as listed in the compatibility table.",
+      "Add the README’s core library dependency to build.sbt. In the project’s Scala console try `import com.salesforce.op._` to check that the library resolves.",
+      "If the legacy repository is unavailable, stop at the version table and review the Titanic example. Current dependency availability is unverified."
+    ],
+    "repo": "salesforce/TransmogrifAI"
+  },
+  "Seastar": {
+    "kind": "local",
+    "url": "https://github.com/scylladb/seastar/blob/HEAD/BUILD.md",
+    "steps": [
+      "Get the Seastar sources and prepare the dependencies in BUILD.md for your Linux distribution. Use a development machine with a supported C++ compiler.",
+      "Run `./configure.py --mode=release` from the repository root, then `ninja -C build/release`.",
+      "Confirm Ninja completes successfully and inspect build/release for the compiled library before trying a sample application."
+    ],
+    "repo": "scylladb/seastar"
+  },
+  "Sigmah": {
+    "kind": "local",
+    "steps": [
+      "For the archived Sigmah documentation, download the ZIP of `sigmah-dev/sigmah-dev.github.io` and extract the entire folder.",
+      "Install Python 3. From the extracted folder containing `index.html`, run `python3 -m http.server 8000 --bind 127.0.0.1`.",
+      "Open `127.0.0.1:8000` in your browser. Follow the Sigmah wiki link and check that `wiki/doku.html` loads locally. Stop the local preview with `Ctrl+C`."
+    ],
+    "url": "https://github.com/sigmah-dev/sigmah-dev.github.io",
+    "repo": "sigmah-dev/sigmah-dev.github.io",
+    "target": "Documentation",
+    "legacy": true
+  },
+  "Soletta Project": {
+    "kind": "local",
+    "steps": [
+      "This is a historical Linux build of the archived Soletta project. Install Git, Make, GCC, Python 3 with `jsonschema` and the ncurses development packages listed in Build requirements.",
+      "Run `git clone https://github.com/solettaproject/soletta.git` and `cd soletta`. Run `make thirdparty-update` to fetch the older dependencies.",
+      "If the dependencies are still available, run `make alldefconfig` and `make`. Check that compilation finishes without errors before trying any installation."
+    ],
+    "url": "https://github.com/solettaproject/soletta",
+    "repo": "solettaproject/soletta",
+    "legacy": true
+  },
+  "Stemformatics": {
+    "kind": "local",
+    "steps": [
+      "For the Stemformatics interface only, install Node.js 24.22.1 or newer in the 24.x series and Yarn. Download `wellslab/s4m-ui` and open its directory.",
+      "Run `yarn install`. Create `.env` in the project root and copy the public `BASE_API_URL` setting from the README. The interface needs this setting at build time.",
+      "Run `yarn build` and check that Nuxt completes the frontend build. Stop at the build check without connecting to the research service."
+    ],
+    "url": "https://github.com/wellslab/s4m-ui",
+    "repo": "wellslab/s4m-ui"
+  },
+  "Streetmix": {
+    "kind": "local",
+    "url": "https://docs.streetmix.net/contributing/code/local-setup",
+    "steps": [
+      "Install Node.js, PostgreSQL and PostGIS as described for your system. Clone Streetmix and run `npm install` followed by `npm run build`.",
+      "Use the guide’s Sequelize commands to create and migrate fresh development and test databases. Check that both migrations report success."
+    ],
+    "repo": "streetmix/streetmix"
+  },
+  "TensorFlow": {
+    "kind": "local",
+    "url": "https://www.tensorflow.org/install/pip",
+    "steps": [
+      "Create a fresh environment with a supported Python version. Follow the CPU instructions for your operating system and install TensorFlow with pip.",
+      "In Python, enter `import tensorflow as tf` and then `print(tf.reduce_sum(tf.random.normal([1000, 1000])))`. Check that it prints a scalar tensor."
+    ],
+    "repo": "tensorflow/tensorflow"
+  },
+  "The Libreswan Project": {
+    "kind": "local",
+    "steps": [
+      "For the Libreswan documentation website, install Git, Ruby and RubyGems. Run `gem install github-pages` to get Jekyll and the plugins the site lists.",
+      "Clone `libreswan/libreswan.github.io`. Run `jekyll serve` from the folder containing `_config.yml` while online so Jekyll can fetch the theme.",
+      "Open the local address Jekyll prints. Check that the documentation homepage and the Support page render."
+    ],
+    "url": "https://github.com/libreswan/libreswan.github.io",
+    "repo": "libreswan/libreswan.github.io",
+    "target": "Documentation"
+  },
+  "The Tor Project": {
+    "kind": "local",
+    "steps": [
+      "To preview the Tor community website, install Git, Python 3 and the standalone Dart Sass compiler. Run `git clone --recurse-submodules https://gitlab.torproject.org/tpo/web/community.git` and `cd community`.",
+      "Activate a fresh Python virtual environment. Run `python -m pip install lektor`, then `python -m pip install -r requirements.txt`.",
+      "Run `lektor build -f scss` twice so the community site can resolve the generated styles. Then run `lektor server -f scss`.",
+      "Open `localhost:5000` and check that the outreach pages have the site’s styles. This previews public web content only."
+    ],
+    "url": "https://github.com/torproject/community",
+    "repo": "torproject/community",
+    "target": "Website"
+  },
+  "Timelab Technologies Ltd.": {
+    "kind": "local",
+    "steps": [
+      "Stingray was one of Timelab’s 2016 astronomy projects. Use a fresh Python 3.12 virtual environment for the current library.",
+      "Run `python -m pip install stingray`. Then run `python -m pip show stingray` and check that a version appears."
+    ],
+    "url": "https://docs.stingray.science/en/stable/#installation",
+    "repo": "StingraySoftware/stingray"
+  },
+  "UCSC Xena": {
+    "kind": "local",
+    "steps": [
+      "To preview the UCSC Xena public website, install Ruby and RubyGems. Download `ucscXena/ucscxena.github.io` and open the project folder.",
+      "Follow the site’s Jekyll setup with `gem install github-pages`, then run `jekyll serve`.",
+      "Visit `127.0.0.1:4000` and check for the Xena homepage. This preview only covers the public website."
+    ],
+    "url": "https://github.com/ucscXena/ucscxena.github.io",
+    "repo": "ucscXena/ucscxena.github.io",
+    "target": "Website"
+  },
+  "Wayland": {
+    "kind": "local",
+    "url": "https://manpages.ubuntu.com/manpages/noble/man1/wayland-info.1.html",
+    "steps": [
+      "On an Ubuntu desktop running a Wayland session, install the wayland-utils package using the system package manager.",
+      "Run `wayland-info` in a terminal. Check that the command lists the interfaces and versions your compositor advertises."
+    ]
+  },
+  "WorldBrain.io - Verifying the Internet": {
+    "kind": "local",
+    "steps": [
+      "The archived Memex extension depends on private code. To try the current Memex plugin instead, open Obsidian and create an empty practice vault.",
+      "Open Settings, then Community plugins and Browse. Find Memex, review its details and install and enable it in that vault.",
+      "Check that Memex appears in Settings. Accessing a synced library requires a Memex account, so stop at the settings screen for a local check."
+    ],
+    "url": "https://github.com/memexgarden/memex-obsidian",
+    "repo": "memexgarden/memex-obsidian"
+  },
+  "Xapian Search Engine Library": {
+    "kind": "local",
+    "url": "https://xapian.org/docs/install.html",
+    "steps": [
+      "Unpack a Xapian Core source release on a Unix-like system. In its source directory run `./configure --prefix=\"$HOME/xapian-install\"`.",
+      "Run `make`, then `make install`. Check that the selected folder contains the installed Xapian headers and library."
+    ],
+    "repo": "xapian/xapian"
+  },
+  "Xiph.Org Foundation": {
+    "kind": "local",
+    "url": "https://github.com/xiph/opus/blob/HEAD/README",
+    "steps": [
+      "Choose the Opus audio codec from Xiph.Org. Unpack a release archive and run `./configure` and `make` in its source directory.",
+      "Run `make check` and read the test summary. The bundled tests let you verify the build without supplying any recordings."
+    ],
+    "repo": "xiph/opus"
+  },
+  "appleseed": {
+    "kind": "local",
+    "url": "https://appleseedhq.net/docs/tutorials/gettingstarted.html",
+    "steps": [
+      "Download an appleseed binary package for your system using the tutorial’s link. Unpack it and launch appleseed.studio.",
+      "Choose File → Open Built-in Project → Cornell Box and start interactive rendering with F5. Check that the picture becomes clearer as it renders, then stop the render."
+    ],
+    "repo": "appleseedhq/appleseed"
+  },
+  "coala": {
+    "kind": "local",
+    "url": "https://coala.readthedocs.io/en/latest/Users/Install.html",
+    "steps": [
+      "Use a disposable Python virtual environment for the older coala 0.11 documentation. Run `pip3 install coala-bears` to install the analyzer and its checks.",
+      "Run `coala --help` and look for file and bear options. If dependencies fail to resolve, check the guide’s compatibility notes before changing your Python environment."
+    ],
+    "repo": "coala/coala"
+  },
+  "freifunk": {
+    "kind": "local",
+    "steps": [
+      "For the freifunk projects website, install Git and Ruby, then run `gem install jekyll bundler`.",
+      "Run `git clone https://github.com/freifunk/projects.git`, `cd projects` and `bundle install`.",
+      "Run `bundle exec jekyll serve`. Visit `localhost:4000` and check that you can browse the project listings."
+    ],
+    "url": "https://github.com/freifunk/projects",
+    "repo": "freifunk/projects",
+    "target": "Website"
+  },
+  "libssh": {
+    "kind": "local",
+    "steps": [
+      "For the public libssh reference pages only, download the project source from its GitLab mirror. Install Doxygen, CMake 3.14 or newer and the common build prerequisites in `INSTALL`.",
+      "From the source root, run `cmake -S . -B obj` and `cmake --build obj --target docs`. This documentation target downloads its page theme.",
+      "Find `html/index.html` under `obj/doc` and check that the documentation title and navigation render in your browser."
+    ],
+    "url": "https://gitlab.com/libssh/libssh-mirror/-/raw/master/doc/CMakeLists.txt",
+    "target": "Documentation"
+  },
+  "moja global": {
+    "kind": "local",
+    "url": "https://docs.moja.global/en/master/FLINT/FLINTDevelopmentSetup/docker_installation_example.html",
+    "steps": [
+      "Choose FLINT.Example and install Docker. In the example repository root, use the guide’s Docker build command to create the local image.",
+      "Run the point example with the command for your operating system and the included Run_Env folder. Check for an on-screen result and CSV files in Run_Env."
+    ],
+    "repo": "moja-global/FLINT.Example"
+  },
+  "phpMyAdmin": {
+    "kind": "local",
+    "url": "https://docs.phpmyadmin.net/en/latest/setup.html",
+    "steps": [
+      "Install PHP and Composer with phpMyAdmin’s required PHP extensions. In an empty practice directory run `composer create-project phpmyadmin/phpmyadmin`.",
+      "Check that Composer finishes without dependency errors and creates the phpmyadmin project directory. This verifies the package installation before any database connection."
+    ],
+    "repo": "phpmyadmin/phpmyadmin"
+  },
+  "syslog-ng": {
+    "kind": "local",
+    "url": "https://github.com/syslog-ng/syslog-ng/blob/HEAD/dbld/README.md",
+    "steps": [
+      "Install Docker, clone syslog-ng and open the repository root. Run `dbld/rules help` to check that the project’s build tool is available.",
+      "Run `dbld/rules tarball` and inspect dbld/build for the resulting source archive. This exercises packaging without starting the logging service."
+    ],
+    "repo": "syslog-ng/syslog-ng"
+  },
+  "AOSSIE - The Australian National University's Open-Source Software Innovation and Education": {
+    "kind": "local",
+    "url": "https://github.com/AOSSIE-Org/Resonate/blob/HEAD/README.md",
+    "steps": [
+      "Clone AOSSIE’s Resonate app and follow its Onboarding Guide for the Flutter and backend prerequisites.",
+      "In the app folder, run `flutter pub get` and follow the generated code step in Getting Started.",
+      "Run `flutter test` and check that the test runner reports its results."
+    ],
+    "repo": "AOSSIE-Org/Resonate"
+  },
+  "Alaska": {
+    "kind": "local",
+    "url": "https://github.com/fwitmer/CoastlineExtraction/blob/HEAD/README.md",
+    "steps": [
+      "Open the CoastlineExtraction project and create the Python environment described under Installation.",
+      "Install the listed geospatial packages and copy `config_template.json` to `config.json`.",
+      "Run `python -c \"import rasterio, osgeo\"` in that environment. Both imports should finish without errors."
+    ],
+    "repo": "fwitmer/CoastlineExtraction"
+  },
+  "Apertium": {
+    "kind": "local",
+    "url": "https://github.com/apertium/apertium/blob/HEAD/README",
+    "steps": [
+      "Follow the linked installation guide for your operating system. Install Apertium and the Spanish–Catalan language pair.",
+      "Save one Spanish sentence in `input.txt` and run `apertium spa-cat input.txt output.txt`.",
+      "Open `output.txt` and compare the translated sentence with the original."
+    ],
+    "repo": "apertium/apertium"
+  },
+  "Babel": {
+    "kind": "local",
+    "url": "https://babeljs.io/docs/babel-cli",
+    "steps": [
+      "In a new npm project, run `npm install --save-dev @babel/core @babel/cli`.",
+      "Create `script.js` with one line of JavaScript and run `npx babel script.js`.",
+      "Check that Babel prints the compiled code. Without a preset, it may look just like the input."
+    ],
+    "repo": "babel/babel"
+  },
+  "BioJS": {
+    "kind": "local",
+    "steps": [
+      "Use BioJS’s 2016 beginner JavaScript workshop slides. With Git and Python 3 installed, run `git clone --depth 1 https://github.com/biojs/js-beginners-workshop.git`.",
+      "Run `python3 -m http.server 8000 --bind 127.0.0.1 --directory js-beginners-workshop/2-introduction-to-js-slides`.",
+      "Open `127.0.0.1:8000`. Check that the JavaScript workshop title appears and the right arrow advances to another slide. End the preview with `Ctrl+C`."
+    ],
+    "url": "https://github.com/biojs/js-beginners-workshop/tree/master/2-introduction-to-js-slides",
+    "repo": "biojs/js-beginners-workshop",
+    "target": "Website",
+    "legacy": true
+  },
+  "CASTOR": {
+    "kind": "local",
+    "url": "https://github.com/ASSERT-KTH/depclean/blob/HEAD/README.md",
+    "steps": [
+      "Use a disposable copy of a small Maven project. In its root folder run `mvn test-compile`.",
+      "Run `mvn se.kth.castor:depclean-maven-plugin:2.3.0:depclean`.",
+      "Look for the dependency report and compare it with `pom.xml` before considering a change."
+    ],
+    "repo": "ASSERT-KTH/depclean"
+  },
+  "CLiPS, University of Antwerp": {
+    "kind": "local",
+    "url": "https://github.com/clips/styloscope/blob/HEAD/README.md",
+    "steps": [
+      "Clone `clips/styloscope`. Its documented setup uses an older Python release, so create an isolated environment with `conda create -n styloscope python=3.9.18`.",
+      "Run `conda activate styloscope`, then `pip3 install -r requirements.txt` in the project folder.",
+      "Start `python app.py` and check that the Gradio interface loads at the local address it prints."
+    ],
+    "repo": "clips/styloscope"
+  },
+  "Canadian Centre for Computational Genomics": {
+    "kind": "local",
+    "repo": "c3g/c3g.github.io",
+    "url": "https://github.com/c3g/c3g.github.io/blob/HEAD/index.html",
+    "steps": [
+      "Install Python 3 and Git. For the public website, clone `c3g/c3g.github.io`, then open its root folder in your terminal. Check that `index.html` is there.",
+      "Start a private preview with `python3 -m http.server 8000 --bind 127.0.0.1`. Visit `127.0.0.1:8000` in your browser. Stop the server with Ctrl+C when finished.",
+      "Open the C3G Learning Resources homepage and follow its FAQ. Compare a heading with the copy in `faq.html`."
+    ],
+    "target": "Website"
+  },
+  "Celluloid": {
+    "kind": "local",
+    "steps": [
+      "Celluloid is an older, unmaintained Ruby library. Use an isolated Ruby environment with RubyGems and check that `ruby -v` and `gem -v` work.",
+      "Install the published release with `gem install celluloid -v 0.18.0 --no-document`.",
+      "Run `ruby -rcelluloid/version -e \"puts Celluloid::VERSION\"` and check for `0.18.0`. This checks the installed package version only."
+    ],
+    "url": "https://rubygems.org/gems/celluloid/versions/0.18.0",
+    "repo": "celluloid/celluloid",
+    "legacy": true
+  },
+  "Chapel": {
+    "kind": "local",
+    "url": "https://chapel-lang.org/docs/usingchapel/QUICKSTART.html",
+    "steps": [
+      "On a machine with Homebrew, install the compiler with `brew install chapel`. Other systems can use the package section of the quick start.",
+      "Save a Hello World example as `hello.chpl`, then run `chpl hello.chpl`.",
+      "Start `./hello` and check that the greeting appears."
+    ],
+    "repo": "chapel-lang/chapel"
+  },
+  "City of Boston": {
+    "kind": "local",
+    "url": "https://github.com/CityOfBoston/digital/blob/HEAD/README.md",
+    "steps": [
+      "Clone the City of Boston Digital Team’s `digital` repository and run `yarn install` at the root.",
+      "Enter `modules-js/react-fleet` and run `yarn watch`.",
+      "Check the compilation output for the shared React module and stop the watcher with `Ctrl+C`."
+    ],
+    "repo": "CityOfBoston/digital"
+  },
+  "Cockpit Project": {
+    "kind": "local",
+    "url": "https://github.com/cockpit-project/cockpit-project.github.io/blob/HEAD/README.md",
+    "steps": [
+      "Clone cockpit-project/cockpit-project.github.io to work on the public website. Follow the local section to install Ruby, Bundler and Jekyll for your operating system.",
+      "From the site directory run `bundle install`, then `bundle exec jekyll server`. Open the preview address and compare a release announcement with its Markdown file in _posts."
+    ],
+    "repo": "cockpit-project/cockpit-project.github.io",
+    "target": "Website"
+  },
+  "Copyleft Games": {
+    "kind": "local",
+    "url": "https://gitlab.com/copyleft-games/gnunited/-/blob/master/README.md",
+    "steps": [
+      "For a local build, try the Copyleft Games group’s GNUnited project. The 2017 GSoC archive covers older work. On Fedora, install Git and the build dependencies listed in the GNUnited README.",
+      "Run `git clone https://gitlab.com/copyleft-games/gnunited.git`, enter `gnunited` and run `git submodule update --init --recursive`.",
+      "From the project root, run `make -j2 BUILD_GIR=0 BUILD_EXAMPLES=0 BUILD_TESTS=0`. Look for `build/release/gnunited`. The exercise ends at compilation, before any server or account setup."
+    ]
+  },
+  "D Language Foundation": {
+    "kind": "local",
+    "url": "https://dlang.org/book/hello_world.html",
+    "steps": [
+      "Install the DMD compiler for your platform and save the book’s greeting program as `hello.d`.",
+      "Run `dmd -run hello.d`. Check the printed greeting against the book, then change the message and run it again."
+    ],
+    "repo": "dlang/dmd"
+  },
+  "DeepChem": {
+    "kind": "local",
+    "steps": [
+      "Preview DeepChem’s public website. With Git and Python 3, run `git clone --depth 1 https://github.com/deepchem/deepchem.github.io.git`.",
+      "Serve the static pages with `python3 -m http.server 8000 --bind 127.0.0.1 --directory deepchem.github.io`.",
+      "Visit `127.0.0.1:8000/about.html` and check that About Us and Licensing and Commercial Uses appear. Stop with `Ctrl+C`. The website works independently of the research library."
+    ],
+    "url": "https://github.com/deepchem/deepchem.github.io",
+    "repo": "deepchem/deepchem.github.io",
+    "target": "Website"
+  },
+  "Digital Impact Alliance (DIAL) at UN Foundation": {
+    "kind": "local",
+    "url": "https://gitlab.com/dial/digital-impact-exchange/exchange-front/-/raw/development/README.md",
+    "steps": [
+      "Clone the Digital Impact Exchange frontend’s `development` branch. Check the Node.js and Yarn requirements.",
+      "Follow `.env.example` to prepare `.env.development` using the project’s development settings, then run `yarn install`.",
+      "Run `yarn dev` and check that the frontend starts on `localhost:3002`."
+    ]
+  },
+  "Earth Science Information Partners": {
+    "kind": "local",
+    "url": "https://github.com/ESIPFed/pygeoweaver/blob/HEAD/README.md",
+    "steps": [
+      "Choose ESIP’s PyGeoWeaver project for a local Python exercise. Activate a fresh Python 3 environment and run `python -m pip install pygeoweaver`.",
+      "Run `gw --help` and check that it prints the available commands. This verifies the Python client without starting a GeoWeaver service."
+    ],
+    "repo": "ESIPFed/pygeoweaver"
+  },
+  "Environmental Data And Governance Initiative": {
+    "kind": "local",
+    "url": "https://github.com/edgi-govdata-archiving/web-monitoring-ui/blob/HEAD/README.md",
+    "steps": [
+      "Clone EDGI’s `web-monitoring-ui` repository and use the Node version in its installation notes.",
+      "Run `npm install` and copy `.env.example` to `.env` for the local settings.",
+      "Run `npm test` to check the interface before connecting it to any services."
+    ],
+    "repo": "edgi-govdata-archiving/web-monitoring-ui"
+  },
+  "FOSDEM": {
+    "kind": "local",
+    "url": "https://git.fosdem.org/FOSDEM/website",
+    "steps": [
+      "Clone the current FOSDEM website from its own Git server. With Nix installed, enter the checkout and run `nix develop`.",
+      "Run `just serve` and open the local address it prints.",
+      "Follow a news link and check that it stays under the conference year’s path."
+    ],
+    "target": "Website"
+  },
+  "Flashrom": {
+    "kind": "local",
+    "url": "https://www.flashrom.org/how_to_add_docs.html",
+    "steps": [
+      "Prepare the flashrom documentation sources and follow the linked Development Guide for build prerequisites, including Meson and Sphinx. Use `meson setup builddir -Ddocumentation=enabled` in a fresh checkout.",
+      "Run `meson compile -C builddir documentation`. Open the generated index in builddir/doc/html and check the links to the contributor guides. This builds only the handbook."
+    ],
+    "repo": "flashrom/flashrom",
+    "target": "Documentation"
+  },
+  "Free and Open Source Silicon Foundation": {
+    "kind": "local",
+    "url": "https://surfer-project.org/",
+    "steps": [
+      "Choose the Linux or Windows download in Surfer’s Installation section for a native desktop preview.",
+      "Launch the waveform viewer. Compare the desktop and web options listed on the site and check which version the project recommends for daily use."
+    ]
+  },
+  "GENIVI Alliance": {
+    "kind": "local",
+    "url": "https://github.com/COVESA/vehicle_signal_specification/blob/HEAD/BUILD.md",
+    "steps": [
+      "Clone COVESA’s Vehicle Signal Specification repository and follow the VSS Tools setup in `BUILD.md`.",
+      "From the checkout, run `make csv`.",
+      "Open the resulting CSV and compare one signal’s unit with its entry in `spec/units.yaml`."
+    ],
+    "repo": "COVESA/vehicle_signal_specification"
+  },
+  "Genes, Genomes and Variation": {
+    "kind": "local",
+    "steps": [
+      "Install Git and Docker with Compose. Clone `Ensembl/ensembl-website-help-and-docs` for the standalone Ensembl help server. Its container pins an older Node release.",
+      "In that checkout run `docker compose up --build`. Wait for the listening message on port 3000.",
+      "Open `localhost:3000/api/healthcheck` and check for `Doing fine`. Press `Ctrl+C` to stop the documentation preview."
+    ],
+    "url": "https://github.com/Ensembl/ensembl-website-help-and-docs/blob/HEAD/docker-compose.yaml",
+    "repo": "Ensembl/ensembl-website-help-and-docs",
+    "target": "Documentation"
+  },
+  "GitHub": {
+    "kind": "local",
+    "url": "https://github.com/github/docs/blob/HEAD/contributing/development.md",
+    "steps": [
+      "Use the Node version specified in `github/docs` and clone that repository.",
+      "Inside the `docs` folder, run `npm ci`, then `npm run build`.",
+      "Run `npm start`. Check that a documentation page opens at `localhost:4000`."
+    ],
+    "repo": "github/docs",
+    "target": "Documentation"
+  },
+  "GnuTLS": {
+    "kind": "local",
+    "steps": [
+      "For a preview of the public GnuTLS home page, use Linux with Git, Make, WML (Website META Language) and Perl’s `HTML::Parser` module.",
+      "Run `git clone https://gitlab.com/gnutls/web-pages.git`. In that fresh checkout build only the home page with `make public/index.html`.",
+      "Open `public/index.html` and check the Overview heading and news list. The rest of the website is outside this single-page build."
+    ],
+    "url": "https://gitlab.com/gnutls/web-pages/-/blob/master/Makefile",
+    "target": "Website"
+  },
+  "Green Navigation": {
+    "kind": "local",
+    "steps": [
+      "For a historical frontend build, clone `nav-e/nav-e`. Use an isolated Node.js and npm environment compatible with the old React Scripts 1.x project.",
+      "Run `npm install` and then `npm run build` in the checkout. Leave the map configuration unchanged.",
+      "Look for `build/index.html` and the compiled assets. Live route searches require separate services and are outside this build check."
+    ],
+    "url": "https://github.com/nav-e/nav-e/blob/HEAD/README.md",
+    "repo": "nav-e/nav-e",
+    "legacy": true
+  },
+  "INCF": {
+    "kind": "local",
+    "steps": [
+      "For INCF’s historical 2019 workshop website, install Git, Make, Ruby, RubyGems and Python 3. Clone `INCF/2019-10-17-sfn`.",
+      "Follow the template’s Jekyll setup with `gem install jekyll`. In the checkout run `make serve`.",
+      "Open `localhost:4000` and compare the venue on the rendered landing page with `index.md`."
+    ],
+    "url": "https://github.com/INCF/2019-10-17-sfn/blob/HEAD/README.md",
+    "repo": "INCF/2019-10-17-sfn",
+    "target": "Website",
+    "legacy": true
+  },
+  "Indic Project": {
+    "kind": "local",
+    "steps": [
+      "The original Indic Project collective has ended. Try WebIME from Varnam, one of its independent projects. Install Git, Node.js and Yarn Classic.",
+      "Clone `varnamproject/webIME`. In the checkout run `yarn install` and then `yarn dev`.",
+      "Open the local address printed by Vite. Check for the `WebIME embed preview` page title."
+    ],
+    "url": "https://github.com/varnamproject/webIME/blob/HEAD/README.md",
+    "repo": "varnamproject/webIME"
+  },
+  "InterMine": {
+    "kind": "local",
+    "url": "https://github.com/intermine/im-docs/blob/HEAD/README.md",
+    "steps": [
+      "Clone intermine/im-docs and install Node.js and Yarn as specified in Building locally. Run `yarn install` from the documentation repository.",
+      "Start the Docusaurus preview with `yarn start`. Choose a page from the sidebar and check that the Markdown headings appear in the same order in your browser."
+    ],
+    "repo": "intermine/im-docs",
+    "target": "Documentation"
+  },
+  "JSK Robotics Laboratory / The University of Tokyo": {
+    "kind": "local",
+    "url": "https://github.com/jsk-ros-pkg/jsk_visualization/blob/HEAD/jsk_rviz_plugins/README.md",
+    "steps": [
+      "Use a ROS workspace with JSK’s `jsk_rviz_plugins` package and RViz installed.",
+      "For ROS 2 run `ros2 launch jsk_rviz_plugins overlay_sample.launch.py`. For ROS 1 use `roslaunch jsk_rviz_plugins overlay_sample.launch`.",
+      "Compare the displayed overlays with the matching ROS version in the sample gallery."
+    ],
+    "repo": "jsk-ros-pkg/jsk_visualization"
+  },
+  "KNIME": {
+    "kind": "local",
+    "url": "https://docs.knime.com/ap/latest/analytics_platform_installation_guide/",
+    "steps": [
+      "Choose KNIME Analytics Platform for your operating system and follow the installation guide for that package.",
+      "Launch KNIME. On Linux, run the `knime` executable in the extracted directory.",
+      "Check that the workflow editor opens before trying the sample spreadsheet."
+    ]
+  },
+  "LAPPIS": {
+    "kind": "local",
+    "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr/-/raw/main/README.md",
+    "steps": [
+      "Clone the LAPPIS Brasil Participativo project and follow the Docker and Compose prerequisites in its Portuguese README.",
+      "In the project root, run `docker compose up` for the development environment.",
+      "Wait for the services to start and check that `localhost:3000` displays the Decidim site."
+    ]
+  },
+  "LibreHealth": {
+    "kind": "local",
+    "steps": [
+      "For LibreHealth’s community documentation, use Git, Make and Poetry with an isolated Python 3.9 environment matching this older build.",
+      "Run `git clone https://gitlab.com/librehealth/documentation/community-documentation.git`. From that checkout run `poetry install --no-root`.",
+      "Run `make html` and open `_build/html/index.html`. Check that the LibreHealth Community Documentation heading appears."
+    ],
+    "url": "https://gitlab.com/librehealth/documentation/community-documentation/-/blob/master/.gitlab-ci.yml",
+    "target": "Documentation",
+    "legacy": true
+  },
+  "MGGG Redistricting Lab": {
+    "kind": "local",
+    "url": "https://gerrychain.readthedocs.io/en/latest/user/install/",
+    "steps": [
+      "Run `python -m venv .venv` in a new folder and activate the environment using the instructions for your system.",
+      "Run `pip install gerrychain` and then `python -c \"import gerrychain\"`. A successful import returns to the prompt without an error."
+    ],
+    "repo": "mggg/GerryChain"
+  },
+  "Machine Learning for Science (ML4SCI)": {
+    "kind": "local",
+    "steps": [
+      "With Git installed, run `git clone --filter=blob:none --sparse https://github.com/ML4SCI/DeepLense.git` and enter `DeepLense`.",
+      "Run `git sparse-checkout set DeepLense_Physics_Informed_SSL_Susmit_Neogi`. Enter the new folder and activate a Python 3.11 virtual environment.",
+      "Install this experiment’s packages with `python -m pip install -r requirements.txt`.",
+      "Run `python -m experiments.classification.frozen_encoder --help`. Check the command options without downloading a training dataset."
+    ],
+    "url": "https://github.com/ML4SCI/DeepLense/blob/HEAD/DeepLense_Physics_Informed_SSL_Susmit_Neogi/README.md",
+    "repo": "ML4SCI/DeepLense"
+  },
+  "Mayor's Office of New Urban Mechanics": {
+    "kind": "local",
+    "steps": [
+      "For the Boston Crowdsourced Map frontend, install Git and Node.js with npm. Clone `monum/crowdsourced-map`.",
+      "In the checkout run `npm install` followed by `npm run build` in a Linux or macOS terminal.",
+      "Check for `build/index.html` and the compiled assets. This checks the frontend build only. The live map and submissions need separate service accounts."
+    ],
+    "url": "https://github.com/monum/crowdsourced-map/blob/HEAD/README.md",
+    "repo": "monum/crowdsourced-map"
+  },
+  "MediaPipe": {
+    "kind": "local",
+    "url": "https://ai.google.dev/edge/mediapipe/solutions/setup_python",
+    "steps": [
+      "Create and activate a virtual environment with a Python version listed in MediaPipe’s setup guide.",
+      "Run `python -m pip install mediapipe`.",
+      "In Python, enter `import mediapipe as mp`. Check that the import succeeds before adding a model."
+    ],
+    "repo": "google-ai-edge/mediapipe"
+  },
+  "Microkernel devroom": {
+    "kind": "local",
+    "steps": [
+      "The 2017 devroom featured several projects. To preview the Redox OS book, install Git and the mdBook command-line tool.",
+      "Clone `redox-os/book` and run `mdbook serve` from the checkout.",
+      "Open `localhost:3000`. Check that a chapter link from the table of contents loads its heading."
+    ],
+    "url": "https://github.com/redox-os/book/blob/HEAD/README.md",
+    "repo": "redox-os/book",
+    "target": "Documentation"
+  },
+  "Named Data Networking Project": {
+    "kind": "local",
+    "url": "https://docs.named-data.net/ndn-cxx/current/INSTALL.html",
+    "steps": [
+      "Try the Named Data Networking project’s ndn-cxx tutorial build. Get the source and install the guide’s build and documentation dependencies, including Sphinx and the Furo theme.",
+      "In the source directory run `./waf configure`, then `./waf sphinx`. Open the tutorial index under build/docs and check the navigation between lessons."
+    ],
+    "repo": "named-data/ndn-cxx"
+  },
+  "Nmap Security Scanner": {
+    "kind": "archive",
+    "url": "https://summerofcode.withgoogle.com/archive/2017/organizations/5603880054292480",
+    "steps": [
+      "Google’s archived 2017 organization entry documents a past program. This walkthrough is limited to that community history.",
+      "Find the year on the listing and compare its description with the project list. Keep any summary explicitly tied to 2017."
+    ],
+    "limit": "The project’s public documentation and translation FAQ provide published reference material. We could not verify an independent website or community documentation preview separate from the scanner."
+  },
+  "Open Bioinformatics Foundation (OBF)": {
+    "kind": "local",
+    "url": "https://github.com/OBF/OBF.github.io/blob/HEAD/README.md",
+    "steps": [
+      "Install Hugo and clone OBF/OBF.github.io for the foundation’s public website. From the checkout run `git submodule update --init themes/beautifulhugo` to get its theme.",
+      "Run `hugo server` and visit `localhost:1313/`. Change one heading in your local copy and check that Hugo refreshes the page."
+    ],
+    "repo": "OBF/OBF.github.io",
+    "target": "Website"
+  },
+  "Open Data Kit": {
+    "kind": "local",
+    "url": "https://github.com/getodk/collect/blob/HEAD/README.md",
+    "steps": [
+      "Install Git and Android Studio, then open an ODK Collect checkout in Android Studio.",
+      "Let the project finish importing its Gradle settings. Follow the linked extra instructions on Windows.",
+      "Run the tests under `collect_app/src/test/java` and check the test report before connecting a phone."
+    ],
+    "repo": "getodk/collect"
+  },
+  "Open Genome Informatics": {
+    "kind": "local",
+    "repo": "GMOD/gmod.github.io",
+    "url": "https://github.com/GMOD/gmod.github.io/blob/HEAD/_config.yml",
+    "steps": [
+      "To work on the Open Genome Informatics website, install Git and Ruby with RubyGems. Clone `GMOD/gmod.github.io` and open the folder containing `_config.yml`.",
+      "In a project-specific Ruby environment run `gem install jekyll jekyll-redirect-from` for the site generator and its configured theme or plugin. Run `jekyll serve` and open the local address it prints.",
+      "Open the generated page for `wiki/Main_Page.md` and compare its headings against the source. Links inherited from the older wiki may need checking."
+    ],
+    "target": "Website"
+  },
+  "Open States": {
+    "kind": "local",
+    "url": "https://github.com/openstates/openstates-core/blob/HEAD/README.md",
+    "steps": [
+      "Clone `openstates/openstates-core` and install the `uv` package manager linked under Debugging.",
+      "Run `uv sync` at the repository root.",
+      "Check that `.venv` exists and compare `uv run python --version` with the project’s `.python-version`."
+    ],
+    "repo": "openstates/openstates-core"
+  },
+  "OpenCensus": {
+    "kind": "local",
+    "steps": [
+      "OpenCensus merged into OpenTelemetry. For the archived website, use Git and the legacy Hugo 0.31.1 release specified in the README.",
+      "Clone `census-instrumentation/opencensus-website` and run `hugo` followed by `hugo serve` inside it.",
+      "Visit `localhost:1313` and check that the historical OpenCensus home page renders. Treat the old SDK examples as historical material."
+    ],
+    "url": "https://github.com/census-instrumentation/opencensus-website/blob/HEAD/README.md",
+    "repo": "census-instrumentation/opencensus-website",
+    "target": "Website",
+    "legacy": true
+  },
+  "OpenHMD": {
+    "kind": "local",
+    "steps": [
+      "OpenHMD is unmaintained. For a historical build exercise on Linux, install Git, a C compiler, Make, CMake and the HIDAPI development files.",
+      "Clone `OpenHMD/OpenHMD`. In the checkout run `mkdir build`, `cd build` and `cmake ..`.",
+      "Run `make`. Check that the `openhmd` library and `simple` example build. Stop before system installation or attaching hardware."
+    ],
+    "url": "https://github.com/OpenHMD/OpenHMD/blob/HEAD/README.md",
+    "repo": "OpenHMD/OpenHMD",
+    "legacy": true
+  },
+  "OpenMS Inc": {
+    "kind": "local",
+    "steps": [
+      "Install Git and Hugo Extended 0.155.0. Clone `OpenMS/OpenMS-website` to work on the public OpenMS site.",
+      "Run `git submodule update --init --recursive` in the checkout, then `hugo server`.",
+      "Open `localhost:1313` and follow a news link. Compare the entry with its source using the website’s `docs/README.md`."
+    ],
+    "url": "https://github.com/OpenMS/OpenMS-website/blob/HEAD/README.md",
+    "repo": "OpenMS/OpenMS-website",
+    "target": "Website"
+  },
+  "Orcasound": {
+    "kind": "local",
+    "url": "https://github.com/orcasound/orcasite/blob/HEAD/README.md",
+    "steps": [
+      "Install Docker with Compose and clone the Orcasound website repository, `orcasound/orcasite`.",
+      "At the repository root, run `docker compose up` and wait for startup to finish.",
+      "Open `localhost:3000` and check that the listening website loads."
+    ],
+    "repo": "orcasound/orcasite",
+    "target": "Website"
+  },
+  "PAL Robotics": {
+    "kind": "local",
+    "url": "https://github.com/pal-robotics/tiago_tutorials/blob/HEAD/README.md",
+    "steps": [
+      "With Docker installed, open a checkout of the PAL Robotics TIAGo tutorials.",
+      "Run `docker build --no-cache -t tiago_tutorials_docker .` in the `tiago_tutorials` directory.",
+      "Check for `tiago_tutorials_docker` in your local image list. This image is for tutorials only."
+    ],
+    "repo": "pal-robotics/tiago_tutorials"
+  },
+  "Physical Web Project": {
+    "kind": "local",
+    "steps": [
+      "Google archived this project in 2022. With Git and Python 3, create an empty preview folder and run `git clone --branch gh-pages --single-branch https://github.com/google/physical-web.git physical-web` inside it.",
+      "Stay in the parent preview folder so the website’s `physical-web/` asset paths work. Run `python3 -m http.server --bind 127.0.0.1`.",
+      "Open `127.0.0.1:8000/physical-web/` and check the page title and FAQ link. Stop the static site with `Ctrl+C`."
+    ],
+    "url": "https://github.com/google/physical-web/tree/gh-pages",
+    "repo": "google/physical-web",
+    "target": "Website",
+    "legacy": true
+  },
+  "Processing Foundation": {
+    "kind": "local",
+    "url": "https://p5js.org/tutorials/setting-up-your-environment/",
+    "steps": [
+      "Install the `p5.js 2.x Project Generator` extension in VS Code.",
+      "Run `Create a new p5.js 2.x Project` from the Command Palette and select a local folder.",
+      "Right-click `index.html`, open it with Live Server and look for the starter 800 × 600 canvas."
+    ],
+    "repo": "processing/p5.js"
+  },
+  "Public Lab": {
+    "kind": "local",
+    "steps": [
+      "For Public Lab’s image overlay demo, install Git, Node.js and npm. Clone `publiclab/Leaflet.DistortableImage` and enter the repository root.",
+      "Run `npm install`, then `npx http-server . -a 127.0.0.1 -p 8080`. Leave the server running and stay online for map tiles.",
+      "Open `127.0.0.1:8080/examples/index.html`. Drag a marker on the example image and check that the image changes shape."
+    ],
+    "url": "https://github.com/publiclab/Leaflet.DistortableImage",
+    "repo": "publiclab/Leaflet.DistortableImage"
+  },
+  "Quill.org": {
+    "kind": "local",
+    "steps": [
+      "For Quill’s punctuation library, install Node.js with npm. Open a new folder in a terminal and run `npm init -y` and `npm install quill-string-normalizer`.",
+      "Run `node` to open the JavaScript prompt. Enter `require(\"quill-string-normalizer\").stringNormalize(\"“Hello”\")` and check that the curly quotation marks become straight ones."
+    ],
+    "url": "https://github.com/empirical-org/quill-string-normalizer",
+    "repo": "empirical-org/quill-string-normalizer"
+  },
+  "React Native Elements": {
+    "kind": "local",
+    "url": "https://reactnativeelements.com/docs/installation",
+    "steps": [
+      "Open an existing Expo project with Node.js and npm. Check the guide’s peer dependencies for your Expo version.",
+      "Run `npm install @rneui/themed @rneui/base` from the project folder.",
+      "Run `npm ls @rneui/themed @rneui/base` and check that both packages have installed versions."
+    ],
+    "repo": "react-native-elements/react-native-elements"
+  },
+  "Responsible AI and Human Centred Technology": {
+    "kind": "local",
+    "url": "https://github.com/tensorflow/model-analysis/blob/HEAD/README.md",
+    "steps": [
+      "For TensorFlow Model Analysis, activate a clean virtual environment with a supported Python version.",
+      "Run `python -m pip install tensorflow-model-analysis`.",
+      "Open Python and try `import tensorflow_model_analysis as tfma`. Check that the import finishes without an error."
+    ],
+    "repo": "tensorflow/model-analysis"
+  },
+  "SPDX": {
+    "kind": "local",
+    "url": "https://github.com/spdx/tools-python/blob/HEAD/README.md",
+    "steps": [
+      "Clone `spdx/tools-python` and activate a Python virtual environment at the repository root.",
+      "Install the checkout with `pip install .`.",
+      "Run `pyspdxtools -i tests/spdx/data/SPDXJSONExample-v2.3.spdx.json` and check the sample for validation errors."
+    ],
+    "repo": "spdx/tools-python"
+  },
+  "Samba": {
+    "kind": "local",
+    "steps": [
+      "For a preview of Samba’s older DocBook documentation, install Git, GNU Make, Autoconf and `xsltproc` on Linux. Clone `samba-team/samba` and enter `docs-xml` inside the repository.",
+      "Run `make help` to check the supported documentation targets. Use `make html` to produce HTML only.",
+      "Open `output/htmldocs/index.html` in a browser and check for the documentation index."
+    ],
+    "url": "https://github.com/samba-team/samba/blob/master/docs-xml/README",
+    "repo": "samba-team/samba",
+    "target": "Documentation",
+    "legacy": true
+  },
+  "Semi Technologies": {
+    "kind": "local",
+    "url": "https://docs.weaviate.io/weaviate/quickstart/local",
+    "steps": [
+      "Save the Weaviate quickstart’s Docker Compose example in a new folder. It allows anonymous access. Use an isolated test machine and bind each published port to loopback only, for example `127.0.0.1:8080:8080`. Use only sample data.",
+      "Run `docker compose up -d` there, then check `docker compose ps` for Weaviate and Ollama.",
+      "Use the guide’s readiness check and look for HTTP 200."
+    ],
+    "repo": "weaviate/weaviate"
+  },
+  "Software Heritage": {
+    "kind": "local",
+    "url": "https://docs.softwareheritage.org/devel/getting-started/using-docker.html",
+    "steps": [
+      "Install Docker with Compose 2.24.4 or later. Clone `https://gitlab.softwareheritage.org/swh/devel/swh-environment.git`.",
+      "Run `./bin/update` from `swh-environment`. Enter its `docker` directory and run `docker compose up -d`.",
+      "Run `docker compose port nginx 80` and open the assigned port on localhost to check the archive interface."
+    ]
+  },
+  "Space @ Virginia Tech": {
+    "kind": "local",
+    "url": "https://github.com/SuperDARN/pydarn/blob/HEAD/README.md",
+    "steps": [
+      "For the modern SuperDARN plotting library, activate a Python virtual environment and run `pip install pydarn`.",
+      "In Python, run `import pydarn` and `import matplotlib.pyplot as plt`. Check both imports against the summary plot example before opening a data file."
+    ],
+    "repo": "SuperDARN/pydarn"
+  },
+  "Stony Brook University Biomedical Informatics": {
+    "kind": "local",
+    "steps": [
+      "For the department’s 2017 workshop web demo, install Node.js with npm and download `SBU-BMI/helloRoute`. Open the extracted project folder in a terminal.",
+      "Run `npm install`, then `npm start`. Look for the message that helloRoute is listening on port 3000.",
+      "Visit `localhost:3000` and check for the greeting from the root page. This example only demonstrates web page routing."
+    ],
+    "url": "https://github.com/SBU-BMI/helloRoute",
+    "repo": "SBU-BMI/helloRoute",
+    "target": "Website",
+    "legacy": true
+  },
+  "Systers, an Anita Borg Institute community": {
+    "kind": "local",
+    "url": "https://github.com/anitab-org/mentorship-backend/blob/HEAD/README.md",
+    "steps": [
+      "Clone `anitab-org/mentorship-backend`, activate a Python virtual environment and run `pip install -r requirements.txt`.",
+      "Create a local `.env` from `.env.template` and follow the guide’s test configuration instructions.",
+      "Run `python -m unittest discover tests` and check the number of tests and failures."
+    ],
+    "repo": "anitab-org/mentorship-backend"
+  },
+  "The FreeBSD Project": {
+    "kind": "local",
+    "url": "https://docs.freebsd.org/en/books/fdp-primer/overview/",
+    "steps": [
+      "On FreeBSD, install the documentation toolchain with `pkg install docproj`. From your home directory run `git clone https://git.FreeBSD.org/doc.git doc`.",
+      "Enter `doc/documentation/` and run `make DOC_LANG=en`.",
+      "Find one rendered book under `public/en/books/` and compare its title with the source."
+    ],
+    "repo": "freebsd/freebsd-doc",
+    "target": "Documentation"
+  },
+  "The Monarch Initiative": {
+    "kind": "local",
+    "url": "https://github.com/monarch-initiative/monarch-documentation/blob/main/README.md",
+    "steps": [
+      "Clone the Monarch documentation repository and prepare Python 3.12 or later, uv and Make. Run `uv venv` and `uv pip install .` in the checkout.",
+      "Run `make build-docs` and inspect the generated docs folder. Compare a heading in a page under src/docs with its generated copy."
+    ],
+    "repo": "monarch-initiative/monarch-documentation",
+    "target": "Documentation"
+  },
+  "The Vega Project at the University of Washington": {
+    "kind": "local",
+    "url": "https://github.com/vega/vega-lite/blob/HEAD/CONTRIBUTING.md",
+    "steps": [
+      "Install Node.js, clone `vega/vega-lite` and run `npm install` inside the checkout.",
+      "Run `npm run build` and look for the regenerated `vega-lite-schema.json`.",
+      "Run `npm test` and check the unit test summary."
+    ],
+    "repo": "vega/vega-lite"
+  },
+  "Tungsten Fabric": {
+    "kind": "local",
+    "steps": [
+      "Download `tungstenfabric/docs` and open it in a terminal with a fresh Python 3 virtual environment. Install the documentation tools with `python -m pip install sphinx tox`.",
+      "Run `tox -e docs` from the folder containing `tox.ini`. This uses the project’s older Sphinx configuration.",
+      "Open `_build/html/index.html` and check that the documentation contents page loads."
+    ],
+    "url": "https://github.com/tungstenfabric/docs",
+    "repo": "tungstenfabric/docs",
+    "target": "Documentation"
+  },
+  "Unicode, Inc.": {
+    "kind": "local",
+    "url": "https://unicode-org.github.io/icu/userguide/icu4j/",
+    "steps": [
+      "Install the JDK and Maven versions listed for your ICU4J release. Clone `unicode-org/icu`.",
+      "For ICU 79 or later, run `mvn install -f icu4j/main/core` from the repository root to build the Java core module.",
+      "Find the core module in Maven’s summary and check for `BUILD SUCCESS`."
+    ],
+    "repo": "unicode-org/icu"
+  },
+  "Wellcome Sanger Tree of Life": {
+    "kind": "orientation",
+    "url": "https://github.com/sanger-tol",
+    "steps": [
+      "The Tree of Life programme has separate projects with their own setup guides. Start with the organization’s public overview and contributor guidelines.",
+      "Read the AI policy and identify the rules that apply to a proposed documentation edit before drafting it."
+    ],
+    "preview": {
+      "url": "https://github.com/sanger-tol/pipelines-website/blob/HEAD/markdown/about.md",
+      "steps": [
+        "Install Pandoc and download `sanger-tol/pipelines-website` to preview its public About page. The full portal uses internal packages, so this exercise builds a standalone document.",
+        "In the project root, run `pandoc -s markdown/about.md -o about.html`.",
+        "Open `about.html` and check the Introduction and team headings. The project website’s navigation and styling are separate."
+      ]
+    }
+  },
+  "XMPP Standards Foundation": {
+    "kind": "local",
+    "url": "https://github.com/xsf/xeps/blob/HEAD/Makefile",
+    "steps": [
+      "For an editorial preview, clone `xsf/xeps` and check that Make, `xmllint` and `xsltproc` are installed.",
+      "Run `make help` in the checkout to locate the HTML target, then run `make html`.",
+      "Open a document under `build/` and compare its headings with the corresponding XML file."
+    ],
+    "repo": "xsf/xeps",
+    "target": "Documentation"
+  },
+  "Xen Project": {
+    "kind": "local",
+    "url": "https://github.com/xen-project/xen/blob/HEAD/docs/Makefile",
+    "steps": [
+      "Build Xen’s developer handbook independently of the hypervisor. Clone the Xen repository and install GNU Make and Python’s Sphinx documentation builder.",
+      "From the source root run `make -C docs sphinx-html`. Open docs/sphinx/html/index.html and check that a chapter link opens a local page."
+    ],
+    "repo": "xen-project/xen",
+    "target": "Documentation"
+  },
+  "Zenodo": {
+    "kind": "local",
+    "url": "https://github.com/zenodo/zenodo-rdm/blob/HEAD/README.md",
+    "steps": [
+      "Install uv, Docker, Node.js 24, pnpm 12 and the listed libvips dependencies. Clone `zenodo/zenodo-rdm` and enter the checkout.",
+      "Run `uv tool install invenio-cli` followed by `invenio-cli check-requirements --development`. Resolve missing tools before continuing.",
+      "Run `invenio-cli install`, `invenio-cli services setup` and `invenio-cli run` in order. Open the local address it reports and check the home page."
+    ],
+    "repo": "zenodo/zenodo-rdm"
+  },
+  "cBioPortal for Cancer Genomics": {
+    "kind": "local",
+    "steps": [
+      "For a preview of the archived cBioPortal documentation, install Node.js and npm. Create a fresh practice folder, run `npm install retypeapp` inside it and check `npx retype --version`.",
+      "Download `cBioPortal/documentation` inside your practice folder. Enter the directory containing `retype.yml` and run `npx retype start`.",
+      "Check that the local site opens with the cBioPortal Docs title and navigation. These are archived manual pages."
+    ],
+    "url": "https://github.com/cBioPortal/documentation",
+    "repo": "cBioPortal/documentation",
+    "target": "Documentation",
+    "legacy": true
+  },
+  "coreboot": {
+    "kind": "local",
+    "url": "https://doc.coreboot.org/getting_started/writing_documentation.html",
+    "steps": [
+      "Preview the coreboot handbook without board hardware. Create a Python virtual environment and install Sphinx, myst-parser and sphinx-rtd-theme as listed under Option 2.",
+      "From the checkout’s Documentation folder run `make`. Open _build/html/index.html and check that Writing Documentation appears in the navigation."
+    ],
+    "repo": "coreboot/coreboot",
+    "target": "Documentation"
+  },
+  "gVisor": {
+    "kind": "local",
+    "steps": [
+      "For the gVisor project website, use Linux with Git, GNU Make and Docker running. Clone `gvisor/gvisor` and open the repository root.",
+      "Run `make website-server`. This builds the website with the project’s containerized tools and starts a local preview.",
+      "Visit `localhost:8080` and check that the homepage and blog navigation appear. This previews the website only."
+    ],
+    "url": "https://github.com/gvisor/gvisor/blob/master/Makefile#L884-L904",
+    "repo": "gvisor/gvisor",
+    "target": "Website"
+  },
+  "libvirt": {
+    "kind": "local",
+    "url": "https://libvirt.org/compiling.html",
+    "steps": [
+      "Get the libvirt source and install Meson, Ninja and the build dependencies for your platform.",
+      "Run `meson setup build` from the source directory, then `ninja -C build`.",
+      "Run `ninja -C build test` and check the totals for passed, skipped and failed tests."
+    ]
+  },
+  "oVirt": {
+    "kind": "local",
+    "url": "https://github.com/oVirt/ovirt-site/blob/HEAD/CONTRIBUTING.md",
+    "steps": [
+      "For the project website, clone `oVirt/ovirt-site` and run `git submodule init` and `git submodule update` inside the checkout.",
+      "With Docker running, use `docker build -t ovirt-site .` and follow the guide’s container preview command for your system.",
+      "Wait for Jekyll’s ready message. Open `localhost:4000` and check that a page you recognize renders."
+    ],
+    "repo": "oVirt/ovirt-site",
+    "target": "Website"
+  },
+  "sktime": {
+    "kind": "local",
+    "url": "https://github.com/sktime/sktime/blob/HEAD/README.md",
+    "steps": [
+      "Activate a Python virtual environment and run `pip install \"sktime[forecasting]\"`.",
+      "In Python, enter `from sktime.datasets import load_airline` and then `y = load_airline()`.",
+      "Inspect `y.head()` and check for monthly passenger counts before continuing the forecasting example."
+    ],
+    "repo": "sktime/sktime"
+  },
+  "xpra": {
+    "kind": "local",
+    "url": "https://github.com/Xpra-org/xpra/blob/HEAD/README.md",
+    "steps": [
+      "Use Xpra’s official download table to pick the Windows installer or the macOS disk image that matches your processor.",
+      "Install and open the desktop app. Check that the launcher opens locally, then close it without connecting to another machine."
+    ],
+    "repo": "Xpra-org/xpra"
+  },
+  "ASCEND": {
+    "kind": "local",
+    "url": "https://ascend4.org/Building_ASCEND",
+    "steps": [
+      "On Ubuntu 24.04, follow the ASCEND build dependency list, including SCons, and clone `ascend4/ascend4`.",
+      "Run `scons` from the checkout. Then run `./a4 open models/johnpye/fprops/brayton_fprops.a4c -m brayton_regen` and check that the model window opens."
+    ],
+    "repo": "ascend4/ascend4"
+  },
+  "Amahi": {
+    "kind": "local",
+    "steps": [
+      "Preview Amahi’s older installation guide with Git and a current standalone Jekyll installation. Start in a fresh folder and run `git clone https://github.com/amahi/docs.git`. The repository’s Ruby 2.4 environment is obsolete.",
+      "Stay in the parent folder and run `jekyll build --safe --source docs --destination preview` to render the pages independently of the old bundle.",
+      "Open `preview/index.html` and check that Overview of Installation and Requirements are visible. This exercise needs no server account or Android app settings."
+    ],
+    "url": "https://github.com/amahi/docs/blob/master/NOTES.md",
+    "repo": "amahi/docs",
+    "target": "Documentation",
+    "legacy": true
+  },
+  "Apertus Association": {
+    "kind": "local",
+    "url": "https://github.com/apertus-open-source-cinema/AXIOM-Recorder",
+    "steps": [
+      "Install Rust with Cargo and clone `apertus-open-source-cinema/axiom-recorder`.",
+      "From the repository root run `cargo build --release --all`. Try `target/release/cli from-cli --help` and check for the pipeline arguments before using any camera hardware."
+    ],
+    "repo": "apertus-open-source-cinema/axiom-recorder"
+  },
+  "Berkman Klein Center for Internet and Society": {
+    "kind": "local",
+    "url": "https://github.com/harvard-lil/perma/blob/main/developer.md#installing-perma",
+    "steps": [
+      "For the center’s Perma.cc project, install Git, Docker and mkcert. Follow the developer guide’s local hostname setup and clone `harvard-lil/perma`.",
+      "In `perma`, run `docker compose pull`, `docker compose up -d` and `bash init.sh` in order.",
+      "Run `docker compose exec web invoke run` and check that the Perma home page opens at `https://perma.test:8000/`."
+    ],
+    "repo": "harvard-lil/perma"
+  },
+  "Biomedical Informatics, Emory University": {
+    "kind": "local",
+    "steps": [
+      "Preview the Sharma Lab’s older Emory website. Install Git and Python 3, then run `git clone --depth 1 https://github.com/sharmalab/sharmalab.github.io.git`.",
+      "Run `python3 -m http.server 8000 --bind 127.0.0.1 --directory sharmalab.github.io`.",
+      "Open `127.0.0.1:8000` and select Team. Check that the browser loads `team.html` locally and the page styling carries over. Stop with `Ctrl+C`."
+    ],
+    "url": "https://github.com/sharmalab/sharmalab.github.io",
+    "repo": "sharmalab/sharmalab.github.io",
+    "target": "Website",
+    "legacy": true
+  },
+  "CBMI@UTHSC": {
+    "kind": "local",
+    "steps": [
+      "Rebuild CBMI’s historical ACF Workshop landing page using GitHub Pages’ Jekyll plugins. With Git, Ruby and Bundler installed, run `git clone https://github.com/cbmi-uthsc/ACF-Workshop.git` and `cd ACF-Workshop`.",
+      "Create a local Gemfile with `bundle init`. Run `bundle add github-pages --group jekyll_plugins` and `bundle exec jekyll build`.",
+      "Open `_site/index.html` and check for ACF Resource Access. Compare it with the published page. The workshop references a video missing from the repository, so playback is outside this preview."
+    ],
+    "url": "https://github.com/cbmi-uthsc/ACF-Workshop",
+    "repo": "cbmi-uthsc/ACF-Workshop",
+    "target": "Website",
+    "legacy": true
+  },
+  "CVAT": {
+    "kind": "local",
+    "url": "https://docs.cvat.ai/docs/administration/community/basics/installation/",
+    "steps": [
+      "Install Docker with Compose, then clone `cvat-ai/cvat` and open the `cvat` directory.",
+      "Run `docker compose up -d` and follow the guide’s local account setup. Open `localhost:8080` and confirm the CVAT sign-in screen loads."
+    ],
+    "repo": "cvat-ai/cvat"
+  },
+  "Carbon Language": {
+    "kind": "local",
+    "url": "https://github.com/carbon-language/carbon-lang",
+    "steps": [
+      "On a supported Linux system, download and unpack a Carbon nightly toolchain from the README’s release link. Check its system library requirements.",
+      "Copy `forty_two.carbon` from Getting started and use the example compile and link commands with your unpacked version.",
+      "Run `./forty_two` and check that it prints `42`."
+    ],
+    "repo": "carbon-language/carbon-lang"
+  },
+  "Center for Research in Open Source Software (CROSS)": {
+    "kind": "local",
+    "url": "https://github.com/ucsc-ospo/ucsc-ospo.github.io",
+    "steps": [
+      "For the successor UC Santa Cruz OSPO website, install Git, Go and Hugo Extended 0.119.0. The README flags compatibility issues with newer Hugo versions.",
+      "Clone `ucsc-ospo/ucsc-ospo.github.io` and run `hugo server` in the checkout. Open the local address it prints and verify that the OSRE project list loads."
+    ],
+    "repo": "ucsc-ospo/ucsc-ospo.github.io",
+    "target": "Website"
+  },
+  "Chromium": {
+    "kind": "local",
+    "url": "https://chromium.googlesource.com/chromium/src/+/main/docs/linux/build_instructions.md",
+    "steps": [
+      "Check the Linux build guide’s disk and memory requirements. Install `depot_tools` and follow Get the code to fetch Chromium into a new directory.",
+      "In `src`, finish the build dependency and hook steps, then run `gn gen out/Default`.",
+      "Run `autoninja -C out/Default chrome` and check that it creates the `out/Default/chrome` executable."
+    ],
+    "repo": "chromium/chromium"
+  },
+  "CiviCRM": {
+    "kind": "local",
+    "url": "https://docs.civicrm.org/installation/en/latest/wordpress/",
+    "steps": [
+      "Start with a local WordPress test site that meets CiviCRM’s PHP and database requirements. Download the CiviCRM package for WordPress.",
+      "Upload and activate the plugin, then open Settings → CiviCRM Installer. Complete its checks and confirm you can open CiviCRM from the admin menu."
+    ],
+    "repo": "civicrm/civicrm-core"
+  },
+  "Computational Biology @ University of Nebraska-Lincoln": {
+    "kind": "local",
+    "steps": [
+      "Choose Helikar Lab’s standalone interactive ccNetViz logo. With Git and Python 3 installed, run `git clone https://github.com/HelikarLab/ccNetViz-logo.git`.",
+      "From the same folder run `python3 -m http.server 8000 --bind 127.0.0.1 --directory ccNetViz-logo`.",
+      "Visit `127.0.0.1:8000` and move the slider. Check that the drawing changes, then stop the local preview with `Ctrl+C`."
+    ],
+    "url": "https://github.com/HelikarLab/ccNetViz-logo",
+    "repo": "HelikarLab/ccNetViz-logo",
+    "target": "Website"
+  },
+  "Creative Commons": {
+    "kind": "local",
+    "url": "https://github.com/creativecommons/ccos-website-source",
+    "steps": [
+      "Install Pipenv, Node.js and npm. Clone `creativecommons/ccos-website-source`, which contains the editable website files.",
+      "In the checkout run `pipenv install --dev`, then `pipenv run lektor server -f webpack`. Open `127.0.0.1:5000/` and check the page and styles load."
+    ],
+    "repo": "creativecommons/ccos-website-source",
+    "target": "Website"
+  },
+  "DBpedia": {
+    "kind": "local",
+    "url": "https://github.com/dbpedia/extraction-framework/blob/master/documentation/debug.md",
+    "steps": [
+      "For the documented DBpedia extraction framework build, check the guide’s Java and Maven versions. Compare these with the requirements in your selected revision.",
+      "Clone `dbpedia/extraction-framework`, enter the checkout and run `mvn install`. Check the test results and look for the build summary."
+    ],
+    "repo": "dbpedia/extraction-framework"
+  },
+  "Department of Biomedical Informatics, Emory University": {
+    "kind": "local",
+    "steps": [
+      "For a historical Emory Biomedical Informatics lab website, install Git and Python 3. Run `git clone https://github.com/sharmalab/sharmalab.github.io.git`.",
+      "Run `cd sharmalab.github.io` and `python3 -m http.server 8000 --bind 127.0.0.1`. Keep the terminal open.",
+      "Visit `127.0.0.1:8000` and follow Team. Check that the local page shows the SharmaLab heading and styles, then use Home to return."
+    ],
+    "url": "https://github.com/sharmalab/sharmalab.github.io",
+    "repo": "sharmalab/sharmalab.github.io",
+    "target": "Website",
+    "legacy": true
+  },
+  "Discourse": {
+    "kind": "local",
+    "url": "https://meta.discourse.org/t/install-discourse-for-development-using-docker/102009",
+    "steps": [
+      "Start Docker, clone `discourse/discourse` and run `d/boot_dev --init` in the checkout. Complete the prompts for a local administrator.",
+      "Run `d/rails s` in one terminal and `d/dev --only ember` in another. Check that the forum opens at `localhost:3000`."
+    ],
+    "repo": "discourse/discourse"
+  },
+  "Elastic": {
+    "kind": "local",
+    "url": "https://www.elastic.co/docs/deploy-manage/deploy/self-managed/local-development-installation-quickstart",
+    "steps": [
+      "Install Docker Compose and use Elastic’s local development quickstart for a disposable practice environment.",
+      "Follow the `start-local` instructions for Elasticsearch and Kibana. Open `localhost:5601` and check that Kibana loads. Keep this setup off production systems."
+    ],
+    "repo": "elastic/kibana"
+  },
+  "Eta": {
+    "kind": "local",
+    "url": "https://eta-lang.org/docs/user-guides/eta-user-guide/installation/source",
+    "steps": [
+      "Use the Eta source guide for your operating system. Install Stack and a Java development kit, and check that `javac` and `java` are available.",
+      "Clone the project with submodules and follow the platform installation steps. Check `eta --version` and `etlas --version` in a new terminal."
+    ],
+    "repo": "typelead/eta"
+  },
+  "FRRouting": {
+    "kind": "local",
+    "repo": "FRRouting/frr",
+    "url": "https://docs.frrouting.org/projects/dev-guide/en/latest/building-doc.html",
+    "steps": [
+      "To preview the FRRouting user manual, install Git and the Python 3 Sphinx package (`python3-sphinx` on Debian). Clone `FRRouting/frr` and open the project root.",
+      "Run `python3 -m sphinx -b html -d doc/user/_build/.doctrees doc/user doc/user/_build/html`. This standalone build skips the router configuration step.",
+      "Open `doc/user/_build/html/index.html` locally. Pick a heading and trace its text back to the source in `doc/user`."
+    ],
+    "target": "Documentation"
+  },
+  "FrameNet Brasil (UFJF)": {
+    "kind": "local",
+    "steps": [
+      "Choose FrameNet Brasil’s FN3Doc glossary, which needs no Webtool database dump. Install Git, Node.js 22 and npm 9.3.1 or newer.",
+      "Run `git clone https://github.com/FrameNetBrasil/fn3doc.git`, then `cd fn3doc` and `npm install`.",
+      "Run `npx quartz build --serve`. At `localhost:8080`, open Glossary from the MetaNet Brasil page and check that the definitions load. Press `Ctrl+C` to stop."
+    ],
+    "url": "https://github.com/FrameNetBrasil/fn3doc/blob/v4/docs/build.md",
+    "repo": "FrameNetBrasil/fn3doc",
+    "target": "Documentation"
+  },
+  "GCP Scanner": {
+    "kind": "archive",
+    "url": "https://summerofcode.withgoogle.com/archive/2023/organizations/gcp-scanner",
+    "steps": [
+      "Read the GCP Scanner profile in the 2023 archive. It records that season’s work and provides no current installation guide.",
+      "Find the three listed projects. Pick one and check which name belongs to the contributor and which names belong to mentors."
+    ],
+    "preview": {
+      "url": "https://raw.githubusercontent.com/wiki/google/gcp_scanner/Google-Summer-of-Code-2023.md",
+      "steps": [
+        "For this editorial exercise, install Pandoc and open the raw 2023 wiki text. Copy the section from `## Application Template` up to, but excluding, the next top-level heading into `template.md`.",
+        "Run `pandoc -f gfm -s template.md -o template.html` in the same folder.",
+        "Open `template.html` and check that the Application Template heading and prompts are legible. Treat the template as a 2023 example and leave any personal fields blank."
+      ]
+    }
+  },
+  "GRR Rapid Response": {
+    "kind": "local",
+    "steps": [
+      "Preview only GRR’s public documentation. Its published build uses legacy Python 3.9 dependencies. Use an isolated environment that already supports that toolchain.",
+      "In an empty folder with Git and the virtual environment active, run `git clone https://github.com/google/grr-doc.git`, then `python -m pip install -r grr-doc/requirements.txt`.",
+      "Build static pages with `sphinx-build -b html grr-doc out`. Open `out/developing-grr/contributing-docs.html` and check that Contributing Documentation and its section links appear."
+    ],
+    "url": "https://github.com/google/grr-doc/blob/master/developing-grr/contributing-docs.md",
+    "repo": "google/grr-doc",
+    "target": "Documentation",
+    "legacy": true
+  },
+  "Genome Assembly and Annotation": {
+    "kind": "local",
+    "steps": [
+      "Install Git and Node.js LTS with npm. Clone `Ensembl/ensemblgenomes.org` to preview Ensembl’s public information site.",
+      "From the checkout run `npm ci` and then `npm run dev`.",
+      "Open the local address printed by Eleventy. Check that the Ensembl Genomes home page and its navigation appear."
+    ],
+    "url": "https://github.com/Ensembl/ensemblgenomes.org/blob/HEAD/package.json",
+    "repo": "Ensembl/ensemblgenomes.org",
+    "target": "Website"
+  },
+  "GitLab": {
+    "kind": "local",
+    "url": "https://docs.gitlab.com/development/contributing/first_contribution/configure-dev-env-gdk/",
+    "steps": [
+      "Use GitLab’s prerequisites and installer to create a fresh GitLab Development Kit (GDK) workspace. Choose the community fork when prompted.",
+      "In the new `gdk` directory, finish the guide’s initial database setup. Run `gdk doctor` and check that it reports a healthy installation.",
+      "Run `gdk start` and open the address it prints. Look for the GitLab sign-in page."
+    ]
+  },
+  "Google FHIR SDK": {
+    "kind": "local",
+    "repo": "ohs-foundation/android-fhir",
+    "url": "https://github.com/ohs-foundation/android-fhir/blob/HEAD/build-docs.bash",
+    "steps": [
+      "For the Android FHIR SDK documentation site, install Git, Python 3.11 and Pipenv. Use a fresh clone of `ohs-foundation/android-fhir` with the Android SDK and a JDK compatible with its Gradle wrapper.",
+      "In Bash, from the root folder, run `./gradlew dokkaHtml` to generate the API references. Then run `pipenv install --deploy` and `pipenv run mkdocs build --strict`.",
+      "Open `site/index.html` and check the navigation against `docs/index.md`. This exercise previews the handbook only."
+    ],
+    "target": "Documentation"
+  },
+  "Health Information Systems Programme": {
+    "kind": "local",
+    "url": "https://github.com/dhis2/developer-portal/blob/HEAD/CONTRIBUTING.md",
+    "steps": [
+      "For the DHIS2 documentation site, install Git, Node.js and Yarn. Run `git clone https://github.com/dhis2/developer-portal.git`.",
+      "Run `cd developer-portal`, then `yarn install` and `yarn start`.",
+      "Check that the developer portal opens in your browser. Change a heading in your local copy and look for the updated text."
+    ],
+    "repo": "dhis2/developer-portal",
+    "target": "Documentation"
+  },
+  "IOOS": {
+    "kind": "local",
+    "url": "https://github.com/echostack-org/echoshader",
+    "steps": [
+      "For IOOS ocean data visualization, create a Python 3.13 environment with `mamba create -c conda-forge -n echoshader python=3.13` and run `mamba activate echoshader`.",
+      "Run `python -m pip install echoshader`, then `python -m pip show echoshader`. Check that the package has a version and an install location in your new environment."
+    ],
+    "repo": "echostack-org/echoshader"
+  },
+  "Institut für Angewandte Informatik (InfAI) e.V.": {
+    "kind": "local",
+    "url": "https://github.com/softvis-research/Getaviz/wiki/Installation",
+    "steps": [
+      "The older Getaviz guide uses JDK 8 and Docker with the `docker-compose` command. Install those prerequisites and download the `softvis-research/Getaviz` source.",
+      "Open a terminal in the project root and run `docker-compose up`.",
+      "After startup, visit `localhost:8082/ui/index.php` and check that the visualization interface loads."
+    ],
+    "repo": "softvis-research/Getaviz"
+  },
+  "Internet Health Report": {
+    "kind": "local",
+    "repo": "InternetHealthReport/ihr-website",
+    "url": "https://github.com/InternetHealthReport/ihr-website/blob/HEAD/README.md",
+    "steps": [
+      "For the IHR website, install Node.js 24.11 and npm 11.6.1. Run `git clone https://github.com/InternetHealthReport/ihr-website.git` and `cd ihr-website`.",
+      "Review `public/config.json`. Its contents are public, so keep secrets out of this file. Use the supplied locale settings for your preview.",
+      "Run `npm install` and `npm run dev`. Open the printed local address. Check the page language and navigation. Maps may require separate configuration."
+    ],
+    "target": "Website"
+  },
+  "JdeRobot": {
+    "kind": "local",
+    "url": "https://jderobot.github.io/RoboticsAcademy/user_guide/",
+    "steps": [
+      "Choose your operating system in the Robotics Academy user guide and set up Docker. On Windows, use the guide’s WSL2 terminal instructions.",
+      "Follow the two image download commands, then start the database before the Academy container using the commands for your system.",
+      "Open `127.0.0.1:7164/`, select an exercise and check that its file explorer and editor appear."
+    ],
+    "repo": "JdeRobot/RoboticsAcademy"
+  },
+  "Keptn": {
+    "kind": "local",
+    "steps": [
+      "Keptn V1 reached end of life in 2023. For a historical website preview, install Git and Hugo Extended 0.105.0.",
+      "Clone `keptn/keptn.github.io`. Run `git submodule update --init --recursive` in the fresh checkout to get the theme.",
+      "Run `hugo server -D`. Open `localhost:1313` and check a documentation page against its source in `content/docs`."
+    ],
+    "url": "https://github.com/keptn/keptn.github.io/blob/HEAD/CONTRIBUTING.md",
+    "repo": "keptn/keptn.github.io",
+    "target": "Website",
+    "legacy": true
+  },
+  "LEAP Encryption Access Project": {
+    "kind": "local",
+    "repo": "leapcode/site",
+    "url": "https://github.com/leapcode/site/blob/HEAD/README.md",
+    "steps": [
+      "For content work, install Hugo and clone the LEAP website. You only need Node.js and npm if you plan to change styles or scripts.",
+      "In the site folder, run `hugo server` and open `localhost:1313`. Find one page heading in the source and check that a local text edit appears in the preview."
+    ],
+    "target": "Website"
+  },
+  "Liquid Galaxy project": {
+    "kind": "local",
+    "url": "https://github.com/LiquidGalaxyLAB/Super-Liquid-Galaxy-Controller",
+    "steps": [
+      "Install Flutter and start an Android tablet emulator. Clone `LiquidGalaxyLAB/Super-Liquid-Galaxy-Controller` and enter the project folder.",
+      "Follow the README’s Maps SDK instructions for your own local API key. Keep it out of commits. Run `flutter pub get` and `flutter doctor`.",
+      "With the emulator running, use `flutter run` and check that the controller opens on the tablet."
+    ],
+    "repo": "LiquidGalaxyLAB/Super-Liquid-Galaxy-Controller"
+  },
+  "MZmine": {
+    "kind": "local",
+    "steps": [
+      "On Windows, install Git and Python 3.12. Clone `mzmine/mzmine_documentation` and open PowerShell in the documentation folder.",
+      "Create the environment with `py -3.12 -m venv .venv` and run `.\\.venv\\Scripts\\python -m pip install -r requirements.txt`.",
+      "Run `.\\.venv\\Scripts\\python -m mkdocs build --strict`. Check that the build finishes without link errors and generates `site/`."
+    ],
+    "url": "https://github.com/mzmine/mzmine_documentation/blob/HEAD/README.md",
+    "repo": "mzmine/mzmine_documentation",
+    "target": "Documentation"
+  },
+  "MalariaGEN": {
+    "kind": "local",
+    "repo": "malariagen/numpydoc_decorator",
+    "url": "https://github.com/malariagen/numpydoc_decorator/blob/HEAD/README.md",
+    "steps": [
+      "Try MalariaGEN’s open source Python documentation helper. With Python and pip available, create a clean virtual environment using `python -m venv .venv` and activate it.",
+      "Run `python -m pip install numpydoc_decorator` and then `python -m pip show numpydoc_decorator`. Check the name and version. Compare the README’s sample function with its generated help text."
+    ]
+  },
+  "McGill Space Institute": {
+    "kind": "local",
+    "steps": [
+      "Try LIMstat from McGill’s Cosmic Dawn group as a related astronomy project. On Linux or macOS, install Git and Conda.",
+      "Run `conda create -n limstat python=3.11` followed by `conda activate limstat`.",
+      "Clone `McGill-Cosmic-Dawn-Group/LIMstat`. Run `python3 -m pip install .` inside the checkout.",
+      "Check `python3 -m pip show limstat` for the installed version and location in your new environment."
+    ],
+    "url": "https://github.com/McGill-Cosmic-Dawn-Group/LIMstat/blob/HEAD/README.rst",
+    "repo": "McGill-Cosmic-Dawn-Group/LIMstat"
+  },
+  "Metasploit": {
+    "kind": "local",
+    "steps": [
+      "For a historical website exercise, install Git and Python 3. Clone `rapid7/rapid7.github.io`, the publisher’s public project directory archived in 2023.",
+      "In that website folder run `python3 -m http.server --bind 127.0.0.1`.",
+      "Open `127.0.0.1:8000` and compare the Metasploit section heading with its navigation label. Stop the static preview with `Ctrl+C`."
+    ],
+    "url": "https://github.com/rapid7/rapid7.github.io",
+    "repo": "rapid7/rapid7.github.io",
+    "target": "Website",
+    "legacy": true
+  },
+  "ModSecurity": {
+    "kind": "local",
+    "repo": "OWASP/www-project-modsecurity",
+    "url": "https://github.com/OWASP/www-project-modsecurity/blob/HEAD/Gemfile",
+    "steps": [
+      "To preview the project website, install Ruby and Bundler. Clone `OWASP/www-project-modsecurity` and open the folder containing its GitHub Pages Gemfile.",
+      "Run `bundle install`, then `bundle exec jekyll serve`. Open the local URL and compare the page title with `index.md`. Check the linked site’s shared theme if the layout differs."
+    ],
+    "target": "Website"
+  },
+  "National Resource for Network Biology (NRNB)": {
+    "kind": "local",
+    "repo": "nrnb/nrnb.github.io",
+    "url": "https://github.com/nrnb/nrnb.github.io/blob/HEAD/index.html",
+    "steps": [
+      "Install Python 3 and Git. For the public website, clone `nrnb/nrnb.github.io`, then open its root folder in your terminal. Check that `index.html` is there.",
+      "Start a private preview with `python3 -m http.server 8000 --bind 127.0.0.1`. Visit `127.0.0.1:8000` in your browser. Stop the server with Ctrl+C when finished.",
+      "Find the NRNB academy link and compare its label against the source of `academy.html`. This simple preview covers static pages only."
+    ],
+    "target": "Website"
+  },
+  "OSU Open Source Lab": {
+    "kind": "local",
+    "url": "https://github.com/osuosl/website",
+    "steps": [
+      "Install Git, Hugo, Dart Sass and npm. Run `hugo version` and `npm -v`, then check that `hugo env` lists Dart Sass.",
+      "Clone the website with `git clone https://github.com/osuosl/website.git osl-website`. Run `cd osl-website` and `npm install`.",
+      "Run `hugo server` and check that the OSU Open Source Lab homepage loads at `localhost:1313/`."
+    ],
+    "repo": "osuosl/website",
+    "target": "Website"
+  },
+  "Open Chemistry": {
+    "kind": "local",
+    "url": "https://two.avogadro.cc/install/index.html",
+    "steps": [
+      "For Open Chemistry’s Avogadro desktop editor, open Current Release and select the installer for your operating system and processor.",
+      "Install Avogadro, launch it and check that the empty editor opens. Compare the version in About with the release you selected."
+    ],
+    "repo": "OpenChemistry/avogadroapp"
+  },
+  "Open Detection": {
+    "kind": "local",
+    "url": "https://krips89.github.io/opendetection_docs/installation_instruction.html",
+    "steps": [
+      "Use the Open Detection 1.0 Linux guide only if you can match its older requirements. Check the listed OpenCV 3.0, VTK, PCL and Eigen versions and build options first.",
+      "With Git, CMake and a C++ compiler installed, run `git clone https://github.com/krips89/opendetection.git` and `cd opendetection`.",
+      "Run `mkdir build`, `cd build`, `cmake ..` and `make`. Check that compilation finishes without errors before attempting a system install."
+    ],
+    "repo": "krips89/opendetection"
+  },
+  "Open Roberta": {
+    "kind": "local",
+    "url": "https://github.com/OpenRoberta/openroberta-lab",
+    "steps": [
+      "Install JDK 11, Maven, Git, npm and Python 3 with pip and pySerial. Run `git clone https://github.com/OpenRoberta/openroberta-lab.git` and `cd openroberta-lab`.",
+      "Run `mvn clean install`. In `OpenRobertaWeb`, run `npm install && npm run build && npx gulp`, then `cd ..`.",
+      "If the embedded database is missing, run `./admin.sh -git-mode create-empty-db`. Start `./ora.sh start-from-git` and check the Lab at `localhost:1999`."
+    ],
+    "repo": "OpenRoberta/openroberta-lab"
+  },
+  "Open Technologies Alliance - GFOSS": {
+    "kind": "local",
+    "url": "https://github.com/eellak/fossbot-platform",
+    "steps": [
+      "For the GFOSS robot simulator, install Git and Docker with Compose v2. Run `git clone https://github.com/eellak/fossbot-platform.git`.",
+      "Run `cd fossbot-platform` and `docker compose -f docker-compose-dev.yml up -d --build`.",
+      "Open `localhost:3000` and check that you can reach the FOSSBot programming environment. Choose the simulator to try it without a physical robot."
+    ],
+    "repo": "eellak/fossbot-platform"
+  },
+  "OpenELIS Global": {
+    "kind": "local",
+    "steps": [
+      "For the public OpenELIS documentation, clone `DIGI-UW/OpenELIS-Global-2` and activate a new Python virtual environment at the repository root.",
+      "Run `python -m pip install mkdocs-material` for the theme specified in `mkdocs.yml`. Start only the documentation preview with `mkdocs serve`.",
+      "Open the printed local address. Check the welcome heading against `docs/index.md` and find the About page in the menu."
+    ],
+    "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/blob/HEAD/mkdocs.yml",
+    "repo": "DIGI-UW/OpenELIS-Global-2",
+    "target": "Documentation"
+  },
+  "OpenKeychain (OpenPGP for Android)": {
+    "kind": "local",
+    "repo": "open-keychain/openkeychain.org",
+    "url": "https://github.com/open-keychain/openkeychain.org/blob/HEAD/Gemfile",
+    "steps": [
+      "To preview the older OpenKeychain website, use an isolated Ruby environment compatible with the Jekyll 3.4 series pinned in its Gemfile. Install Bundler, clone `open-keychain/openkeychain.org` and enter its folder.",
+      "Run `bundle install` and `bundle exec jekyll serve`. Check the local homepage against `index.md`. If your Ruby version cannot resolve these legacy dependencies, use the translation walkthrough below."
+    ],
+    "target": "Website"
+  },
+  "OpenMined": {
+    "kind": "local",
+    "repo": "OpenMined/PySyft",
+    "url": "https://github.com/OpenMined/PySyft/blob/HEAD/pyproject.toml",
+    "steps": [
+      "For OpenMined’s PySyft contributor environment, install Git, uv and Python 3.11 or later. Clone `OpenMined/PySyft` and open the directory containing `pyproject.toml`.",
+      "Run `uv sync`. The project config includes the dev and test groups by default. Check the installed environment with `uv run pytest --version`.",
+      "Inspect the registered testing categories with `uv run pytest --markers`. Find the unit test marker and read the difference between unit and integration tests before running anything that requires a service."
+    ]
+  },
+  "Our World In Data": {
+    "kind": "local",
+    "repo": "owid/owid-grapher",
+    "url": "https://github.com/owid/owid-grapher/blob/HEAD/docs/local-typescript-setup.md",
+    "steps": [
+      "For Our World in Data’s Grapher tests, install Git and nvm. On Windows the project recommends WSL. Clone `owid/owid-grapher`, enter its directory and run `nvm install` to use the project’s Node version.",
+      "Run `corepack enable`, then `yarn` to install dependencies. Run `yarn test` and check that Vitest starts and lists test files.",
+      "This covers the TypeScript tests. The admin interface needs a separate database setup. Read the contribution and licensing notes before sharing changes."
+    ]
+  },
+  "PRISM Model Checker": {
+    "kind": "local",
+    "url": "https://www.prismmodelchecker.org/manual/GettingStarted/Installing",
+    "steps": [
+      "On Windows, install Java 11 or newer and download the PRISM Windows installer. Choose an installation folder you can write to.",
+      "Start PRISM from its shortcut or double-click `xprism.bat` in the `bin` folder. Check that the graphical interface opens.",
+      "To try the bundled dice example, open Command Prompt in `bin` and run `prism ..\\prism-examples\\simple\\dice\\dice.prism`."
+    ],
+    "repo": "prismmodelchecker/prism"
+  },
+  "Portland State University": {
+    "kind": "local",
+    "steps": [
+      "Portland State’s 2017 Clustered dot extension needs a legacy Inkscape environment with Python 2 and Pillow. Use this walkthrough only if you already have a compatible installation. Keep this old toolchain in an isolated test environment.",
+      "Download the project and open `Raster_to_SVG`. Copy `raster_to_svg_clustered_dot.inx` and `raster_to_svg_clustered_dot.py` into the User extensions folder listed in Inkscape’s System preferences.",
+      "Restart Inkscape, import a small bitmap and select it. Choose Clustered dot under Extensions → Raster to vector(SVG) Halftone and look for a pattern of vector dots."
+    ],
+    "url": "https://github.com/abhishek-sehgal954/Inkscape_extensions_for_halftone_filters",
+    "repo": "abhishek-sehgal954/Inkscape_extensions_for_halftone_filters",
+    "legacy": true
+  },
+  "Project PANOPTES": {
+    "kind": "local",
+    "url": "https://github.com/panoptes/POCS",
+    "steps": [
+      "Install Git, Python 3.12 or newer and `uv`. Download Project PANOPTES with `git clone https://github.com/panoptes/POCS.git` and enter `POCS`.",
+      "Run `uv sync` to install the base dependencies. Run `uv run pocs --help` and check that the command list appears. This check needs no telescope."
+    ],
+    "repo": "panoptes/POCS"
+  },
+  "QC-Devs": {
+    "kind": "local",
+    "url": "https://github.com/theochem/Selector",
+    "steps": [
+      "For QC-Devs’ Selector library, activate a fresh Python 3.9 or newer virtual environment. Run `python -m pip install qc-selector`.",
+      "Run `python -m pip show qc-selector` and check the package version and location against your active environment."
+    ],
+    "repo": "theochem/Selector"
+  },
+  "RADAR-base": {
+    "kind": "local",
+    "steps": [
+      "Install Git and Node.js 20 or newer with npm. Clone `RADAR-base/radar-base-docs` and open the project directory.",
+      "Run `npm install` and then `npm start`. The first run fetches public documentation from several repositories and needs an internet connection.",
+      "Open the local address printed by the server and check that the documentation sidebar loads. This previews the guides only."
+    ],
+    "url": "https://github.com/RADAR-base/radar-base-docs",
+    "repo": "RADAR-base/radar-base-docs",
+    "target": "Documentation"
+  },
+  "Read the Docs": {
+    "kind": "local",
+    "url": "https://www.sphinx-doc.org/en/master/tutorial/getting-started.html",
+    "steps": [
+      "For a local Read the Docs practice project, open a new folder and activate a Python virtual environment. Run `python -m pip install sphinx`.",
+      "Run `sphinx-quickstart docs`. Choose `y` for separate source and build folders, then enter the project and author names.",
+      "Run `sphinx-build -M html docs/source/ docs/build/`. Open `docs/build/html/index.html` and check for your project name."
+    ],
+    "repo": "readthedocs/tutorial-template",
+    "target": "Documentation"
+  },
+  "Rizin": {
+    "kind": "local",
+    "repo": "rizinorg/rizin.re",
+    "url": "https://github.com/rizinorg/rizin.re/blob/HEAD/README.md",
+    "steps": [
+      "Install Hugo Extended using the version listed in the website README. Clone the Rizin website with its submodules and open the root of the checkout.",
+      "Check `hugo version` against the README, then run `hugo serve`. Verify the organization page in the preview against `content/organization.md`."
+    ],
+    "target": "Website"
+  },
+  "SQLancer": {
+    "kind": "local",
+    "url": "https://github.com/sqlancer/sqlancer.github.io",
+    "steps": [
+      "To preview the SQLancer website, install Git, Ruby and Bundler. Run `git clone https://github.com/sqlancer/sqlancer.github.io.git` and `cd sqlancer.github.io`.",
+      "Run `bundle install` followed by `bundle exec jekyll serve`. Open the local address Jekyll prints and check that the homepage navigation works."
+    ],
+    "repo": "sqlancer/sqlancer.github.io",
+    "target": "Website"
+  },
+  "Scilab": {
+    "kind": "local",
+    "url": "https://www.scilab.org/download",
+    "steps": [
+      "Check the Scilab system requirements. Select the current Windows installer or macOS disk image for your processor and install the desktop application.",
+      "Launch Scilab and enter `disp(2 + 3)` in the console. Check that it prints `5`."
+    ]
+  },
+  "Shogun": {
+    "kind": "local",
+    "url": "https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/INSTALL.md",
+    "steps": [
+      "Open a fresh Conda environment for Shogun. Run `conda install -c conda-forge shogun` to get the library and its Python interface.",
+      "Run `conda list shogun` and check that you see the installed version. If Conda cannot find a compatible package, review the platform options in the guide."
+    ],
+    "repo": "shogun-toolbox/shogun"
+  },
+  "Software and Computational Systems Lab at LMU Munich": {
+    "kind": "local",
+    "repo": "sosy-lab/benchexec",
+    "url": "https://github.com/sosy-lab/benchexec/blob/HEAD/doc/INSTALL.md",
+    "steps": [
+      "For an introduction to the lab’s BenchExec project, use a Debian or Ubuntu test machine. Check that your release provides `benchexec` with `apt policy benchexec`.",
+      "If a candidate is available, install it with `sudo apt install benchexec`. Run `benchexec --help` and find the option for an output directory.",
+      "Stop at the help screen for this exercise. Running real benchmarks requires further system configuration described in the project guide."
+    ]
+  },
+  "St. Jude Children's Research Hospital": {
+    "kind": "local",
+    "repo": "stjudecloud/wdldoc",
+    "url": "https://github.com/stjudecloud/wdldoc/blob/HEAD/README.md",
+    "steps": [
+      "Try the St. Jude Cloud team’s documentation generator in a fresh Python environment. The project requires Python 3.8 or later. Create a virtual environment with `python -m venv .venv` and activate it.",
+      "Run `python -m pip install wdldoc`, then `python -m pip show wdldoc` and confirm the installed version. Compare the sample Markdown output with the formatting section of the guide. No account or research data is needed."
+    ]
+  },
+  "Stratosphere Laboratory, Czech Technical University in Prague": {
+    "kind": "local",
+    "steps": [
+      "For Stratosphere’s copy of the Lotus Docs theme, install current Hugo Extended, Git and Go 1.20 or newer. Run `hugo new project docs-demo` and `cd docs-demo`.",
+      "Run `hugo mod init example.org/docs-demo`. Then run `git clone https://github.com/stratosphereips/lotusdocs-bsy-theme.git themes/lotusdocs`.",
+      "Copy the module settings from Install Locally into `hugo.toml`, including the `replacements` line that selects the local theme.",
+      "Run `hugo new content docs/example-page.md` and `hugo server -D`. Look for the Example Page card at `localhost:1313/docs/`."
+    ],
+    "url": "https://github.com/stratosphereips/lotusdocs-bsy-theme",
+    "repo": "stratosphereips/lotusdocs-bsy-theme",
+    "target": "Documentation"
+  },
+  "TLA+": {
+    "kind": "local",
+    "url": "https://github.com/tlaplus/vscode-tlaplus/wiki/How-to-Install",
+    "steps": [
+      "Install Visual Studio Code and Java. Open the Extensions view in VS Code and search for `TLA+`.",
+      "Install the TLA+ extension, then check that it appears under Installed. Follow the wiki’s first specification link to try it in the editor."
+    ],
+    "repo": "tlaplus/vscode-tlaplus"
+  },
+  "The Honeynet Project": {
+    "kind": "local",
+    "repo": "honeynet/honeynet.org",
+    "url": "https://github.com/honeynet/honeynet.org/blob/HEAD/README.md",
+    "steps": [
+      "To work on the project website, install the extended edition of Hugo. Clone `honeynet/honeynet.org` and open the repository folder.",
+      "Run `hugo server`, then open `localhost:1313`. Check that you can navigate from the homepage to About and back. Keep edits local."
+    ],
+    "target": "Website"
+  },
+  "The NetBSD Foundation": {
+    "kind": "local",
+    "url": "https://www.netbsd.org/docs/guide/en/chap-inst.html",
+    "steps": [
+      "Use a new virtual machine with an empty virtual disk and no access to host disks. Read the NetBSD `INSTALL` document for the virtual machine’s architecture.",
+      "Download the matching full installation ISO and attach it as the virtual machine’s optical disk.",
+      "Boot from the ISO and check that the `sysinst` installer appears. Exit before partitioning if you only want to preview the installer."
+    ],
+    "repo": "NetBSD/src"
+  },
+  "TianoCore": {
+    "kind": "local",
+    "repo": "tianocore/tianocore.github.io",
+    "url": "https://github.com/tianocore/tianocore.github.io/blob/HEAD/_config.yml",
+    "steps": [
+      "To work on the TianoCore website, install Git and Ruby with RubyGems. Clone `tianocore/tianocore.github.io` and open the folder containing `_config.yml`.",
+      "In a project-specific Ruby environment run `gem install jekyll jekyll-redirect-from` for the site generator and its configured theme or plugin. Run `jekyll serve` and open the local address it prints.",
+      "Check that the homepage renders the “What is TianoCore?” introduction from `index.md`. Check one internal link in the preview."
+    ],
+    "target": "Website"
+  },
+  "UC OSPO": {
+    "kind": "local",
+    "url": "https://docs.scenic-lang.org/en/latest/quickstart.html",
+    "steps": [
+      "Try Scenic, one project from UC OSPO. Install Git and Python 3.11, then create and activate a virtual environment using the guide for your system.",
+      "Run `git clone https://github.com/Scenic-Foundation/Scenic`, `cd Scenic` and `python -m pip install -e .` to include the examples.",
+      "Run `scenic --version` and check for a version number before opening Trying Some Examples."
+    ],
+    "repo": "Scenic-Foundation/Scenic"
+  },
+  "Uramaki LAB": {
+    "kind": "local",
+    "url": "https://github.com/RUXAILAB/RUXAILAB",
+    "steps": [
+      "For RUXAILAB, install Git, Node.js 24 with npm and the Firebase Emulator Suite. Run `git clone https://github.com/ruxailab/ruxailab.git` and `cd ruxailab`.",
+      "Run `npm install`, copy `.env.example` to `.env` and configure it for the local Firebase emulators. Start the emulators.",
+      "Run `npm run serve`. Open the local URL printed in the terminal and check that RUXAILAB loads."
+    ],
+    "repo": "ruxailab/RUXAILAB"
+  },
+  "Wireshark": {
+    "kind": "local",
+    "repo": "wireshark/wireshark",
+    "url": "https://github.com/wireshark/wireshark/blob/HEAD/doc/README.documentation.adoc",
+    "steps": [
+      "For a local preview of the Wireshark user manual, clone `wireshark/wireshark`. Install the AsciiDoc preview extension for an editor listed in the Asciidoctor tooling guide.",
+      "Open `doc/wsug_src/user-guide.adoc` in your editor and start its preview. Use this top-level file so the shared attributes are included. Compare the first heading with the source.",
+      "Some generated sections and macros need the full build. For that, follow the Developer’s Guide toolchain instructions, configure the project with CMake and Ninja, then run `ninja all_guides` in the build directory."
+    ],
+    "target": "Documentation"
+  },
+  "XWiki": {
+    "kind": "local",
+    "url": "https://www.xwiki.org/xwiki/bin/view/documentation/xs/admin/installation/methods/install-standalone-demo-distribution",
+    "steps": [
+      "Check the Java requirements for your XWiki version. Download the standalone Standard Flavor Pre-installed ZIP for a local demo and extract it.",
+      "From the extracted directory, run `start_xwiki.bat` on Windows or `./start_xwiki.sh` on macOS or Linux. Keep the terminal open.",
+      "Visit `localhost:8080/` and check that the wiki homepage opens. Keep the demo on your own computer."
+    ],
+    "repo": "xwiki/xwiki-platform"
+  },
+  "Xi Editor": {
+    "kind": "local",
+    "steps": [
+      "Xi is discontinued. For a historical build of its editor core, install Git and stable Rust with Cargo. Run `git clone https://github.com/xi-editor/xi-editor.git`.",
+      "Run `cd xi-editor/rust` and `cargo build`. Check the final Cargo message and look for the `xi-core` executable in `target/debug`.",
+      "Stop at the build check. The graphical editor needs a separate frontend."
+    ],
+    "url": "https://github.com/xi-editor/xi-editor",
+    "repo": "xi-editor/xi-editor",
+    "legacy": true
+  },
+  "ZynAddSubFX": {
+    "kind": "local",
+    "url": "https://zynaddsubfx.sourceforge.io/download.html",
+    "steps": [
+      "On Windows or Linux, choose the Zyn-Fusion demo package that includes the standalone synthesizer. Download the version for your operating system.",
+      "Open the package and launch the standalone application. Check that the Zyn-Fusion controls appear without opening a separate music production program."
+    ],
+    "repo": "zynaddsubfx/zynaddsubfx"
+  },
+  "caMicroscope": {
+    "kind": "local",
+    "steps": [
+      "Download and extract `camicroscope/camicroscope.github.io` for a local copy of the public organization website. Install Python 3 and open the folder containing `index.html`.",
+      "Run `python3 -m http.server 8000 --bind 127.0.0.1` and keep the terminal open.",
+      "Visit `127.0.0.1:8000/governance.html` and check for the governance page. This serves the public website files only."
+    ],
+    "url": "https://github.com/camicroscope/camicroscope.github.io",
+    "repo": "camicroscope/camicroscope.github.io",
+    "target": "Website"
+  },
+  "eunomia-bpf": {
+    "kind": "local",
+    "repo": "eunomia-bpf/eunomia-bpf.github.io",
+    "url": "https://github.com/eunomia-bpf/eunomia-bpf.github.io/blob/HEAD/book.toml",
+    "steps": [
+      "The eunomia-bpf project moved its documentation to a new site. This exercise previews the historical book only. Install mdBook and clone `eunomia-bpf/eunomia-bpf.github.io`.",
+      "Open the folder containing `book.toml` and run `mdbook build`. Open `book/index.html` and compare the chapter list against `src/SUMMARY.md`. Follow the migration notice in the README before proposing updates."
+    ],
+    "target": "Documentation"
+  },
+  "languagetool.org": {
+    "kind": "local",
+    "url": "https://github.com/languagetool-org/languagetool/blob/master/README.md",
+    "steps": [
+      "Install Git, Java 17 and Apache Maven. Use `git clone --depth 5 https://github.com/languagetool-org/languagetool.git` to download a small slice of the project history.",
+      "Run `cd languagetool` and `mvn clean test`. Look for `BUILD SUCCESS` in Maven’s summary and check the test totals."
+    ],
+    "repo": "languagetool-org/languagetool"
+  },
+  "lowRISC": {
+    "kind": "local",
+    "url": "https://github.com/lowrisc/lowrisc-web",
+    "steps": [
+      "For the lowRISC website, install Git, Node.js and Yarn. Run `git clone https://github.com/lowRISC/lowrisc-web.git` and `cd lowrisc-web`.",
+      "Run `yarn install` to get Hugo and the frontend dependencies. Start `yarn start` and check that the website opens in your browser.",
+      "Change a heading in your local copy and save the file. Check that the preview reloads with your new heading."
+    ],
+    "repo": "lowRISC/lowrisc-web",
+    "target": "Website"
+  },
+  "ownCloud": {
+    "kind": "local",
+    "url": "https://github.com/owncloud/ocis",
+    "steps": [
+      "For a private ownCloud Infinite Scale demo, install Docker and create fresh configuration and data folders using the README’s quickstart. Use sample files only.",
+      "Follow the Docker initialization and startup steps, keeping the demo accessible only from your computer. The web client comes with the server.",
+      "Open `localhost:9200` over HTTPS and use the local account printed during setup. Check that the files view opens."
+    ],
+    "repo": "owncloud/ocis"
+  },
+  "strace": {
+    "kind": "local",
+    "steps": [
+      "Choose Code and Download ZIP in `strace/strace.io`. Extract the full archive so the stylesheet and images stay with the page.",
+      "Install Python 3. From the extracted folder containing `index.html`, run `python3 -m http.server 8000 --bind 127.0.0.1`.",
+      "Open `127.0.0.1:8000` in your browser. Check that the strace title, styles and mascot appear. Stop the local preview with `Ctrl+C`."
+    ],
+    "url": "https://github.com/strace/strace.io",
+    "repo": "strace/strace.io",
+    "target": "Website"
+  },
+  "xrdesktop": {
+    "kind": "local",
+    "steps": [
+      "For a local copy of xrdesktop’s development files on Ubuntu 22.04, run `apt show libxrdesktop-dev` and confirm the package is available for your system.",
+      "Install it with `sudo apt install libxrdesktop-dev`. Run `dpkg-query -L libxrdesktop-dev` and look for the installed header files.",
+      "This checks the older development library only. A working VR desktop also needs compatible hardware and desktop integration."
+    ],
+    "url": "https://launchpad.net/ubuntu/jammy/+package/libxrdesktop-dev",
+    "legacy": true
+  }
+}

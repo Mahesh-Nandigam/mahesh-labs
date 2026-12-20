@@ -1,0 +1,52 @@
+.title {
+  white-space: nowrap;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.title > span {
+  font-weight: 720;
+  letter-spacing: -0.04em;
+}
+
+/* Deeper colors keep the small navigation text legible on the paper background. */
+.blue {
+  color: #185abc;
+}
+.red {
+  color: #bb3025;
+}
+.gold {
+  color: #8e5700;
+}
+.green {
+  color: #15703e;
+}
+
+h1 .title {
+  font-weight: inherit;
+  letter-spacing: inherit;
+}
+h1 .title > span {
+  font-weight: 630;
+  letter-spacing: -0.055em;
+}
+h1 .blue {
+  color: #1a73e8;
+}
+h1 .red {
+  color: #db3b2e;
+}
+h1 .gold {
+  color: #b87500;
+}
+h1 .green {
+  color: #15834b;
+}
+
+@media (min-width: 961px) {
+  header .shell nav {
+    margin-inline-start: auto;
+    gap: clamp(1.25rem, 4vw - 1rem, 2.125rem);
+    white-space: nowrap;
+  }
+}

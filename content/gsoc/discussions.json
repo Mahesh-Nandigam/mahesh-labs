@@ -1,0 +1,50 @@
+{
+  "Cockpit Project": {
+    "url": "https://github.com/cockpit-project/cockpit-project.github.io/pull/926",
+    "text": "Cockpit’s proposed language-model policy had not been merged when we checked. Confirm the current rules with a maintainer."
+  },
+  "Frescobaldi": {
+    "url": "https://github.com/frescobaldi/frescobaldi/issues/2247",
+    "text": "Frescobaldi maintainers discussed how to handle AI-assisted work case by case. The discussion does not establish a final rule."
+  },
+  "sktime": {
+    "url": "https://github.com/sktime/sktime/blob/HEAD/.github/PULL_REQUEST_TEMPLATE.md",
+    "text": "The sktime template contains a model-identification instruction directed at language models. It does not say what human contributors may use. Ask about disclosure before starting."
+  },
+  "GitHub": {
+    "url": "https://github.com/github/docs/pull/45360",
+    "text": "A suggestion to add AI guidance to GitHub Docs had not been merged. Check with the documentation maintainers before relying on the suggestion."
+  },
+  "Kodi": {
+    "url": "https://github.com/xbmc/xbmc/pull/26934",
+    "text": "Kodi’s proposed policy was unmerged at this review. Its draft wording is not an adopted rule."
+  },
+  "OpenELIS Global": {
+    "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/blob/HEAD/README.md",
+    "text": "The OpenELIS README describes an AI-assisted planning workflow. That section does not settle which contributions or application materials you may generate."
+  },
+  "SageMath": {
+    "url": "https://github.com/sagemath/sage/pull/43185",
+    "text": "A SageMath change proposed an AI contribution policy, but it had not been merged. Confirm the current requirements with the team."
+  },
+  "checkstyle": {
+    "url": "https://github.com/checkstyle/checkstyle/discussions/23271",
+    "text": "Contributors asked for rules on assisted work in this discussion. We could not verify an adopted policy from that request."
+  },
+  "XMPP Standards Foundation": {
+    "url": "https://wiki.xmpp.org/web/Board-Meeting-2026-09-10",
+    "text": "The XSF board’s September 2026 agenda raised questions about AI-assisted contributions and copyright. It records no adopted AI rule."
+  },
+  "Moodle": {
+    "url": "https://moodledev.io/docs/5.3/guides/rest/style",
+    "text": "Moodle’s REST style guide applies its API design conventions to humans and AI engines. It does not establish whether contributors may generate submissions or what they must disclose."
+  },
+  "Pitivi": {
+    "url": "https://developer.pitivi.org/Google_Summer_of_Code.html",
+    "text": "Pitivi’s GSoC instructions and contributor guide do not state AI rules. GNOME’s proposed policy was still under discussion in December 2026."
+  },
+  "The Tor Project": {
+    "url": "https://community.torproject.org/policies/",
+    "text": "The Tor Project’s public community policies, forum guidelines and translator instructions did not establish explicit AI contribution rules. Ask the relevant team before using a tool."
+  }
+}

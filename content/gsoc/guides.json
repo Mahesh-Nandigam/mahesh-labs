@@ -1,0 +1,300 @@
+[
+  {
+    "organization": "AOSSIE",
+    "description": "AOSSIE brings together several open source projects. Its draft web app idea asks how a language model could make a real task easier.",
+    "setup": [
+      "Read the draft and pick a task you do often, such as turning notes into a checklist.",
+      "Make a small `index.html` page with a text box and an editable list. Open it in your browser.",
+      "Start with made-up notes and a sample response. Try a browser-based model once the controls work."
+    ],
+    "setupUrl": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2027/Ideas/LLMPoweredWebApps.md",
+    "firstStep": "Give the app two notes with the same task and different due dates. Can someone spot the conflict and correct it before export? Keep this as a local experiment until the submission repository is named.",
+    "contributionUrl": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2027/Ideas.md",
+    "ai": "Disclose the models you used and test the code. If AI helps generate this app, the draft asks for your first prompt and full chat. Use a separate session with no personal data or secrets.",
+    "aiUrl": "https://github.com/AOSSIE-Org/Info/blob/main/Rules/AI.md",
+    "contact": "Ask in the project channel on AOSSIE’s main Discord, or a general channel if the project has none. Applicants must keep mentor discussions public.",
+    "contactUrl": "https://github.com/AOSSIE-Org/Info/blob/main/Rules/Communication.md",
+    "repo": "",
+    "kind": "local"
+  },
+  {
+    "organization": "Django Software Foundation",
+    "description": "Django is a Python framework for building websites. It handles tasks such as routing requests, checking forms and querying databases.",
+    "setup": [
+      "Fork and clone Django. Open the project folder and activate a fresh Python virtual environment.",
+      "Run `python -m pip install -e .` to use your local copy.",
+      "Run `cd tests` and then `python -m pip install -r requirements/py3.txt`.",
+      "Run `python runtests.py shortcuts` to check one small part of Django."
+    ],
+    "setupUrl": "https://docs.djangoproject.com/en/dev/intro/contributing/",
+    "firstStep": "Try the tutorial’s fictional toast example locally. Watch the new test fail, add the helper and run the test again. For a real bug, check Django’s Trac ticket and any linked patches first.",
+    "contributionUrl": "https://docs.djangoproject.com/en/dev/internals/contributing/",
+    "ai": "Django’s GSoC guide allows assistance, including help polishing your wording. Write in your own voice and avoid copying generated messages verbatim.",
+    "aiUrl": "https://code.djangoproject.com/wiki/SummerOfCode2027",
+    "contact": "Use the Mentorship section of the Django Forum for GSoC. Describe one change, how you would test it and the feedback you need.",
+    "contactUrl": "https://forum.djangoproject.com/c/mentorship/10",
+    "repo": "django/django",
+    "kind": "local"
+  },
+  {
+    "organization": "MDAnalysis",
+    "description": "MDAnalysis is a Python library for reading and exploring molecular simulation data in different file formats.",
+    "setup": [
+      "Create and activate a fresh Python environment.",
+      "Run `python -m pip install MDAnalysis`.",
+      "Start `python`, type `import MDAnalysis as mda` and then `print(mda.__version__)`."
+    ],
+    "setupUrl": "https://www.mdanalysis.org/pages/installation_quick_start/",
+    "firstStep": "Open the user guide for your installed version and follow its quick start. Note the first term that needs an explanation and see whether a glossary entry or example already covers it.",
+    "contributionUrl": "https://userguide.mdanalysis.org/stable/contributing.html",
+    "ai": "Declare all AI assistance. The GSoC FAQ asks applicants to avoid it where possible, including in messages. Assisted contributions may count against an application.",
+    "aiUrl": "https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md",
+    "contact": "Use GitHub Discussions for specific installation or development questions. The team asks people to hold GSoC guidance requests until it announces its plans.",
+    "contactUrl": "https://github.com/MDAnalysis/mdanalysis/discussions",
+    "repo": "MDAnalysis/mdanalysis",
+    "kind": "local"
+  },
+  {
+    "organization": "Mixxx",
+    "description": "Mixxx is desktop DJ software for mixing tracks, matching tempos and controlling playback. Several proposed projects involve C++ and audio processing.",
+    "setup": [
+      "Download the stable Mixxx release for your operating system and install it.",
+      "Choose two tracks from your own music library with a clear beat.",
+      "Load one track into each deck. Wait for Mixxx to display the tempo and beat markers."
+    ],
+    "setupUrl": "https://mixxx.org/download/",
+    "firstStep": "Try matching the tempos by hand, then use the Sync button. Watch whether the beat markers stay aligned. Make a note of the point where you hear or see a difference.",
+    "contributionUrl": "https://github.com/mixxxdj/mixxx/wiki/GSOC-2027-Ideas",
+    "ai": "Mixxx allows limited reference and language help. Explain any use to mentors. Write your code, messages and proposal yourself, as generated work can lead to rejection.",
+    "aiUrl": "https://github.com/mixxxdj/mixxx/wiki/gsocadvice#use-of-ai-in-gsoc-projects",
+    "contact": "Read the GSoC advice, then introduce yourself in a new topic in the GSoC stream on Mixxx Zulip. Describe what you tried and ask one specific question.",
+    "contactUrl": "https://mixxx.zulipchat.com/",
+    "repo": "mixxxdj/mixxx",
+    "kind": "local"
+  },
+  {
+    "organization": "Neuroinformatics Unit",
+    "description": "The unit builds research software. Its Python library movement helps people explore motion tracked in video.",
+    "setup": [
+      "Create and activate a clean Python environment following the installation guide.",
+      "Run `python -m pip install movement` to install the core library.",
+      "Run `movement info` and check which version is installed."
+    ],
+    "setupUrl": "https://movement.neuroinformatics.dev/latest/user_guide/installation.html",
+    "firstStep": "Open the “Load and explore pose tracks” example in the movement docs. Load the sample and compare the dimensions of the full position table with those for one tracked individual.",
+    "contributionUrl": "https://neuroinformatics.dev/get-involved/gsoc/guidelines.html",
+    "ai": "You can use help with code you understand. The team declines mostly generated contributions. Write messages yourself, using language tools only for corrections.",
+    "aiUrl": "https://neuroinformatics.dev/get-involved/ai_policy.html",
+    "contact": "Ask in the public GSoC channel on NIU Zulip. After one contribution, including a new issue, wait for feedback from a core team member before starting another.",
+    "contactUrl": "https://neuroinformatics.zulipchat.com/",
+    "repo": "neuroinformatics-unit/movement",
+    "kind": "local"
+  },
+  {
+    "organization": "Open Science Labs",
+    "description": "Open Science Labs brings research and community software projects together. Data Umbrella’s event board is a practice example. Its 2027 participation is unconfirmed.",
+    "setup": [
+      "Clone `data-umbrella/du-event-board` and open its folder. Use Node.js 20 or newer and a Python 3.10 or newer virtual environment.",
+      "Run `npm install` and then `python -m pip install pyyaml`.",
+      "Run `npm run generate` to turn the events file into data for the site.",
+      "Run `npm run dev` and open the local URL it prints."
+    ],
+    "setupUrl": "https://github.com/data-umbrella/du-event-board",
+    "firstStep": "In your local copy, add a fictional event to `data/events.yaml`. Regenerate the data, filter by region and then clear the filter. Check that the event appears exactly once.",
+    "contributionUrl": "https://opensciencelabs.org/programs/external/gsoc/guides/candidates/",
+    "ai": "Write your own proposal and technical plan. Generated or AI-edited code, tests and documentation require explicit project permission. Disclose material assistance and explain how you checked it.",
+    "aiUrl": "https://opensciencelabs.org/programs/external/gsoc/ai-policy/",
+    "contact": "Use the Open Science Labs Discord for program questions. For technical work, introduce yourself in the individual project’s preferred public channel.",
+    "contactUrl": "https://opensciencelabs.org/programs/external/gsoc/",
+    "repo": "data-umbrella/du-event-board",
+    "kind": "local"
+  },
+  {
+    "organization": "OpenCV",
+    "description": "OpenCV helps programs interpret images and video. Python is useful for experiments, but most of its proposed GSoC work requires C++.",
+    "setup": [
+      "Create and activate a fresh Python virtual environment.",
+      "Run `python -m pip install opencv-python` to try the Python package.",
+      "Start `python` and enter `import cv2` followed by `import numpy as np`.",
+      "Make a three-pixel image with `pixels = np.array([[126, 127, 128]], dtype=np.uint8)`."
+    ],
+    "setupUrl": "https://github.com/opencv/opencv-python#installation-and-usage",
+    "firstStep": "Which pixels turn white at a threshold of 127? Run `cv2.threshold(pixels, 127, 255, cv2.THRESH_BINARY)[1]`. Check what happens to the middle pixel when you lower the threshold to 126.",
+    "contributionUrl": "https://github.com/opencv/opencv/wiki/GSoC_2027",
+    "ai": "Label generated material in a separate section or quote and explain its relevance yourself. Disclose significant assistance in the pull request. Review and test every change.",
+    "aiUrl": "https://github.com/opencv/opencv/blob/5.x/AI_POLICY.md",
+    "contact": "Introduce yourself on the OpenCV GSoC discussion list. Discuss your intended contribution with a mentor before opening a pull request.",
+    "contactUrl": "https://groups.google.com/g/opencv-gsoc-202x",
+    "repo": "opencv/opencv",
+    "kind": "local"
+  },
+  {
+    "organization": "OpenStreetMap",
+    "description": "OpenStreetMap is a map that people build together. The iD project makes a browser editor for adding and updating map features.",
+    "setup": [
+      "Install Git and Node.js 22 or newer.",
+      "Run `git clone https://github.com/openstreetmap/iD.git` and then `cd iD`.",
+      "Run `npm clean-install`, then `npm run all` to build the editor assets.",
+      "Run `npm start` and open `127.0.0.1:8080`."
+    ],
+    "setupUrl": "https://github.com/openstreetmap/iD/wiki/How-to-get-started",
+    "firstStep": "Open a section of Help and find the matching text in `data/core.yaml`. Check whether the labels in the instructions still match the editor. You can do this without saving any map edits.",
+    "contributionUrl": "https://github.com/openstreetmap/iD/blob/develop/CONTRIBUTING.md",
+    "ai": "Write pull request descriptions yourself. If iD participates, the team says it will discard applications that look AI-generated. Check other OpenStreetMap projects separately.",
+    "aiUrl": "https://github.com/openstreetmap/iD/issues/13297",
+    "contact": "Use iD’s GitHub Discussions for questions. Search the issue tracker and discuss your idea with maintainers before sending a patch.",
+    "contactUrl": "https://github.com/openstreetmap/iD/discussions",
+    "repo": "openstreetmap/iD",
+    "kind": "local"
+  },
+  {
+    "organization": "OpenWISP",
+    "description": "OpenWISP makes tools for managing wireless networks. This example uses the Controller project, which helps teams organize devices and settings.",
+    "setup": [
+      "Follow the Controller developer guide to install the system prerequisites. Fork and clone `openwisp/openwisp-controller`.",
+      "Start the local services listed in the guide and activate a fresh Python environment in the project folder.",
+      "Run `pip install -e .` and then `pip install -r requirements-test.txt`. Finish the guide’s test dependencies.",
+      "Run `./runtests` from the repository root to check your local setup."
+    ],
+    "setupUrl": "https://openwisp.io/docs/dev/controller/developer/installation.html",
+    "firstStep": "Read a test for a device name or label. Identify what it checks and how it handles an empty value. For a real change, find a validated issue on the contributor board and check who is already working on it.",
+    "contributionUrl": "https://openwisp.io/docs/dev/developer/contributing.html",
+    "ai": "Write community messages and reviews yourself. Check the results of any coding assistance. Repetitive automated comments, unverified reports and bulk submissions can lead to a ban.",
+    "aiUrl": "https://openwisp.io/docs/dev/general/code-of-conduct.html#anti-ai-spam-policy",
+    "contact": "Use the OpenWISP development room on Matrix for technical questions. Mention the module, what you tried and what happened.",
+    "contactUrl": "https://matrix.to/#/#openwisp_development:gitter.im",
+    "repo": "openwisp/openwisp-controller",
+    "kind": "local"
+  },
+  {
+    "organization": "Oppia Foundation",
+    "description": "Oppia builds interactive lessons that give learners feedback as they work. Its web project uses TypeScript and Python.",
+    "setup": [
+      "Pick your operating system in the installation guide and install the prerequisites.",
+      "Fork and clone Oppia. Follow the guide to set up its Python environment and dependencies.",
+      "From the project folder run `python -m scripts.start`. On Windows, use `python -m scripts.start --no_browser` in the guide’s Ubuntu environment.",
+      "Open `localhost:8181` and check that the home page loads."
+    ],
+    "setupUrl": "https://github.com/oppia/oppia/wiki/Installing-Oppia",
+    "firstStep": "While signed out, follow a link from the home page on desktop and at phone width. Compare the steps with an existing browser test. Check the issue discussion and recent pull requests for work already underway.",
+    "contributionUrl": "https://github.com/oppia/oppia/wiki/Contributing-code-to-Oppia",
+    "ai": "You can use AI to learn, debug and write code. Be ready to explain every change and take responsibility for your comments and messages too.",
+    "aiUrl": "https://github.com/oppia/oppia/issues/27409",
+    "contact": "Ask setup questions in GitHub Discussions. Share your approach on the individual issue, wait for assignment and sign the contributor agreement before opening a pull request.",
+    "contactUrl": "https://github.com/oppia/oppia/discussions",
+    "repo": "oppia/oppia",
+    "kind": "local"
+  },
+  {
+    "organization": "OWASP Foundation",
+    "description": "OWASP supports open source software and education for building safer applications. Its 2027 page is collecting ideas from project teams.",
+    "setup": [
+      "Open the 2027 ideas page. Check whether a project has listed its own starting instructions and mentors.",
+      "If the page still shows only a template, use the previous year’s list to find a project to learn about.",
+      "Find the project’s documentation and read its contribution guide before proposing a change."
+    ],
+    "setupUrl": "https://community.owasp.org/initiatives/gsoc/gsoc2027ideas",
+    "firstStep": "Read one getting-started page as a newcomer. Note where a term appears before it is explained and draft a one-sentence definition. Check for existing documentation changes before sharing it.",
+    "contributionUrl": "https://community.owasp.org/initiatives/gsoc/gsoc2027",
+    "ai": "Review any AI assistance. If you use an LLM in a proposal, report or project submission, include an “LLM Usage Considerations” section explaining how and why and what you verified.",
+    "aiUrl": "https://community.owasp.org/initiatives/gsoc/gsoc_ai_usage_guidelines",
+    "contact": "Use the #gsoc channel on OWASP Slack to discuss the idea. Contact the team or mentor before opening a pull request.",
+    "contactUrl": "https://owasp.org/slack/invite",
+    "repo": "",
+    "kind": "orientation"
+  },
+  {
+    "organization": "Processing Foundation",
+    "description": "The foundation makes creative coding tools. This example uses p5.js, a JavaScript library for drawing and interaction in a browser.",
+    "setup": [
+      "Follow the p5.js tutorial link to open a new sketch in the web editor.",
+      "In `setup()`, set the canvas size with `createCanvas(600, 400)`.",
+      "Add `circle(300, 200, 80)` after the background in `draw()`. Press Play."
+    ],
+    "setupUrl": "https://p5js.org/tutorials/get-started/",
+    "firstStep": "Halve the canvas dimensions and observe where the circle goes. Replace its first two coordinates with `width / 2` and `height / 2`. Try another size and explain why the circle now stays centered.",
+    "contributionUrl": "https://p5js.org/contribute/contributor_guidelines/",
+    "ai": "For p5.js, use AI only as a tutor or reference. Write your own changes and disclose any tools in the pull request. Other Processing projects have separate policies.",
+    "aiUrl": "https://github.com/processing/p5.js/blob/main/AI_USAGE_POLICY.md",
+    "contact": "Introduce yourself on the foundation’s GSoC forum thread. A pull request is optional. Helping someone understand an example is another way to participate.",
+    "contactUrl": "https://discourse.processing.org/t/gsoc-2027-application-in-progress/50118",
+    "repo": "processing/p5.js",
+    "kind": "browser"
+  },
+  {
+    "organization": "Python Software Foundation",
+    "description": "The foundation coordinates independent Python teams. CPython, the interpreter most Python users run, is a practice example while the team list is pending.",
+    "setup": [
+      "Check the current GSoC ideas list for teams. The following practice steps use CPython on Linux.",
+      "Install the build dependencies in the developer guide. Fork and clone `python/cpython`, then enter its folder.",
+      "Run `./configure --with-pydebug` and then `make`.",
+      "Run `./python -m test -v test_abc` to check one test module."
+    ],
+    "setupUrl": "https://devguide.python.org/getting-started/setup-building/",
+    "firstStep": "Find one test name from that output in `Lib/test/test_abc.py`. Read the assertion, predict what would make the test fail and try that change locally. Restore the original test and run it again.",
+    "contributionUrl": "https://python-gsoc.org/ideas.html",
+    "ai": "Write all community messages yourself. Disclose any AI use in your application, follow the individual team’s policy and get consent before giving other people’s work to an AI tool.",
+    "aiUrl": "https://python-gsoc.org/AI.html",
+    "contact": "Join the gsoc-general mailing list before posting a program question. Use the project team’s listed channel for questions about its code.",
+    "contactUrl": "https://mail.python.org/mailman3/lists/gsoc-general.python.org/",
+    "repo": "python/cpython",
+    "kind": "local"
+  },
+  {
+    "organization": "Sugar Labs",
+    "description": "Sugar Labs builds tools for learning through play. In Music Blocks, learners arrange programming blocks to compose and perform music.",
+    "setup": [
+      "Install Node.js and npm for the JavaScript version of Music Blocks. The TypeScript rewrite, v4, has its own setup and assignment rules.",
+      "Run `git clone https://github.com/sugarlabs/musicblocks.git` and then `cd musicblocks`.",
+      "Run `npm install` followed by `npm run dev`.",
+      "Open `localhost:3000` to try the editor."
+    ],
+    "setupUrl": "https://github.com/sugarlabs/musicblocks#how-to-set-up-a-local-server",
+    "firstStep": "Press Tab to move through the editor controls, then Shift+Tab to go back. Repeat with a narrower window. Check whether the focus indicator stays visible and the order still makes sense.",
+    "contributionUrl": "https://github.com/sugarlabs/musicblocks/blob/master/CONTRIBUTING.md",
+    "ai": "The JavaScript project allows help with code. Review, format, lint and test the result. Disclosure is encouraged for code. For a GSoC proposal, you must explain how and why you used AI.",
+    "aiUrl": "https://github.com/sugarlabs/GSoC#use-of-ai",
+    "contact": "Ask on the sugar-devel mailing list which Music Blocks version needs help. Include your version and the steps you tried.",
+    "contactUrl": "https://lists.sugarlabs.org/mailman3/lists/sugar-devel.lists.sugarlabs.org/",
+    "repo": "sugarlabs/musicblocks",
+    "kind": "local"
+  },
+  {
+    "organization": "SymPy",
+    "description": "SymPy is a Python library for working with mathematical expressions. You can simplify equations and explore how assumptions about a number affect an answer.",
+    "setup": [
+      "Clone `sympy/sympy` and open the project folder.",
+      "Create a virtual environment with `python -m venv .venv` and activate it.",
+      "Run `pip install -r requirements-dev.txt` and then start `python`.",
+      "Enter `from sympy import Symbol, sqrt` and then `x = Symbol('x')`."
+    ],
+    "setupUrl": "https://github.com/sympy/sympy/blob/master/doc/src/contributing/new-contributors-guide/dev-setup.md#virtual-environment-setup",
+    "firstStep": "Evaluate `sqrt(x**2)`. Repeat after setting `x = Symbol('x', positive=True)`. Explain why assuming that x is positive changes the result.",
+    "contributionUrl": "https://docs.sympy.org/latest/contributing/introduction-to-contributing.html",
+    "ai": "Write your application and messages yourself. Translation and grammar help are permitted for discussions. Disclose significant assistance with code and identify which parts were generated.",
+    "aiUrl": "https://github.com/sympy/sympy/blob/master/doc/src/contributing/ai-generated-code-policy.rst",
+    "contact": "Use SymPy’s public mailing list for questions. Include a short example, your SymPy version and what you expected to happen.",
+    "contactUrl": "https://groups.google.com/g/sympy",
+    "repo": "sympy/sympy",
+    "kind": "local"
+  },
+  {
+    "organization": "webpack",
+    "description": "webpack combines JavaScript modules and other files into bundles that a browser can load. This exercise uses a tiny local project.",
+    "setup": [
+      "Install Node.js and npm, open an empty folder and run `npm init -y`.",
+      "Install the bundler with `npm install --save-dev webpack webpack-cli`.",
+      "Create `src/index.js` containing `console.log('Hello from webpack')`.",
+      "Run `npx webpack --mode development` and open the generated file `dist/main.js`."
+    ],
+    "setupUrl": "https://webpack.js.org/guides/getting-started/",
+    "firstStep": "Find your message in the generated file. Run `npx webpack --mode production` and compare the file size and formatting. Which parts changed and which stayed the same?",
+    "contributionUrl": "https://github.com/webpack/webpack/blob/main/CONTRIBUTING.md",
+    "ai": "Review every generated line of code and text before asking maintainers to look at it. The team encourages you to describe significant AI assistance and how you used it.",
+    "aiUrl": "https://webpack.js.org/contribute/Governance-ai-policy/",
+    "contact": "Ask in the webpack GitHub Discussions. Include the smallest example you can share, the build command and the exact output.",
+    "contactUrl": "https://github.com/orgs/webpack/discussions",
+    "repo": "webpack/webpack",
+    "kind": "local"
+  }
+]

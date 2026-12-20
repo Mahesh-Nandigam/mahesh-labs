@@ -67,7 +67,7 @@ export function NewsletterProvider({ children }: { children: ReactNode }) {
       if (
         document.visibilityState !== "visible" ||
         document.querySelector("dialog[open]") ||
-        document.activeElement?.matches("input, textarea, select, [contenteditable='true']") ||
+        document.activeElement?.matches("input, textarea, select, [role='combobox'], [contenteditable='true']") ||
         document.fullscreenElement ||
         Array.from(document.querySelectorAll("video")).some(video => !video.paused)
       ) {
