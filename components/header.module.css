@@ -1,0 +1,47 @@
+.shell nav a {
+  gap: 0.4em;
+  font-weight: 550;
+}
+
+.icon {
+  flex: none;
+  width: 1.55em;
+  height: 1.55em;
+  overflow: visible;
+}
+
+@media (min-width: 961px) {
+  header .shell nav {
+    margin-inline-start: auto;
+    gap: clamp(1rem, 5vw - 2rem, 2.125rem);
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .icon,
+  .icon > g {
+    transform-origin: center;
+    transition: transform 200ms ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    a:hover .video {
+      transform: translateY(5%) rotate(-4deg);
+    }
+    a:hover .letter {
+      transform: translateY(-12%);
+    }
+    a:hover .pencil {
+      transform: translate(8%, -10%);
+    }
+    a:hover .network {
+      transform: rotate(-12deg) scale(1.06);
+    }
+  }
+
+  a:active .icon {
+    transform: scale(0.95);
+    transition-duration: 100ms;
+  }
+}

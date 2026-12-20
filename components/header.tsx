@@ -6,7 +6,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { subscribeUrl } from "@/lib/episodes";
 import { GsocSun, GsocTitle } from "./gsoc-title";
-import styles from "./gsoc-navigation.module.css";
+import {
+  BlogIcon,
+  ConversationsIcon,
+  NewsletterIcon,
+  SocialsIcon,
+} from "./navigation-icons";
+import styles from "./header.module.css";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -107,6 +113,7 @@ export function Header() {
             }
             onNavigate={() => navigateTo("#episodes")}
           >
+            <ConversationsIcon />
             Conversations
           </Link>
           <Link
@@ -126,6 +133,7 @@ export function Header() {
             }
             onNavigate={() => navigateTo("#newsletter")}
           >
+            <NewsletterIcon />
             Newsletter
           </Link>
           <Link
@@ -133,6 +141,7 @@ export function Header() {
             aria-current={currentSection("/blog")}
             onNavigate={() => navigateTo()}
           >
+            <BlogIcon />
             Blog
           </Link>
           <Link
@@ -140,6 +149,7 @@ export function Header() {
             aria-current={currentSection("/socials")}
             onNavigate={() => navigateTo()}
           >
+            <SocialsIcon />
             Socials
           </Link>
         </nav>
