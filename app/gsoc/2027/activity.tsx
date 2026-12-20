@@ -5,16 +5,42 @@ import { shortDate } from "./filters";
 import s from "./guide.module.css";
 
 export function Snapshot({ data }: { data: ActivitySnapshot }) {
-  const { project, url, last, commits, scope, archived, sample } = data;
+  if (!data.verified) {
+    const reasons = {
+      archived:
+        "The repository we checked was archived. We couldn’t verify an active successor.",
+      stale:
+        "We couldn’t confirm a project repository with a default branch commit between 21 Sep and 19 Dec 2026.",
+      context:
+        "We found background or practice material, but couldn’t verify a current project repository.",
+      unconfirmed:
+        "We couldn’t confirm both the organization’s connection to a project repository and recent work on its default branch.",
+    };
+    return (
+      <section className={s.section} id="activity">
+        <p className="eyebrow">04 · Repository activity · 20 Dec 2026</p>
+        <h2>Active repository unverified</h2>
+        <p>{data.note ?? reasons[data.reason]}</p>
+        <p className={s.note}>
+          The team may be active elsewhere. Ask where it accepts changes before
+          picking an issue.
+        </p>
+        <div className={s.links}>
+          <External href={data.source}>Project information</External>
+          <Link href="/gsoc/2027/start/#methods">How we checked →</Link>
+        </div>
+      </section>
+    );
+  }
+  const { project, url, last, commits, scope, sample } = data;
   const total = sample?.prs.length || 0;
-  const mirror = scope.toLowerCase().includes("mirror");
+  const mirror = scope === "Mirror";
   return (
     <section className={s.section} id="activity">
       <p className="eyebrow">04 · Repository activity · 20 Dec 2026</p>
       <h2>What’s happening in the repository?</h2>
       <p>
         <External href={url}>{project}</External> · {scope}
-        {archived && " · Archived"}
       </p>
       <p>
         The latest commit we found was on{" "}
@@ -31,20 +57,15 @@ export function Snapshot({ data }: { data: ActivitySnapshot }) {
           </>
         )}
       </p>
-      {archived ? (
-        <p>
-          This repository was archived when we checked. Look for a successor
-          before proposing a change.
+      {scope === "Shared repository" ? (
+        <p className={s.note}>
+          These numbers cover the full repository. Work on this organization’s
+          part of the project may move at a different pace.
         </p>
       ) : mirror ? (
         <p>
           This copy may lag behind the original. Check the project’s own
           contribution channel for reviews and assignments.
-        </p>
-      ) : scope === "Past project" ? (
-        <p>
-          This is a historical project example. Check the current organization
-          and maintainers before contributing.
         </p>
       ) : (
         <p className={s.note}>
@@ -143,13 +164,18 @@ export function Snapshot({ data }: { data: ActivitySnapshot }) {
           )}
         </>
       ) : (
-        <p>
-          We verified the commit history on this project’s own host. Our GitHub
-          review and issue sample doesn’t cover this host.
-        </p>
+        !mirror && (
+          <p>
+            We verified the commit history on this project’s own host. Our
+            GitHub review and issue sample doesn’t cover this host.
+          </p>
+        )
       )}
       <div className={s.links}>
         <External href={data.evidence}>View commit</External>
+        {data.source !== url && (
+          <External href={data.source}>Project reference</External>
+        )}
         <Link href="/gsoc/2027/start/#methods">Sample and limits →</Link>
       </div>
     </section>

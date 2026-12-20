@@ -52,10 +52,11 @@ function matchesSetup(o: Summary, choice: string) {
   }
 }
 export const activityFilters: Record<string, string> = {
+  verified: "Verified active repository",
+  unverified: "Repository unverified",
   recent: "Commits · 20 Nov–19 Dec",
   replies: "Team reply within 7 days",
   sampled: "Outside PR sample",
-  archived: "Archived repository",
   mirror: "Mirror",
   "1": "Original 49 repositories",
 };
@@ -152,12 +153,13 @@ export function filterOrgs(
       !matchesSetup(o, f.setup) ||
       (f.ai && !o.hasRules) ||
       (f.research === "1" && !o.repos.length) ||
-      (f.research === "recent" && o.recent.last < "2026-11-20") ||
-      (f.research === "sampled" && !o.recent.prs) ||
-      (f.research === "replies" && !o.recent.replies) ||
-      (f.research === "archived" && o.recent.label !== "Archived") ||
-      (f.research === "mirror" &&
-        !o.recent.label.toLowerCase().includes("mirror"))
+      (f.research === "verified" && !o.recent) ||
+      (f.research === "unverified" && !!o.recent) ||
+      (f.research === "recent" &&
+        (!o.recent || o.recent.last < "2026-11-20")) ||
+      (f.research === "sampled" && !o.recent?.prs) ||
+      (f.research === "replies" && !o.recent?.replies) ||
+      (f.research === "mirror" && o.recent?.label !== "Mirror")
     )
       return false;
     if (!tokens.length) return true;
@@ -194,7 +196,9 @@ export function filterOrgs(
     if (f.order === "years") return b.years.length - a.years.length || alpha;
     if (f.order === "projects") return b.count - a.count || alpha;
     if (f.order === "commit")
-      return b.recent.last.localeCompare(a.recent.last) || alpha;
+      return (
+        (b.recent?.last ?? "").localeCompare(a.recent?.last ?? "") || alpha
+      );
     return (
       starts(b) - starts(a) ||
       rank(a) - rank(b) ||

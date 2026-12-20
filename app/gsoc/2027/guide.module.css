@@ -796,6 +796,16 @@
   border-radius: 12px;
   font-size: 14px;
 }
+@media (width > 850px) {
+  .sidebar {
+    position: sticky;
+    top: 18px;
+    max-height: calc(100dvh - 36px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--edge) transparent;
+  }
+}
 .sidebar h2 {
   font-size: 24px;
   letter-spacing: -0.045em;

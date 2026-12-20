@@ -25,7 +25,8 @@ function load(path) {
   });
   return exports;
 }
-const { organizations, organization } = load("lib/gsoc.ts");
+const { organizations, organization, activityFor, activityCoverage } =
+  load("lib/gsoc.ts");
 const {
   filterOrgs,
   query,
@@ -175,7 +176,6 @@ for (const item of organizations) {
     followups++;
     assert(Object.hasOwn(guideKinds, alternative.kind), org.name);
     assert(reviewed.includes(alternative.url), org.name);
-    if (summary.legacy) assert.equal(summary.kind, "local", org.name);
     if (alternative.preview || alternative.limit)
       assert(!summary.hasSetup, org.name);
     if (alternative.preview) {
@@ -203,73 +203,153 @@ for (const item of organizations) {
     assert(["Website", "Documentation"].includes(summary.setupLabel), org.name);
   }
   if (profile.aiUrl) assert(reviewed.includes(profile.aiUrl), org.name);
-  assert(
-    snapshot.project && snapshot.scope && snapshot.url.startsWith("https://"),
-    org.name,
-  );
-  assert.match(
-    snapshot.evidence,
-    /^https:\/\/.+\/commit\/(?:\?id=)?[a-f0-9]{7,64}$/i,
-  );
-  assert.equal(
-    new URL(snapshot.evidence).host,
-    new URL(snapshot.url).host,
-    org.name,
-  );
-  assert.equal(
-    new Date(snapshot.last).toISOString().slice(0, 10),
-    snapshot.last,
-    org.name,
-  );
-  assert(snapshot.last <= "2026-12-20", org.name);
-  assert.equal(summary.recent.last, snapshot.last, org.name);
-  assert.equal(summary.recent.project, snapshot.project, org.name);
-  revisions.add(snapshot.url);
-  const sample = snapshot.sample;
-  if (snapshot.url.startsWith("https://github.com/")) {
-    github++;
-    assert(snapshot.evidence.startsWith(snapshot.url + "/commit/"), org.name);
-    assert(
-      Number.isSafeInteger(snapshot.commits) && snapshot.commits >= 0,
-      org.name,
-    );
-    assert.equal(snapshot.commits > 0, snapshot.last >= "2026-11-20", org.name);
-    assert.equal(typeof snapshot.tracker, "boolean", org.name);
-    assert.equal(sample.screened, Math.min(40, sample.found), org.name);
-    assert(
-      sample.prs.length <= sample.screened &&
-        sample.free.length <= sample.issues &&
-        sample.issues <= 30,
-      org.name,
-    );
-    for (const ids of [
-      sample.prs,
-      sample.replies,
-      sample.merged,
-      sample.free,
-      sample.linked,
-    ]) {
-      assert.equal(new Set(ids).size, ids.length, org.name);
+  if (summary.legacy) assert.equal(summary.kind, "local", org.name);
+  const choices = Object.keys(snapshot.choices ?? {});
+  assert.equal(choices.length, Math.max(0, paths.length - 1), org.name);
+  if (paths.length > 1) {
+    for (const repo of paths) {
+      const selected = activityFor(snapshot, repo);
+      assert.equal(selected.project.toLowerCase(), repo.toLowerCase(), repo);
+    }
+  }
+  for (const record of [snapshot, ...Object.values(snapshot.choices ?? {})]) {
+    checkActivity(record, record === snapshot);
+  }
+  function checkActivity(snapshot, primary) {
+    assert.equal(typeof snapshot.verified, "boolean", org.name);
+    assert(snapshot.source.startsWith("https://"), org.name);
+    if (!snapshot.verified) {
       assert(
-        ids.every((id) => Number.isSafeInteger(id) && id > 0),
+        ["stale", "context", "archived", "unconfirmed"].includes(
+          snapshot.reason,
+        ),
+        org.name,
+      );
+      assert(
+        Object.keys(snapshot).every((key) =>
+          ["verified", "reason", "source", "note", "choices"].includes(key),
+        ),
+        org.name,
+      );
+      if (primary) assert.equal(summary.recent, null, org.name);
+      return;
+    }
+    assert(
+      snapshot.project && snapshot.scope && snapshot.url.startsWith("https://"),
+      org.name,
+    );
+    assert.match(
+      snapshot.evidence,
+      /^https:\/\/.+(?:\/commits?\/(?:\?id=)?|\/\+\/|;a=commit;h=)[a-f0-9]{7,64}$|^https:\/\/svn\.r-project\.org\/R\/trunk\/\?p=\d+$|^https:\/\/review\.coreboot\.org\/c\/coreboot\/\+\/\d+$/i,
+    );
+    const host = new URL(snapshot.url).host;
+    assert.equal(
+      new URL(snapshot.evidence).host,
+      host === "git.libreoffice.org" ? "gerrit.libreoffice.org" : host,
+      org.name,
+    );
+    if (
+      snapshot.url.includes("/gitweb/") ||
+      snapshot.url.includes("?p=samba.git")
+    ) {
+      assert(
+        snapshot.evidence.startsWith(
+          snapshot.url.replace("a=summary", "a=commit;h="),
+        ),
+        org.name,
+      );
+    } else if (
+      ![
+        "git.libreoffice.org",
+        "gerrit.openafs.org",
+        "review.coreboot.org",
+      ].includes(host)
+    ) {
+      assert(
+        snapshot.evidence.startsWith(snapshot.url.replace(/\/$/, "") + "/"),
         org.name,
       );
     }
+    assert.equal(
+      new Date(snapshot.last).toISOString().slice(0, 10),
+      snapshot.last,
+      org.name,
+    );
     assert(
-      [...sample.replies, ...sample.merged].every((id) =>
-        sample.prs.includes(id),
+      snapshot.last >= "2026-09-21" && snapshot.last <= "2026-12-19",
+      org.name,
+    );
+    assert.equal(snapshot.archived, false, org.name);
+    assert(
+      !/past|unofficial|archive|program materials|website|documentation/i.test(
+        snapshot.scope,
       ),
       org.name,
     );
-    assert(
-      sample.linked.every((id) => sample.free.includes(id)),
-      org.name,
-    );
-    assert.equal(summary.recent.prs, sample.prs.length, org.name);
-    assert.equal(summary.recent.linked, sample.linked.length, org.name);
-  } else {
-    assert.equal(sample, undefined, org.name);
-    assert.equal(summary.recent.prs, undefined, org.name);
+    if (primary) {
+      assert.equal(summary.recent.last, snapshot.last, org.name);
+      assert.equal(summary.recent.project, snapshot.project, org.name);
+      revisions.add(snapshot.url);
+    }
+    const sample = snapshot.sample;
+    if (snapshot.url.startsWith("https://github.com/")) {
+      if (primary) github++;
+      assert.equal(
+        snapshot.url,
+        "https://github.com/" + snapshot.project,
+        org.name,
+      );
+      assert(snapshot.evidence.startsWith(snapshot.url + "/commit/"), org.name);
+      assert(
+        Number.isSafeInteger(snapshot.commits) && snapshot.commits >= 0,
+        org.name,
+      );
+      assert.equal(
+        snapshot.commits > 0,
+        snapshot.last >= "2026-11-20",
+        org.name,
+      );
+    }
+    if (host === "github.com" && snapshot.scope !== "Mirror") {
+      assert.equal(typeof snapshot.tracker, "boolean", org.name);
+      assert.equal(sample.screened, Math.min(40, sample.found), org.name);
+      assert(
+        sample.prs.length <= sample.screened &&
+          sample.free.length <= sample.issues &&
+          sample.issues <= 30,
+        org.name,
+      );
+      for (const ids of [
+        sample.prs,
+        sample.replies,
+        sample.merged,
+        sample.free,
+        sample.linked,
+      ]) {
+        assert.equal(new Set(ids).size, ids.length, org.name);
+        assert(
+          ids.every((id) => Number.isSafeInteger(id) && id > 0),
+          org.name,
+        );
+      }
+      assert(
+        [...sample.replies, ...sample.merged].every((id) =>
+          sample.prs.includes(id),
+        ),
+        org.name,
+      );
+      assert(
+        sample.linked.every((id) => sample.free.includes(id)),
+        org.name,
+      );
+      if (primary) {
+        assert.equal(summary.recent.prs, sample.prs.length, org.name);
+        assert.equal(summary.recent.linked, sample.linked.length, org.name);
+      }
+    } else {
+      assert.equal(sample, undefined, org.name);
+      if (primary) assert.equal(summary.recent.prs, undefined, org.name);
+    }
   }
   assert.equal(
     summary.hasRules,
@@ -334,9 +414,15 @@ for (const item of organizations) {
   }
 }
 assert.equal(count, 49);
-assert.equal(github, 500);
+assert.deepEqual(activityCoverage, {
+  total: 519,
+  verified: 448,
+  sampled: 379,
+  choices: 11,
+});
+assert.equal(github, 393);
 assert.equal(followups, 234);
-assert.equal(revisions.size, 512);
+assert.equal(revisions.size, 438);
 assert.equal(
   organizations.reduce((sum, org) => sum + org.count, 0),
   1096,
@@ -345,16 +431,33 @@ const filter = (args, saved = []) =>
   filterOrgs(organizations, { ...defaults, ...args }, new Set(saved));
 assert.equal(filter({ year: "2026" }).length, 183);
 assert.equal(filter({ research: "1" }).length, 38);
-assert.equal(filter({ research: "recent" }).length, 363);
-assert.equal(filter({ research: "sampled" }).length, 304);
+assert.equal(filter({ research: "recent" }).length, 411);
+assert.equal(filter({ research: "sampled" }).length, 319);
 assert(filter({ research: "replies" }).every((o) => o.recent.replies > 0));
-assert.equal(filter({ research: "archived" }).length, 15);
+assert.equal(filter({ research: "verified" }).length, 448);
+assert.equal(filter({ research: "unverified" }).length, 71);
+assert.equal(filter({ research: "mirror" }).length, 14);
+assert(filter({ research: "unverified" }).every((o) => !o.recent));
+assert(filter({ research: "verified" }).every((o) => o.recent));
+for (const research of ["verified", "unverified"]) {
+  assert.equal(parseFilters({ research }).research, research);
+}
+const galaxy = organization("liquid-galaxy-project");
+assert.equal(galaxy.summary.legacy, true);
+assert.equal(galaxy.snapshot.verified, false);
+assert.equal(organization("fossasia").summary.legacy, true);
+assert.equal(organization("fossasia").snapshot.project, "fossasia/eventyay");
+assert.equal(organization("alaska").snapshot.project, "KathiraveluLab/Mojito");
+assert.equal(
+  organization("project-mesa").snapshot.url,
+  "https://github.com/mesa/mesa",
+);
 assert(
   filter({ research: "mirror" }).every((o) =>
     o.recent.label.toLowerCase().includes("mirror"),
   ),
 );
-const sorted = filter({ order: "commit" }).map((o) => o.recent.last);
+const sorted = filter({ order: "commit" }).map((o) => o.recent?.last ?? "");
 assert.deepEqual(sorted, [...sorted].sort().reverse());
 const coverage = Object.fromEntries(
   Object.keys(guideKinds).map((setup) => {
@@ -389,7 +492,7 @@ const localGroups = ["software", "website", "docs"].flatMap((setup) =>
 );
 assert.equal(localGroups.length, coverage.local);
 assert.deepEqual(new Set(localGroups), new Set(filter({ setup: "local" })));
-assert.equal(filter({ setup: "legacy" }).length, 26);
+assert.equal(filter({ setup: "legacy" }).length, 79);
 assert.equal(filter({ ai: "1" }).length, 279);
 assert.equal(
   filter({ ai: "1" }).length,
@@ -441,5 +544,5 @@ assert.deepEqual(
 assert.equal(parseFilters({ setup: "browser" }).setup, "browser");
 assert.equal(parseFilters({ setup: "1" }).setup, "1");
 console.log(
-  `GSoC: ${slugs.size} profiles, ${exercises.size} exercises, ${JSON.stringify(coverage)}, ${filter({ ai: "1" }).length} with AI guidance, ${github} GitHub entries, ${revisions.size} distinct repositories, ${count} earlier samples. Filters passed.`,
+  `GSoC: ${slugs.size} profiles, ${exercises.size} exercises, ${JSON.stringify(coverage)}, ${filter({ ai: "1" }).length} with AI guidance, ${activityCoverage.verified} verified, ${activityCoverage.total - activityCoverage.verified} unverified, ${activityCoverage.choices} extra selections, ${github} GitHub entries, ${revisions.size} distinct repositories, ${count} earlier samples. Filters passed.`,
 );
