@@ -5,17 +5,25 @@ import { useLayoutEffect, useState } from "react";
 
 const captions = ["We democratize knowledge.", "From the top 0.1%."];
 
+function isHomeEntry() {
+  if (window.location.pathname !== "/" || window.location.hash) return false;
+
+  const navigation = performance.getEntriesByType("navigation")[0] as
+    PerformanceNavigationTiming | undefined;
+  if (navigation?.type === "reload") return true;
+  if (navigation?.type === "back_forward") return false;
+  return !document.referrer.startsWith(window.location.origin + "/");
+}
+
 export function SiteIntro() {
-  const [visible, setVisible] = useState(true);
-  const [playing, setPlaying] = useState(false);
+  // Fragments aren't sent to the server. Wait until we can check the URL
+  // before showing any part of the overlay.
+  const [visible, setVisible] = useState(false);
   const [caption, setCaption] = useState({ text: "W", index: 0 });
 
   useLayoutEffect(() => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (motion.matches || window.location.hash) {
-      setVisible(false);
-      return;
-    }
+    if (motion.matches || !isHomeEntry()) return;
 
     let typingTimer: number;
     let captionIndex = 0;
@@ -40,38 +48,46 @@ export function SiteIntro() {
     }
 
     function finish() {
-      window.clearTimeout(typingTimer);
+      cleanup();
       setVisible(false);
     }
 
-    setPlaying(true);
+    setVisible(true);
     typingTimer = window.setTimeout(typeNextCharacter, 42);
     const timer = window.setTimeout(finish, 4500);
-    window.addEventListener("pointerdown", finish, { once: true, passive: true });
-    window.addEventListener("keydown", finish, { once: true });
-    window.addEventListener("wheel", finish, { once: true, passive: true });
-    motion.addEventListener("change", finish, { once: true });
-    return () => {
+    const dismissEvents = [
+      "pointerdown",
+      "click",
+      "keydown",
+      "wheel",
+      "hashchange",
+      "popstate",
+      "pagehide",
+    ];
+    for (const event of dismissEvents) {
+      window.addEventListener(event, finish, { passive: true });
+    }
+    motion.addEventListener("change", finish);
+    function cleanup() {
       window.clearTimeout(timer);
       window.clearTimeout(typingTimer);
-      window.removeEventListener("pointerdown", finish);
-      window.removeEventListener("keydown", finish);
-      window.removeEventListener("wheel", finish);
+      for (const event of dismissEvents)
+        window.removeEventListener(event, finish);
       motion.removeEventListener("change", finish);
-    };
+    }
+    return cleanup;
   }, []);
 
   if (!visible) return null;
 
   return (
     <div
-      className={`site-intro${playing ? " is-playing" : ""}`}
+      className="site-intro is-playing"
       aria-hidden="true"
       onAnimationEnd={(event) => {
         if (event.target === event.currentTarget) setVisible(false);
       }}
     >
-      <noscript><style>{".site-intro { display: none; }"}</style></noscript>
       <div className="site-intro-content">
         <Image
           className="site-intro-wordmark"
@@ -82,11 +98,18 @@ export function SiteIntro() {
           preload
           unoptimized
         />
-        <div className={`site-intro-words${caption.index === 1 ? " is-emphasis" : ""}`}>
+        <div
+          className={`site-intro-words${caption.index === 1 ? " is-emphasis" : ""}`}
+        >
           <span className="site-intro-measure">{captions[caption.index]}</span>
-          <span className="site-intro-caption">{caption.text}<span className="site-intro-cursor" /></span>
+          <span className="site-intro-caption">
+            {caption.text}
+            <span className="site-intro-cursor" />
+          </span>
         </div>
-        <div className="site-intro-line"><span /></div>
+        <div className="site-intro-line">
+          <span />
+        </div>
       </div>
     </div>
   );

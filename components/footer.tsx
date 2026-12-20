@@ -1,17 +1,19 @@
 import Image from "next/image";
+import Link from "next/link";
+import { GsocTitle } from "./gsoc-title";
 
 export function Footer() {
   return (
     <footer className="site-footer">
       <div className="wrap footer-main">
-        <a href="/" className="brand" aria-label="MaheshLabs home">
+        <Link href="/" className="brand" aria-label="MaheshLabs home">
           <Image
             src="/assets/wordmark.svg"
             width={175}
             height={35}
             alt="MaheshLabs"
           />
-        </a>
+        </Link>
         <p>Good questions. Real journeys.</p>
         <div>
           <a
@@ -24,8 +26,11 @@ export function Footer() {
           <a href="https://x.com/mahesh_labs" target="_blank" rel="noopener">
             X / Twitter
           </a>
-          <a href="/blog/">Blog</a>
-          <a href="/#connect">Get in touch</a>
+          <Link href="/blog/">Blog</Link>
+          <Link href="/gsoc/2027/">
+            <GsocTitle />
+          </Link>
+          <Link href="/#connect">Get in touch</Link>
         </div>
       </div>
     </footer>

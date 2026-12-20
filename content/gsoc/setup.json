@@ -1,0 +1,1383 @@
+{
+  "API Dash": [
+    {
+      "repo": "foss42/apidash",
+      "url": "https://github.com/foss42/apidash/blob/HEAD/doc/dev_guide/setup_run.md",
+      "steps": [
+        "Clone your fork and enable the target platform using the Flutter instructions.",
+        "With Melos set up, run `melos bootstrap` and `melos pub-get`.",
+        "Run `flutter pub get`, then `flutter run`."
+      ],
+      "firstStep": "Create a request with two sample query parameters. Toggle one off and compare the displayed URL with the generated code. You can do this without sending the request."
+    }
+  ],
+  "AboutCode": [
+    {
+      "repo": "aboutcode-org/scancode-toolkit",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/blob/HEAD/CONTRIBUTING.rst#development",
+      "steps": [
+        "Clone your fork and create a branch.",
+        "Run `./configure --dev` on macOS or Linux, or `configure --dev` on Windows.",
+        "Activate the new `venv` using the command for your shell."
+      ],
+      "firstStep": "Compare the license summary for two sample files in the test data. Find the test that checks one of those findings and explain how it decides the result is correct."
+    }
+  ],
+  "Accord Project": [
+    {
+      "repo": "accordproject/concerto",
+      "url": "https://github.com/accordproject/concerto/blob/HEAD/DEVELOPERS.md#development-setup",
+      "steps": [
+        "In the root of your Concerto checkout, run `npm i`.",
+        "Build the entire workspace with `npm run build`.",
+        "Test the core package with `npm run test -w @accordproject/concerto-core`."
+      ],
+      "firstStep": "Pick a core test for a model with an optional field. Make a local copy without the field and see whether validation still succeeds."
+    }
+  ],
+  "AnkiDroid": [
+    {
+      "repo": "ankidroid/Anki-Android",
+      "url": "https://github.com/ankidroid/Anki-Android/wiki/Development-Guide",
+      "steps": [
+        "Open your cloned project in Android Studio with the Android SDK installed.",
+        "Match the SDK platform to `compileSdk` in `libs.versions.toml`, then let the project build."
+      ],
+      "firstStep": "In a temporary deck, create a card with two lines of text. Check its preview and its review screen with large system text. Record any clipping and your Android version."
+    }
+  ],
+  "ArduPilot": [
+    {
+      "repo": "ArduPilot/ardupilot",
+      "url": "https://github.com/ardupilot/ardupilot/blob/HEAD/BUILD.md",
+      "steps": [
+        "Clone with `--recurse-submodules` so the checkout includes its build tools.",
+        "From the `ardupilot/` folder, run `./waf list_boards` to see available build targets."
+      ],
+      "firstStep": "Choose a board from the list and match it to its build documentation. Mark any unexplained difference in its name or supported targets."
+    }
+  ],
+  "BRL-CAD": [
+    {
+      "repo": "BRL-CAD/brlcad",
+      "url": "https://github.com/BRL-CAD/brlcad/blob/HEAD/INSTALL",
+      "steps": [
+        "In your BRL-CAD checkout, create and enter a new `build/` directory.",
+        "Configure with `cmake .. -DENABLE_ALL=ON -DCMAKE_BUILD_TYPE=Release`.",
+        "Run `make -j4`, then `make check`."
+      ],
+      "firstStep": "Use a tutorial drawing to identify a shape, a region and a combination. Check how the tutorial explains the difference between them."
+    }
+  ],
+  "Blender Foundation": [
+    {
+      "repo": "blender/blender",
+      "url": "https://developer.blender.org/docs/handbook/building_blender/",
+      "steps": [
+        "Follow the source checkout and dependency steps for your operating system.",
+        "From the repository root, run `make update` to fetch matching libraries.",
+        "Run `make` to build Blender."
+      ],
+      "firstStep": "Start with the default cube. Change one dimension, undo, then redo. Compare the displayed dimensions to the undo history and find the relevant manual section."
+    }
+  ],
+  "Boa": [
+    {
+      "repo": "boa-dev/boa",
+      "url": "https://github.com/boa-dev/boa/blob/HEAD/CONTRIBUTING.md#setup",
+      "steps": [
+        "With Rust and Cargo ready, clone Boa and run `cargo build`.",
+        "Open the JavaScript console with `cargo run`.",
+        "Run `cargo test` to check the Rust tests."
+      ],
+      "firstStep": "Find an existing string test. Predict what should happen for an empty string and look for a test that covers that case before writing your own."
+    }
+  ],
+  "CCExtractor Development": [
+    {
+      "repo": "CCExtractor/ccextractor",
+      "url": "https://github.com/CCExtractor/ccextractor/blob/HEAD/README.md#building-from-source",
+      "steps": [
+        "For the Linux Autotools build, enter the `linux/` subdirectory.",
+        "Generate the configuration script with `./autogen.sh`.",
+        "Run `./configure` and then `make`."
+      ],
+      "firstStep": "Choose a short caption sample in the tests. Compare the first and last timestamps with the expected output, especially around a line break."
+    }
+  ],
+  "CGAL Project": [
+    {
+      "repo": "CGAL/cgal",
+      "url": "https://doc.cgal.org/latest/Manual/installation.html",
+      "steps": [
+        "Check the C++ toolchain and libraries listed for CGAL.",
+        "Create a `build/` directory inside the source tree, enter it and run `cmake ..`."
+      ],
+      "firstStep": "Find a two-dimensional example that uses three points. Sketch the expected result, then compare your drawing with the documented output."
+    }
+  ],
+  "CNCF": [
+    {
+      "repo": "openkruise/kruise",
+      "url": "https://github.com/openkruise/kruise/blob/HEAD/CONTRIBUTING.md#developing-environment",
+      "steps": [
+        "Check the required Go and Kubernetes versions.",
+        "Build the controller manager with `make build`.",
+        "Run the unit tests with `make test`."
+      ],
+      "firstStep": "Read one CloneSet test. List which replicas the test expects to change and compare the result with the update strategy in the docs."
+    },
+    {
+      "repo": "kgateway-dev/kgateway",
+      "url": "https://github.com/kgateway-dev/kgateway/blob/HEAD/Makefile",
+      "steps": [
+        "From the repository root, run `make help` to list development commands.",
+        "Fetch Go dependencies with `make mod-download`.",
+        "Use `make unit` for the unit tests."
+      ],
+      "firstStep": "Choose a passing routing test and match its example path to the expected backend. Find where the case of an unmatched path is covered."
+    }
+  ],
+  "CRIU": [
+    {
+      "repo": "checkpoint-restore/criu",
+      "url": "https://github.com/checkpoint-restore/criu/blob/HEAD/CONTRIBUTING.md#setting-up-the-development-environment",
+      "steps": [
+        "Use a recent Linux virtual machine and clone the `criu-dev` branch.",
+        "Check the dependencies for your distribution, then build with `make`."
+      ],
+      "firstStep": "Compare the glossary and the introduction. Draft a clearer explanation of what a checkpoint contains for someone reading the manual for the first time."
+    }
+  ],
+  "Ceph Foundation": [
+    {
+      "repo": "ceph/ceph",
+      "url": "https://github.com/ceph/ceph/blob/HEAD/README.md",
+      "steps": [
+        "Inside `ceph/`, run `git submodule update --init --recursive --progress`.",
+        "Meet the platform dependencies, then run `./do_cmake.sh`.",
+        "In `build/`, run `ninja -j3`."
+      ],
+      "firstStep": "Follow a documented storage term from the glossary to one configuration example. Look for a place where a new reader could confuse the units."
+    }
+  ],
+  "CircuitVerse.org": [
+    {
+      "repo": "CircuitVerse/CircuitVerse",
+      "url": "https://github.com/CircuitVerse/CircuitVerse/blob/HEAD/installation_docs/docker.md",
+      "steps": [
+        "Prepare Docker using the instructions for your operating system.",
+        "Clone your fork with `--recursive` to include the submodule.",
+        "On Linux or macOS, run `./bin/docker_run` from the project folder."
+      ],
+      "firstStep": "Wire two inputs to an AND gate and a lamp. Try all four input pairs. Save a copy locally and check that the circuit behaves the same after reopening."
+    }
+  ],
+  "Dart": [
+    {
+      "repo": "dart-lang/sdk",
+      "url": "https://github.com/dart-lang/sdk/blob/HEAD/docs/Building.md#source",
+      "steps": [
+        "Follow the platform setup for `depot_tools`.",
+        "Run `fetch dart` from a new `dart-sdk/` directory to include all dependencies.",
+        "In `sdk/`, run `./tools/build.py --mode release create_sdk`."
+      ],
+      "firstStep": "Find a collection test for list sorting. Try an empty list and an already sorted list in a small local program and compare the results with the API docs."
+    }
+  ],
+  "Drupal Association": [
+    {
+      "repo": "drupal/drupal",
+      "url": "https://github.com/drupal/drupal/blob/HEAD/core/INSTALL.txt",
+      "steps": [
+        "Check PHP, Composer and the database requirements for your local web server.",
+        "Create a starter site with `composer create-project drupal/recommended-project drupal`."
+      ],
+      "firstStep": "In a local demo site, create a draft page with a title and a link. Preview it at two widths and check the link text and heading order."
+    }
+  ],
+  "FFmpeg": [
+    {
+      "repo": "ffmpeg/ffmpeg",
+      "url": "https://github.com/ffmpeg/ffmpeg/blob/HEAD/INSTALL.md",
+      "steps": [
+        "Check that GNU Make is version 3.81 or later.",
+        "Run `./configure` from the FFmpeg source directory, then build with `make`."
+      ],
+      "firstStep": "Use a short clip you made yourself. Follow a documented conversion example and compare duration and audio tracks before and after."
+    }
+  ],
+  "FOSSASIA": [
+    {
+      "repo": "fossasia/open-event-frontend",
+      "url": "https://github.com/fossasia/open-event-frontend/blob/HEAD/README.md#running--development",
+      "steps": [
+        "With the local prerequisites in place, run `yarn` and copy `.env.example` to `.env`.",
+        "Generate translations with `yarn l10n:generate`.",
+        "Run `yarn start` and open `localhost:4200`."
+      ],
+      "firstStep": "Compare the event listing and detail page for a sample event with a long title. Try a narrow window and record where the title wraps."
+    }
+  ],
+  "FOSSology": [
+    {
+      "repo": "fossology/fossology",
+      "url": "https://github.com/fossology/fossology/blob/HEAD/README.md#vagrant",
+      "steps": [
+        "Prepare Vagrant and VirtualBox, then clone the project.",
+        "From `fossology/`, run `vagrant up`.",
+        "Open `localhost:8081/repo/` to check the local service."
+      ],
+      "firstStep": "Find a worked example of a license decision. Follow one sample file from its initial scan result to its review status and note any unclear terminology."
+    }
+  ],
+  "Fortran-lang": [
+    {
+      "repo": "fortran-lang/fpm",
+      "url": "https://fpm.fortran-lang.org/install/index.html",
+      "steps": [
+        "Have Git and a Fortran compiler ready, then clone the `fpm` repository.",
+        "Review the bootstrap instructions for building `fpm` from source and choose a local install directory."
+      ],
+      "firstStep": "Use the starter package shown in the fpm guide. Match the example program and test files to their folders and note which appear automatically."
+    }
+  ],
+  "FreeCAD": [
+    {
+      "repo": "FreeCAD/FreeCAD",
+      "url": "https://wiki.freecad.org/Compile_on_Linux",
+      "steps": [
+        "On Linux, clone FreeCAD using `--recurse-submodules`.",
+        "Check the required libraries for your distribution before configuring the CMake build."
+      ],
+      "firstStep": "Sketch a rectangle in a new document. Constrain one side, edit the dimension and compare the shape with the example in the manual."
+    }
+  ],
+  "GNOME Foundation": [
+    {
+      "repo": "GNOME/gtk",
+      "url": "https://github.com/GNOME/gtk/blob/HEAD/README.md",
+      "steps": [
+        "Check the listed GTK dependencies and run `meson setup _build`.",
+        "Compile with `meson compile -C_build`.",
+        "Check the build with `meson test -C_build`."
+      ],
+      "firstStep": "Pick a button in a GTK demo. Check how keyboard focus moves between it and nearby widgets using Tab and Shift+Tab."
+    }
+  ],
+  "GNU Compiler Collection (GCC)": [
+    {
+      "repo": "gcc-mirror/gcc",
+      "url": "https://gcc.gnu.org/install/configure.html",
+      "steps": [
+        "Locate the source directory containing `MAINTAINERS` and check that `cc` or `gcc` is available.",
+        "Create a build folder outside the source tree.",
+        "From the new folder, run the source directory’s `configure` script."
+      ],
+      "firstStep": "Read a compiler diagnostic test and its expected warning. Match the flagged line to the explanation in the manual and draft a smaller example."
+    }
+  ],
+  "GNU Image Manipulation Program": [
+    {
+      "repo": "GNOME/gimp",
+      "url": "https://github.com/GNOME/gimp/blob/HEAD/INSTALL.in",
+      "steps": [
+        "Check the listed libraries and build tools for your platform.",
+        "Configure the project with `meson _build`.",
+        "Build GIMP with `ninja -C _build`."
+      ],
+      "firstStep": "Create a new image, add a transparent layer and give it a long name. Check the layer list before and after saving and reopening the image."
+    }
+  ],
+  "GNU Radio": [
+    {
+      "repo": "gnuradio/gnuradio",
+      "url": "https://github.com/gnuradio/gnuradio/blob/HEAD/README.md#how-to-install-gnu-radio",
+      "steps": [
+        "Use the Linux source build guide linked under From Source to check your dependencies.",
+        "Once the local build is installed, launch GNU Radio Companion with `gnuradio-companion --qt`."
+      ],
+      "firstStep": "Find one example flowgraph in the manual. Trace how the labels in its diagram correspond to the blocks in the graphical editor."
+    }
+  ],
+  "GRAME": [
+    {
+      "repo": "grame-cncm/faust",
+      "url": "https://github.com/grame-cncm/faust/wiki/BuildingSimple",
+      "steps": [
+        "On Linux or macOS, prepare CMake and clone the Faust repository.",
+        "Run `make` from `faust/` to build the compiler and fetch its submodules.",
+        "List other build targets with `make help`."
+      ],
+      "firstStep": "Find a volume control in an example. Compare its initial setting, minimum and maximum with the values displayed by the interface."
+    }
+  ],
+  "Gambit: The package for computation in game theory": [
+    {
+      "repo": "gambitproject/gambit",
+      "url": "https://gambitproject.readthedocs.io/en/latest/developer.build.html",
+      "steps": [
+        "From the source root, create a Python environment with `python -m venv venv`.",
+        "Activate the environment and run `python -m pip install \".[test,doc]\"` for the Python extension."
+      ],
+      "firstStep": "Choose a two-player game from the examples. Change one payoff in a local copy and compare the table with the original before checking the calculated result."
+    }
+  ],
+  "Gemini CLI": [
+    {
+      "repo": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli/blob/HEAD/CONTRIBUTING.md#setting-up-the-development-environment",
+      "steps": [
+        "Use the development version of Node.js specified in the guide and clone the CLI.",
+        "Run `npm install` in `gemini-cli/`.",
+        "Build all packages with `npm run build`."
+      ],
+      "firstStep": "Start with the help text and compare one command’s documented flags with its tests. This exercise needs no model request or account."
+    }
+  ],
+  "Git": [
+    {
+      "repo": "git/git",
+      "url": "https://github.com/git/git/blob/HEAD/INSTALL",
+      "steps": [
+        "Review the source build dependencies, including the documentation tools.",
+        "From the checkout on Unix, build with `make prefix=/usr all doc info`."
+      ],
+      "firstStep": "In a new practice repository, edit a file and stage just one change. Compare the two diffs before and after staging, then find a test covering the distinction."
+    }
+  ],
+  "Graphite": [
+    {
+      "repo": "GraphiteEditor/Graphite",
+      "url": "https://graphite.art/volunteer/guide/project-setup/",
+      "steps": [
+        "Check for stable Rust, Node.js LTS and Git, then clone Graphite.",
+        "Run `cargo run` from the checkout to start the development server.",
+        "Open `localhost:8080` to see the editor."
+      ],
+      "firstStep": "Draw two shapes and group them. Undo the group and verify that the canvas and layer panel still agree about the selection."
+    }
+  ],
+  "Internet Archive": [
+    {
+      "repo": "internetarchive/openlibrary",
+      "url": "https://docs.openlibrary.org/developers/quick-start.html",
+      "steps": [
+        "Clone your fork over SSH and run `make git` in `openlibrary/` to prepare submodules.",
+        "Start the local services with `docker compose up -d`.",
+        "Open `localhost:8080` to check the library."
+      ],
+      "firstStep": "Find a work with multiple editions. Trace where the author, publication date and ISBN appear and identify which details belong to just one edition."
+    }
+  ],
+  "Invesalius": [
+    {
+      "repo": "invesalius/invesalius3",
+      "url": "https://github.com/invesalius/invesalius3/wiki/Running-InVesalius-3-in-Linux",
+      "steps": [
+        "On Linux, clone with `--recurse-submodules` and check the system packages for wxPython and H5py.",
+        "Run `python3 -m venv my_env` in `invesalius3/` and activate the environment.",
+        "Install the Python dependencies with `pip install -r requirements.txt`."
+      ],
+      "firstStep": "Follow the screenshots for importing a sample in the user manual. Compare the button names with the interface. Keep patient information out of test reports."
+    }
+  ],
+  "JSON Schema": [
+    {
+      "repo": "json-schema-org/website",
+      "url": "https://github.com/json-schema-org/website/blob/HEAD/INSTALLATION.md",
+      "steps": [
+        "Use Node.js 20.9 or later with Corepack enabled.",
+        "Run `yarn install` and then `yarn run build`.",
+        "Start the website with `yarn run dev`."
+      ],
+      "firstStep": "Choose a schema with a required field. Write a valid example and one missing that field, then see whether the documentation explains both outcomes.",
+      "target": "Website"
+    }
+  ],
+  "JabRef e.V.": [
+    {
+      "repo": "JabRef/jabref",
+      "url": "https://devdocs.jabref.org/getting-into-the-code/guidelines-for-setting-up-a-local-workspace/",
+      "steps": [
+        "Check the required software and open your local fork in IntelliJ IDEA.",
+        "Configure the JDK and Gradle, then apply the JabRef code style."
+      ],
+      "firstStep": "Create a small local bibliography with a title containing an accent. Save it, reopen it and compare the displayed text with the BibTeX file."
+    }
+  ],
+  "Jenkins": [
+    {
+      "repo": "jenkinsci/jenkins",
+      "url": "https://github.com/jenkinsci/jenkins/blob/HEAD/CONTRIBUTING.md#building-the-war-file",
+      "steps": [
+        "For a local build without tests, run `mvn -am -pl war,bom -Pquick-build clean install`.",
+        "Launch Jenkins with `mvn -pl war hpi:run`.",
+        "Open `localhost:8080/jenkins/`."
+      ],
+      "firstStep": "Use a disposable local job with no external integrations. Give it a long description, save it and check how the dashboard displays it on a narrow screen."
+    }
+  ],
+  "Jitsi": [
+    {
+      "repo": "jitsi/jitsi-meet",
+      "url": "https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web-jitsi-meet/",
+      "steps": [
+        "Check for Node.js 22 or later and npm 10 or later.",
+        "Run `npm install` in `jitsi-meet/`.",
+        "Start the development server with `make dev`."
+      ],
+      "firstStep": "Inspect the meeting preview with camera and microphone disabled. Navigate the controls by keyboard and note whether each focused icon has a clear label."
+    }
+  ],
+  "Joomla!": [
+    {
+      "repo": "joomla/joomla-cms",
+      "url": "https://github.com/joomla/joomla-cms/blob/HEAD/README.md",
+      "steps": [
+        "Prepare PHP, Composer and Node.js, then check out the development branch named in the guide.",
+        "Run `composer install` followed by `npm ci` in `joomla-cms/`."
+      ],
+      "firstStep": "Compare a sample article’s heading hierarchy in the editor and preview. Note the template and screen size when recording a difference."
+    }
+  ],
+  "Joplin": [
+    {
+      "repo": "laurent22/joplin",
+      "url": "https://joplinapp.org/help/dev/BUILD/",
+      "steps": [
+        "Choose a folder without spaces and check the tools in `devbox.json`.",
+        "Run `yarn install` from the project root.",
+        "In `packages/app-desktop/`, run `yarn start`."
+      ],
+      "firstStep": "Make a local note with a checklist and a link. Toggle a box, switch editors and check that the link and checked state survive the round trip."
+    }
+  ],
+  "Kiwix": [
+    {
+      "repo": "kiwix/kiwix-desktop",
+      "url": "https://github.com/kiwix/kiwix-desktop/blob/HEAD/README.md#compilation",
+      "steps": [
+        "Check that the Qt 6 development packages and shared `libkiwix` are available.",
+        "Run `qmake .` in the desktop project, then build with `make`."
+      ],
+      "firstStep": "Choose a small offline archive from the library. Open an article, bookmark it and see whether the bookmark still works after restarting."
+    }
+  ],
+  "Kornia": [
+    {
+      "repo": "kornia/kornia",
+      "url": "https://github.com/kornia/kornia/blob/HEAD/CONTRIBUTING.md#setup",
+      "steps": [
+        "Clone your fork and branch from `upstream/main`.",
+        "With Pixi installed, run `pixi install`.",
+        "Set up the default environment with `pixi run -e default install`."
+      ],
+      "firstStep": "Try an image transformation from a tutorial on a simple checkerboard. Record the input and output dimensions and compare them with the example."
+    }
+  ],
+  "Kotlin Foundation": [
+    {
+      "repo": "JetBrains/kotlin",
+      "url": "https://github.com/JetBrains/kotlin/blob/HEAD/ReadMe.md#build-environment-requirements",
+      "steps": [
+        "Check the JDK settings for the project’s Gradle toolchains.",
+        "On macOS or Linux, build the compiler with `./gradlew dist`.",
+        "Find the resulting distribution in `dist/kotlinc/`."
+      ],
+      "firstStep": "Find a compiler test for a nullable value. Read the expected diagnostic and see whether the language guide explains the same case."
+    }
+  ],
+  "KubeVirt": [
+    {
+      "repo": "kubevirt/kubevirt",
+      "url": "https://github.com/kubevirt/kubevirt/blob/HEAD/docs/getting-started.md#building",
+      "steps": [
+        "Check that Docker and `rsync` work and that nested virtualization is available.",
+        "From the project root, run `make cluster-up`, then `make cluster-sync`.",
+        "Stop the local cluster with `make cluster-down` when finished."
+      ],
+      "firstStep": "Read an example virtual machine definition and match its name and desired state to the fields displayed in the walkthrough."
+    }
+  ],
+  "Kubeflow": [
+    {
+      "repo": "kubeflow/pipelines",
+      "url": "https://github.com/kubeflow/pipelines/blob/HEAD/frontend/README.md#local-development",
+      "steps": [
+        "In `frontend/`, use the npm version in `package.json` and run `npm ci`.",
+        "Build with `npm run build`.",
+        "For sample data, run `npm run mock:api` and `npm run start` in separate terminals."
+      ],
+      "firstStep": "Open a sample pipeline run with mock data. Compare the status shown in the list and the graph for the same step."
+    },
+    {
+      "repo": "kubeflow/trainer",
+      "url": "https://github.com/kubeflow/trainer/blob/HEAD/CONTRIBUTING.md#requirements",
+      "steps": [
+        "Check the Go, Python and container tool versions in the requirements list.",
+        "Use `make help` to see the build commands.",
+        "Run `make test` for Go or `make test-python` for Python."
+      ],
+      "firstStep": "Choose one training job fixture in the tests. Find where the test sets the number of workers and what assertion checks it. No cluster is needed."
+    },
+    {
+      "repo": "kubeflow/sdk",
+      "url": "https://github.com/kubeflow/sdk/blob/HEAD/CONTRIBUTING.md#requirements",
+      "steps": [
+        "Check the supported Python version and prepare `uv` and `pre-commit`.",
+        "Run `make install-dev` to create the development environment.",
+        "Run `make test-python` to check the SDK."
+      ],
+      "firstStep": "Trace a single Python argument from an SDK test to the object it builds. Identify what the test expects if that argument is omitted."
+    }
+  ],
+  "LLVM Compiler Infrastructure": [
+    {
+      "repo": "llvm/llvm-project",
+      "url": "https://github.com/llvm/llvm-project/blob/HEAD/llvm/docs/GettingStarted.md",
+      "steps": [
+        "Prepare CMake and Ninja, then open `llvm-project/`.",
+        "Configure LLVM with `cmake -S llvm -B build -G Ninja`.",
+        "Build with `cmake --build build`."
+      ],
+      "firstStep": "Pick a short optimization test. Compare the input with its expected output lines and describe which instruction should disappear or change."
+    }
+  ],
+  "Learning Equality": [
+    {
+      "repo": "learningequality/kolibri",
+      "url": "https://github.com/learningequality/kolibri/blob/HEAD/docs/getting_started.rst",
+      "steps": [
+        "Clone your fork and set up `uv` in the Kolibri directory.",
+        "Run `uv sync --group dev --all-packages` for the Python environment.",
+        "Check the CLI with `uv run kolibri --version`."
+      ],
+      "firstStep": "Find a lesson in the user guide and follow the steps for opening it offline. Note which steps belong to the learner and which need a coach."
+    }
+  ],
+  "Learning Unlimited": [
+    {
+      "repo": "learning-unlimited/ESP-Website",
+      "url": "https://github.com/learning-unlimited/ESP-Website/blob/HEAD/README.md",
+      "steps": [
+        "Clone the ESP website into a local `devsite/` directory.",
+        "Run `docker compose up --build` from `devsite/`.",
+        "Check the development site at `localhost:8000`."
+      ],
+      "firstStep": "Read the registration instructions for a sample class. Compare the labels a student sees with the names used in the volunteer guide.",
+      "target": "Website"
+    }
+  ],
+  "LibreOffice": [
+    {
+      "repo": "libreoffice/core",
+      "url": "https://wiki.documentfoundation.org/Development/BuildingOnLinux",
+      "steps": [
+        "On Linux, follow the distribution instructions and clone LibreOffice from the official Gerrit repository.",
+        "Run `./autogen.sh` to prepare the build, then `make`.",
+        "Open your build of Writer with `instdir/program/soffice --writer`."
+      ],
+      "firstStep": "Create a Writer document with two heading levels. Save it in ODT format and check the Navigator after reopening. Note the exact build if the hierarchy changes."
+    }
+  ],
+  "MIT App Inventor": [
+    {
+      "repo": "mit-cml/appinventor-sources",
+      "url": "https://github.com/mit-cml/appinventor-sources/blob/HEAD/README.md#setup-instructions-manual",
+      "steps": [
+        "Check the platform prerequisites, then clone your fork.",
+        "From the project root, run `git submodule update --init`.",
+        "On Linux or macOS, run `./buildtools doctor` to find any missing tools."
+      ],
+      "firstStep": "Follow the first app tutorial and connect one button to a label. Check whether the blocks editor and designer use the same component names."
+    }
+  ],
+  "MLLAM": [
+    {
+      "repo": "mllam/neural-lam",
+      "url": "https://mllam.github.io/neural-lam/getting-started/installation.html",
+      "steps": [
+        "Open the repository in an environment with Python 3.10 or later and `uv`.",
+        "For CPU development, run `uv sync --extra cpu --group dev`."
+      ],
+      "firstStep": "Find the legend on an example forecast plot. Check whether the tutorial tells you the units and how far ahead the forecast is."
+    }
+  ],
+  "MariaDB": [
+    {
+      "repo": "MariaDB/server",
+      "url": "https://mariadb.org/get-involved/getting-started-for-developers/get-code-build-test/",
+      "steps": [
+        "Clone the server into `server/` and run `git submodule update --init --recursive` inside it.",
+        "Create and enter a separate build folder alongside `server/`.",
+        "Configure a debug build with `cmake ../server -DCMAKE_BUILD_TYPE=Debug`."
+      ],
+      "firstStep": "Find a database regression test with a matching result file. Compare the order of the columns and the treatment of a missing value."
+    }
+  ],
+  "Meshery": [
+    {
+      "repo": "meshery/meshery",
+      "url": "https://docs.meshery.io/project/contributing/ui/ui/",
+      "steps": [
+        "From the repository root, run `make ui-setup` to install UI dependencies.",
+        "Build and start the UI and server together with `make ui-server`.",
+        "Open `localhost:9081`."
+      ],
+      "firstStep": "Find a design in the examples. Match its components to the labels on the canvas and check whether the help text explains each connection."
+    }
+  ],
+  "MetaBrainz Foundation Inc": [
+    {
+      "repo": "metabrainz/listenbrainz-server",
+      "url": "https://github.com/metabrainz/listenbrainz-server/blob/HEAD/docs/developers/devel-env.rst",
+      "steps": [
+        "Clone `listenbrainz-server` and start Docker.",
+        "Follow the local configuration steps for MusicBrainz sign-in and the API.",
+        "Build the development images with `./develop.sh build`."
+      ],
+      "firstStep": "Find a sample listen in the tests. Compare its track and artist fields with the names used in the API documentation."
+    }
+  ],
+  "Metaflow": [
+    {
+      "repo": "Netflix/metaflow",
+      "url": "https://github.com/Netflix/metaflow/blob/HEAD/CONTRIBUTING.md",
+      "steps": [
+        "Clone your fork and run `pip install -e .`.",
+        "Install the hooks with `pip install pre-commit` and `pre-commit install`.",
+        "In `test/unit/`, run `python -m pytest -v`."
+      ],
+      "firstStep": "Choose a unit test for a flow step. Sketch where its input comes from and which step receives its result, then compare with a tutorial."
+    }
+  ],
+  "Mixxx": [
+    {
+      "repo": "mixxxdj/mixxx",
+      "url": "https://github.com/mixxxdj/mixxx/blob/HEAD/CONTRIBUTING.md",
+      "steps": [
+        "Follow the dependency instructions for your operating system.",
+        "Create a `build/` folder, enter it and run `cmake ..`.",
+        "Build with `cmake --build .`, then run `ctest`."
+      ]
+    }
+  ],
+  "MoFA Org": [
+    {
+      "repo": "mofa-org/mofa",
+      "url": "https://github.com/mofa-org/GSoC/blob/main/README.md#1-clone-and-build",
+      "steps": [
+        "For the core framework, install the Rust toolchain with Cargo. The older Python version is a separate project.",
+        "Run `git clone https://github.com/mofa-org/mofa` followed by `cd mofa` and `cargo build`.",
+        "Read `docs/architecture.md` and look for the parts described there in one of the examples."
+      ],
+      "firstStep": "Trace the input of one example agent through the architecture diagram. Mark the first handoff that the example leaves unexplained."
+    }
+  ],
+  "MoganLab": [
+    {
+      "repo": "MoganLab/mogan",
+      "url": "https://github.com/MoganLab/mogan/blob/HEAD/devel/Develop_on_Linux.md",
+      "steps": [
+        "Review the Linux dependency list, including the project’s Qt and xmake requirements.",
+        "After configuring xmake as shown in the guide, run `xmake build stem`."
+      ],
+      "firstStep": "Create a short document with an equation and a heading. Reopen it and check spacing around the equation at two zoom levels."
+    }
+  ],
+  "Neovim": [
+    {
+      "repo": "neovim/neovim",
+      "url": "https://github.com/neovim/neovim/blob/HEAD/BUILD.md",
+      "steps": [
+        "Check the build prerequisites for your platform.",
+        "On Unix, run `make CMAKE_BUILD_TYPE=Release` from the Neovim checkout.",
+        "Check the resulting binary with `./build/bin/nvim --version`."
+      ],
+      "firstStep": "Use a scratch buffer to try a motion from the built-in help. Repeat it with an empty line and check for an existing functional test."
+    }
+  ],
+  "Neuroinformatics Unit": [
+    {
+      "repo": "neuroinformatics-unit/movement",
+      "url": "https://movement.neuroinformatics.dev/latest/community/contributing.html#creating-a-development-environment",
+      "steps": [
+        "Create a virtual environment with `uv venv --python=3.13`.",
+        "Activate `.venv` using the command for your operating system.",
+        "Install the editable package with `uv pip install -e . --group dev`."
+      ]
+    }
+  ],
+  "Neutralinojs": [
+    {
+      "repo": "neutralinojs/neutralinojs",
+      "url": "https://github.com/neutralinojs/neutralinojs/blob/HEAD/README.md",
+      "steps": [
+        "With the `neu` CLI available, create a sample app using `neu create hello-world`.",
+        "In `hello-world/`, run `neu run` to launch it.",
+        "Build the sample with `neu build`."
+      ],
+      "firstStep": "Change the window title in the starter app’s configuration. Compare the running app with the packaged sample and note which files were rebuilt."
+    }
+  ],
+  "NixOS Foundation": [
+    {
+      "repo": "nixos/nixpkgs",
+      "url": "https://github.com/nixos/nixpkgs/blob/HEAD/CONTRIBUTING.md#tested-using-sandboxing",
+      "steps": [
+        "Check that Nix sandboxing is enabled before building a package.",
+        "After a local change, run `nix-shell -p nixpkgs-review --run \"nixpkgs-review wip\"` to test it."
+      ],
+      "firstStep": "Pick one familiar package. Match its description, version and homepage to the upstream release before proposing a metadata correction."
+    }
+  ],
+  "NumFOCUS": [
+    {
+      "repo": "holoviz/lumen",
+      "url": "https://github.com/holoviz/lumen/blob/HEAD/README.md#getting-started",
+      "steps": [
+        "Use Python 3.11 or later and run `pip install lumen`.",
+        "Start Lumen Explorer with `lumen-ai serve data.csv`, using a sample CSV."
+      ],
+      "firstStep": "Use three invented rows with dates and numbers. Compare the inferred column types to your input and explain what happens to a blank value."
+    }
+  ],
+  "Open Food Facts": [
+    {
+      "repo": "openfoodfacts/robotoff",
+      "url": "https://openfoodfacts.github.io/robotoff/introduction/contributing/",
+      "steps": [
+        "Clone your fork and run `git lfs install` in `robotoff/`.",
+        "Fetch the binary files with `git lfs fetch && git lfs checkout`.",
+        "Follow the Docker setup, then start the API with `docker compose up`."
+      ],
+      "firstStep": "Choose an example prediction from the tests. Find the field that identifies the product and the expected value that would need human review."
+    },
+    {
+      "repo": "openfoodfacts/openfoodfacts-explorer",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/HEAD/README.md#developing",
+      "steps": [
+        "For a fresh checkout, copy `.env.example` to `.env`.",
+        "Install the project dependencies with `pnpm install`.",
+        "Start the dev server with `pnpm run dev`."
+      ],
+      "firstStep": "Find a sample product missing one nutrition field. Check whether its detail view distinguishes missing data from a measured zero."
+    }
+  ],
+  "Open HealthCare Network": [
+    {
+      "repo": "ohcnetwork/care_fe",
+      "url": "https://github.com/ohcnetwork/care_fe/blob/HEAD/README.md",
+      "steps": [
+        "Use Node.js 24 and npm in the frontend checkout.",
+        "Run `npm install` and then `npm run dev`.",
+        "Open `localhost:4000`. The default backend is a shared staging server."
+      ],
+      "firstStep": "Review keyboard navigation on a form without submitting it. Use only synthetic information and avoid changing records on the shared staging server."
+    },
+    {
+      "repo": "ohcnetwork/care",
+      "url": "https://github.com/ohcnetwork/care/blob/HEAD/README.md#compose",
+      "steps": [
+        "Prepare Docker Compose and fill in the local `.env` file.",
+        "Run `make up` to start the services.",
+        "Load sample cases with `make load-fixtures`."
+      ],
+      "firstStep": "Choose a fixture with invented data. Follow one field through its API test and compare the expected field name with the documentation."
+    }
+  ],
+  "Open Science Labs": [
+    {
+      "repo": "data-umbrella/du-event-board",
+      "url": "https://github.com/data-umbrella/du-event-board/blob/HEAD/CONTRIBUTING.md#creating-the-conda-environment",
+      "steps": [
+        "Run `mamba env create -f conda.yaml`, then `conda activate du-event-board`.",
+        "Run `npm install` and then `npm run generate` to prepare the events.",
+        "Launch the board with `npm run dev`."
+      ]
+    },
+    {
+      "repo": "extralit/extralit",
+      "url": "https://github.com/extralit/extralit/blob/HEAD/CONTRIBUTING.md#development-setup",
+      "steps": [
+        "Choose the server or frontend for local development.",
+        "Use `uv sync` for the Python environment or follow the frontend setup and run `npm run dev`.",
+        "For live reloading across both parts, use the project’s `Tiltfile`."
+      ],
+      "firstStep": "Create a tiny practice annotation task with two invented sentences. Check that the same label appears in the editor and exported example."
+    }
+  ],
+  "Open Transit Software Foundation": [
+    {
+      "repo": "OneBusAway/onebusaway-android",
+      "url": "https://github.com/OneBusAway/onebusaway-android/blob/HEAD/docs/BUILD.md#building-in-android-studio",
+      "steps": [
+        "Open the repository root in Android Studio and let Gradle sync.",
+        "Create a virtual device in Device Manager.",
+        "Choose the `obaGoogleDebug` build variant and click Run."
+      ],
+      "firstStep": "Compare scheduled and predicted arrivals at one stop. Check whether the distinction is still clear with larger text enabled."
+    }
+  ],
+  "OpenMRS": [
+    {
+      "repo": "openmrs/openmrs-esm-core",
+      "url": "https://github.com/openmrs/openmrs-esm-core/blob/HEAD/README.md#getting-started",
+      "steps": [
+        "Run `yarn` and then `yarn setup` from the repository root.",
+        "Use `yarn run:shell` to start the app shell."
+      ],
+      "firstStep": "Use a demo workspace and exercise the navigation with just a keyboard. Check that focus returns to the launcher after you close a panel."
+    }
+  ],
+  "OpenStreetMap": [
+    {
+      "repo": "openstreetmap/iD",
+      "url": "https://github.com/openstreetmap/iD/wiki/How-to-get-started#build-and-test-instructions",
+      "steps": [
+        "With Node.js 22 or later, run `npm clean-install` in the iD checkout.",
+        "Generate static assets with `npm run all`.",
+        "Launch the local editor with `npm start`."
+      ]
+    }
+  ],
+  "OpenVINO Toolkit": [
+    {
+      "repo": "openvinotoolkit/openvino_notebooks",
+      "url": "https://github.com/openvinotoolkit/openvino_notebooks/blob/HEAD/README.md",
+      "steps": [
+        "Use the Python and Git setup guide for your operating system.",
+        "Activate `openvino_env` and run `jupyter lab notebooks/README.md` in the project root."
+      ],
+      "firstStep": "Choose a beginner notebook with example output. Compare the input shape and output label to the explanation beside the example."
+    }
+  ],
+  "OpenWISP": [
+    {
+      "repo": "openwisp/openwisp-controller",
+      "url": "https://openwisp.io/docs/stable/controller/developer/installation.html",
+      "steps": [
+        "Check the system dependencies, then start Redis with `docker compose up -d redis`.",
+        "Create and activate a virtual environment following the guide.",
+        "Run `pip install -e .` and `pip install -r requirements-test.txt`."
+      ]
+    },
+    {
+      "repo": "openwisp/openwisp-monitoring",
+      "url": "https://openwisp.io/docs/stable/monitoring/developer/installation.html",
+      "steps": [
+        "After the system prerequisites, run `docker compose up -d redis influxdb`.",
+        "Activate a virtual environment and check the guide’s pip requirements.",
+        "Install the project and tests with `pip install -e .` and `pip install -r requirements-test.txt`."
+      ],
+      "firstStep": "Find a monitoring chart in the docs. Trace one axis label and its unit to the corresponding test data and check the empty-data case."
+    }
+  ],
+  "PEcAn Project": [
+    {
+      "repo": "pecanproject/pecan",
+      "url": "https://pecanproject.github.io/pecan-documentation/develop/install-docker.html",
+      "steps": [
+        "Check Docker Compose with `docker compose version`.",
+        "Place the project’s `docker-compose.yml` in a directory named `pecan/`.",
+        "Run `docker compose up -d postgres` there, then follow the guide to initialize sample data."
+      ],
+      "firstStep": "Follow one sample run from its settings to its output plot. Record which site and time period the plot represents and how you know."
+    }
+  ],
+  "Pharo Consortium": [
+    {
+      "repo": "pharo-project/pharo",
+      "url": "https://github.com/pharo-project/pharo/blob/HEAD/CONTRIBUTING.md",
+      "steps": [
+        "In Pharo Launcher, create and start an image using the Pharo 15 development template.",
+        "Fork the repository and follow the Iceberg setup instructions for your system."
+      ],
+      "firstStep": "Open a small collection class in the browser. Follow one method to its callers and compare what it returns for an empty collection with its tests."
+    }
+  ],
+  "PostgreSQL": [
+    {
+      "repo": "postgres/postgres",
+      "url": "https://www.postgresql.org/docs/current/install-make.html",
+      "steps": [
+        "From the PostgreSQL source tree, run `./configure` to check your build environment.",
+        "Build the server with `make`, then run `make check` as your regular user."
+      ],
+      "firstStep": "Pick one regression test and find its expected output. Check how it displays a null value compared with an empty string."
+    }
+  ],
+  "Processing Foundation": [
+    {
+      "repo": "processing/p5.js",
+      "url": "https://p5js.org/contribute/contributor_guidelines/",
+      "steps": [
+        "Clone your fork and run `npm ci` in the project folder.",
+        "Build the library in `lib/` with `npm run build`.",
+        "Check the library with `npm test`."
+      ]
+    },
+    {
+      "repo": "processing/p5.js-web-editor",
+      "url": "https://github.com/processing/p5.js-web-editor/blob/HEAD/contributor_docs/installation.md",
+      "steps": [
+        "For the Docker setup, check that you have at least 5 GB free.",
+        "Run `docker compose -f docker-compose-development.yml build` in your checkout.",
+        "Copy `.env.example` to `.env` and follow the guide’s example setup."
+      ],
+      "firstStep": "Open a new local sketch, edit its title and trigger a simple syntax error. Check whether the console points to the correct line."
+    }
+  ],
+  "Project Mesa": [
+    {
+      "repo": "mesa/mesa",
+      "url": "https://github.com/mesa/mesa/blob/HEAD/CONTRIBUTING.md",
+      "steps": [
+        "Clone your fork and create a branch.",
+        "Run `pip install -e \".[dev]\"` in the project folder.",
+        "Check the test suite with `pytest --cov=mesa tests/`."
+      ],
+      "firstStep": "Read one example model and its tests. Sketch what should change after a single step, then compare it with the test assertions."
+    }
+  ],
+  "Python Software Foundation": [
+    {
+      "repo": "python/cpython",
+      "url": "https://github.com/python/cpython/blob/HEAD/README.rst#build-instructions",
+      "steps": [
+        "On Unix, run `./configure` from the CPython source directory.",
+        "Build the interpreter with `make`, then check it with `make test`."
+      ]
+    }
+  ],
+  "QEMU": [
+    {
+      "repo": "qemu/qemu",
+      "url": "https://github.com/qemu/qemu/blob/HEAD/docs/devel/build-system.rst",
+      "steps": [
+        "Create and enter a new `build/` directory in the QEMU checkout.",
+        "Run `../configure`, then compile with `make`."
+      ],
+      "firstStep": "Choose an emulated machine from the user manual. Match its documented name and description to the corresponding entry in the source tree."
+    }
+  ],
+  "Ruby": [
+    {
+      "repo": "ruby/ruby",
+      "url": "https://github.com/ruby/ruby/blob/HEAD/doc/contributing/building_ruby.md",
+      "steps": [
+        "In a fresh Git checkout, generate the configuration script with `./autogen.sh`.",
+        "Create and enter `build/` and follow the guide’s local prefix instructions.",
+        "Run `make` after configuring the build."
+      ],
+      "firstStep": "Find a test for joining an array of strings. Try an empty array and a one-element array and compare the output with the method documentation."
+    }
+  ],
+  "SW360": [
+    {
+      "repo": "eclipse-sw360/sw360",
+      "url": "https://github.com/eclipse-sw360/sw360/blob/HEAD/README.md#local-building",
+      "steps": [
+        "Check the development requirements, including Java 21 and Thrift 0.20.0.",
+        "Set up `pre-commit` and run `pre-commit install` from `sw360/`.",
+        "Point `base.deploy.dir` to your local Tomcat home before building."
+      ],
+      "firstStep": "Use a sample component in the documentation. Explain which fields belong to the component and which belong to an individual software release."
+    }
+  ],
+  "SageMath": [
+    {
+      "repo": "sagemath/sage",
+      "url": "https://github.com/sagemath/sage/blob/HEAD/README.md",
+      "steps": [
+        "Find the build prerequisites for your system in `build/pkgs/_bootstrap/distros/`.",
+        "Once they are installed, run `make configure` to prepare your SageMath checkout."
+      ],
+      "firstStep": "Choose a matrix example in the tutorial. Work out its transpose on paper and compare it with the displayed result and the examples in the reference."
+    }
+  ],
+  "ScummVM": [
+    {
+      "repo": "scummvm/scummvm",
+      "url": "https://wiki.scummvm.org/index.php?title=Compiling_ScummVM/GCC",
+      "steps": [
+        "Check the GCC build dependencies for your system.",
+        "Run `./configure` in the ScummVM source directory.",
+        "After configuration succeeds, compile with `make`."
+      ],
+      "firstStep": "Use a freely available demo listed by the project. Compare the game title displayed by the launcher with the name in the compatibility list."
+    }
+  ],
+  "Ste||ar group": [
+    {
+      "repo": "TheHPXProject/hpx",
+      "url": "https://docs.hpx.dev/latest/html/quickstart.html",
+      "steps": [
+        "With Conan available, clone HPX and enter `hpx/`.",
+        "Build it into the local Conan cache with `conan create . --build=missing`."
+      ],
+      "firstStep": "Find a parallel example and its sequential equivalent. Compare their expected results and locate the test that checks the two agree."
+    }
+  ],
+  "Stichting SU2": [
+    {
+      "repo": "su2code/SU2",
+      "url": "https://github.com/su2code/SU2/blob/HEAD/README.md#build-su2",
+      "steps": [
+        "Check for a C/C++ compiler and Python 3.",
+        "From the source root, create a build directory with `./meson.py setup build`.",
+        "Follow the Ninja build and path instructions for your platform."
+      ],
+      "firstStep": "Pick a tutorial case and locate its convergence plot. Match the variable names in its legend to the columns in the sample output."
+    }
+  ],
+  "Submitty": [
+    {
+      "repo": "submitty/Submitty",
+      "url": "https://submitty.org/developer/getting_started/vm_install_using_vagrant",
+      "steps": [
+        "Check the disk and platform requirements for VirtualBox and Vagrant.",
+        "Clone your fork into a local folder outside cloud sync.",
+        "Run `vagrant up --provider=virtualbox` from the Submitty checkout."
+      ],
+      "firstStep": "Compare the documented student and instructor views of a sample assignment. Note which labels or dates change with the viewer’s role."
+    }
+  ],
+  "Sugar Labs": [
+    {
+      "repo": "sugarlabs/musicblocks-v4",
+      "url": "https://github.com/sugarlabs/musicblocks-v4/blob/HEAD/README.md",
+      "steps": [
+        "Use Node.js 24 or later and npm 11 or later.",
+        "In `musicblocks-v4/`, run `npm ci` and then `npm run serve`.",
+        "Open `localhost:5173` to see the editor."
+      ],
+      "firstStep": "Create a short sequence of two notes and change their order. Compare playback and the arrangement of blocks after undoing the change."
+    },
+    {
+      "repo": "sugarlabs/sugar",
+      "url": "https://github.com/sugarlabs/sugar/blob/HEAD/docs/development-environment.md#sugar-live-build",
+      "steps": [
+        "Set up Sugar Live Build in a virtual machine.",
+        "Find the included example activities in `/usr/src/sugar-activities`.",
+        "Edit one locally and start a new instance to check the change."
+      ],
+      "firstStep": "Choose a small activity. Compare the name and icon in its metadata with what appears in the launcher across two window sizes."
+    }
+  ],
+  "Swift": [
+    {
+      "repo": "swiftlang/swift",
+      "url": "https://github.com/swiftlang/swift/blob/HEAD/docs/HowToGuides/GettingStarted.md",
+      "steps": [
+        "Clone the official Swift repository in an empty `swift-project/` directory.",
+        "From `swift/`, run `utils/update-checkout --clone`.",
+        "Check that `llvm-project/` and `swiftpm/` appear alongside `swift/`."
+      ],
+      "firstStep": "Find a small example of optional binding and a matching compiler test. Check which explanation a beginner gets if the optional is empty."
+    }
+  ],
+  "SymPy": [
+    {
+      "repo": "sympy/sympy",
+      "url": "https://github.com/sympy/sympy/blob/HEAD/doc/src/contributing/new-contributors-guide/dev-setup.md#virtual-environment-setup",
+      "steps": [
+        "Clone SymPy and run `python -m venv .venv` in the project root.",
+        "Activate `.venv`, then run `pip install -r requirements-dev.txt`."
+      ]
+    }
+  ],
+  "Synfig": [
+    {
+      "repo": "synfig/synfig",
+      "url": "https://synfig-docs-dev.readthedocs.io/en/latest/building/Building%20using%20Autotools.html",
+      "steps": [
+        "Prepare the Autotools prerequisites and clone the Synfig sources.",
+        "Run `./2-build-debug.sh` from the checkout.",
+        "Find the debug build in `_debug/build/`."
+      ],
+      "firstStep": "Set two keyframes for a circle. Compare the middle frame with both endpoints and check whether undo restores the original timing."
+    }
+  ],
+  "The Apache Software Foundation": [
+    {
+      "repo": "apache/superset",
+      "url": "https://superset.apache.org/developer-docs/contributing/development-setup",
+      "steps": [
+        "Clone your fork and set the Apache repository as the upstream remote.",
+        "Start the development services with `docker compose up --build`.",
+        "Open `localhost:9000` for live frontend updates."
+      ],
+      "firstStep": "Build a chart using sample data. Apply one filter and compare its total with the matching rows in the table."
+    }
+  ],
+  "The JPF team": [
+    {
+      "repo": "javapathfinder/jpf-core",
+      "url": "https://github.com/javapathfinder/jpf-core/blob/HEAD/README.md#running-with-docker",
+      "steps": [
+        "Build the development container with `docker-compose build`.",
+        "Start it with `docker-compose run --rm jpf-dev`.",
+        "In the container, run `./gradlew clean build`."
+      ],
+      "firstStep": "Choose a small passing example from the tests. Read its expected result and describe in plain language what the test checks."
+    }
+  ],
+  "The Julia Language": [
+    {
+      "repo": "JuliaLang/julia",
+      "url": "https://github.com/juliaLang/julia/blob/HEAD/README.md#building-julia",
+      "steps": [
+        "Meet the listed dependencies and clone Julia into a path without spaces.",
+        "Run `make` inside the checkout.",
+        "Launch the local build with `./julia`."
+      ],
+      "firstStep": "Try adding two small arrays in the REPL. Compare that result with elementwise addition in the manual, then try mismatched lengths."
+    }
+  ],
+  "The Linux Foundation": [
+    {
+      "repo": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux/blob/HEAD/Documentation/admin-guide/README.rst",
+      "steps": [
+        "Check the kernel build prerequisites and choose a separate output folder.",
+        "Use the guide’s `menuconfig` example, substituting your own output folder for the sample path.",
+        "Compile with `make`, passing the same output folder with the `O=` option."
+      ],
+      "firstStep": "Choose one entry in the kernel’s documentation index. Follow its references to the related subsystem and check whether file names still match the tree."
+    }
+  ],
+  "The Mifos Initiative": [
+    {
+      "repo": "openMF/web-app",
+      "url": "https://github.com/openMF/web-app/blob/HEAD/README.md#method-1-manual-installation",
+      "steps": [
+        "Check the Node.js, npm and Angular CLI versions listed for the web app.",
+        "From `web-app/`, run `npm install` and then `ng serve`.",
+        "Open `localhost:4200` to check the frontend."
+      ],
+      "firstStep": "Read the walkthrough for a demo account and trace its navigation labels in the interface. Keep real customer data out of examples."
+    }
+  ],
+  "The OpenROAD Initiative": [
+    {
+      "repo": "The-OpenROAD-Project/OpenROAD",
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD/blob/HEAD/docs/user/Build.md",
+      "steps": [
+        "Use `--recursive` when cloning OpenROAD to include its submodules.",
+        "Check the system libraries and Bazelisk prerequisites for your platform.",
+        "For the GUI build, use `bazelisk run --//:platform=gui //:install`."
+      ],
+      "firstStep": "Choose a sample chip layout. Compare the labels in the floorplan view with the names and units in the tutorial."
+    }
+  ],
+  "The P4 Language Consortium": [
+    {
+      "repo": "p4lang/p4c",
+      "url": "https://github.com/p4lang/p4c/blob/HEAD/README.md#installing-p4c-from-source",
+      "steps": [
+        "Prepare the listed dependencies for your platform.",
+        "Run `cmake -B build` and then `cmake --build build`.",
+        "Check the compiler with `cmake --build build --target check`."
+      ],
+      "firstStep": "Read a parser test and its expected output. Mark which source line each diagnostic refers to and check whether the message is clear."
+    }
+  ],
+  "The Rust Foundation": [
+    {
+      "repo": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust/blob/HEAD/INSTALL.md#build-steps",
+      "steps": [
+        "Check the platform dependencies and clone the Rust repository.",
+        "Run `./x.py setup` on Unix to choose your build profile.",
+        "Build the configured toolchain with `./x.py build`."
+      ],
+      "firstStep": "Find a compiler test with a matching stderr file. Compare the example line, the highlighted text and the suggested correction."
+    }
+  ],
+  "The ns-3 Network Simulator Project": [
+    {
+      "repo": "nsnam/ns-3-dev-git",
+      "url": "https://github.com/nsnam/ns-3-dev-git/blob/HEAD/README.md",
+      "steps": [
+        "Check for CMake and a C++ compiler, then run `./ns3 configure --enable-examples --enable-tests`.",
+        "Build with `./ns3 build`.",
+        "Run the example with `./ns3 run simple-global-routing`."
+      ],
+      "firstStep": "Sketch the nodes and links in the routing example. Compare the source and destination in the output with your drawing."
+    }
+  ],
+  "Tiled": [
+    {
+      "repo": "mapeditor/tiled",
+      "url": "https://github.com/mapeditor/tiled/blob/HEAD/README.md#compiling-tiled",
+      "steps": [
+        "Prepare Qt 6.2 or later and Qbs, then run `qbs setup-toolchains --detect`.",
+        "Build with `qbs` in the project root.",
+        "Launch the editor with `qbs run -p tiled`."
+      ],
+      "firstStep": "Make a small orthogonal map with two layers. Hide one layer, save, reopen and verify that visibility and tile placement are preserved."
+    }
+  ],
+  "VideoLAN": [
+    {
+      "repo": "videolan/vlc",
+      "url": "https://github.com/videolan/vlc/blob/HEAD/INSTALL",
+      "steps": [
+        "If your Git checkout has no `configure` script, run `./bootstrap`.",
+        "Run `./configure` to check your VLC build options, then build with `make`."
+      ],
+      "firstStep": "Open a clip you recorded yourself and add it to a playlist twice. Try the next and previous controls and compare the highlighted item with playback."
+    }
+  ],
+  "Wagtail": [
+    {
+      "repo": "wagtail/wagtail",
+      "url": "https://docs.wagtail.org/en/stable/contributing/developing.html",
+      "steps": [
+        "Match Node.js to `.nvmrc` and activate a Python virtual environment.",
+        "Use the guide’s editable install command with the testing and docs extras.",
+        "Build the assets with `npm ci` followed by `npm run build`."
+      ],
+      "firstStep": "Use the tutorial site to add a page with a long heading. Compare its preview at two screen widths and write down the first place text wraps."
+    }
+  ],
+  "Wikimedia Foundation": [
+    {
+      "repo": "wikimedia/mediawiki",
+      "url": "https://github.com/wikimedia/mediawiki/blob/HEAD/DEVELOPERS.md",
+      "steps": [
+        "Clone MediaWiki core from Wikimedia’s Gerrit repository using the documented URL.",
+        "Create the local `.env` file with the settings for your platform.",
+        "Run `docker compose up -d`, then follow the guide’s Composer and database setup."
+      ],
+      "firstStep": "In a local sandbox, preview a page with two headings and a link. Compare its section links with the generated table of contents."
+    }
+  ],
+  "Zulip": [
+    {
+      "repo": "zulip/zulip",
+      "url": "https://github.com/zulip/zulip/blob/HEAD/docs/development/setup-recommended.md",
+      "steps": [
+        "Follow the WSL 2 setup on Windows or the Vagrant and Docker setup on macOS or Linux.",
+        "Clone your fork and follow the startup steps for your platform.",
+        "Inside the development environment, run `./tools/run-dev`."
+      ],
+      "firstStep": "In the development workspace, find a topic by search and open it from the sidebar. Check whether both paths show the same messages."
+    }
+  ],
+  "checkstyle": [
+    {
+      "repo": "checkstyle/checkstyle",
+      "url": "https://github.com/checkstyle/checkstyle/blob/HEAD/docs/BEGINNING_DEVELOPMENT.md#before-development",
+      "steps": [
+        "Check for Git and JDK 21 or later and clone your fork.",
+        "Run `./mvnw install` from the project root before importing it into your IDE."
+      ],
+      "firstStep": "Find a check with examples marked as violations. Make a one-line change in a local example and predict which line the check should flag."
+    }
+  ],
+  "dora-rs": [
+    {
+      "repo": "dora-rs/dora",
+      "url": "https://github.com/dora-rs/dora/blob/HEAD/README.md",
+      "steps": [
+        "Clone the repository and open `dora/`.",
+        "Build the CLI with `cargo build --release -p dora-cli`.",
+        "Find the compiled command under `target/release/`."
+      ],
+      "firstStep": "Draw the connections between inputs and outputs in one sample dataflow. Match each name in its diagram to the example configuration."
+    }
+  ],
+  "gprMax": [
+    {
+      "repo": "gprMax/gprMax",
+      "url": "https://github.com/gprMax/gprMax/blob/HEAD/README.rst#installing-from-source",
+      "steps": [
+        "Clone the development repository and check the compiler requirements for your platform.",
+        "Run `conda env create -f conda_env.yml` and then `conda activate gprMax-v4`.",
+        "Build an editable copy with `python -m pip install -e .`."
+      ],
+      "firstStep": "Choose a documented sample model and label the axes and units on its output plot. Check which input value sets each dimension."
+    }
+  ],
+  "omegaUp": [
+    {
+      "repo": "omegaUp/omegaup",
+      "url": "https://github.com/omegaUp/omegaup/blob/HEAD/README.md#local-development",
+      "steps": [
+        "Clone your fork with `--recurse-submodules`.",
+        "From `omegaup/`, run `corepack enable` and `pnpm install`.",
+        "Check the setup with `pnpm test`."
+      ],
+      "firstStep": "Find a sample programming problem with example input and output. Check how the site displays whitespace and line breaks in each block."
+    }
+  ],
+  "openSUSE Project": [
+    {
+      "repo": "openSUSE/open-build-service",
+      "url": "https://github.com/openSUSE/open-build-service/blob/HEAD/CONTRIBUTING.md",
+      "steps": [
+        "After the platform checks, run `git submodule init` and `git submodule update` in your checkout.",
+        "Build with `rake docker:build`, then start services with `docker compose up`.",
+        "Open `localhost:3000` to check the frontend."
+      ],
+      "firstStep": "Choose one example package in the docs. Trace its status from the project overview to the build results and list any unexplained icons."
+    }
+  ],
+  "preCICE": [
+    {
+      "repo": "precice/precice",
+      "url": "https://precice.org/docs/installation/building-from-source/configuration/",
+      "steps": [
+        "Run `cmake --list-presets` from the preCICE source folder to see build options.",
+        "For a default debug build, create and enter `build/`, then run `cmake ..`."
+      ],
+      "firstStep": "Sketch which participant sends and receives data in a coupling tutorial. Compare the two names to the configuration used in that example."
+    }
+  ],
+  "rocket.chat": [
+    {
+      "repo": "RocketChat/Rocket.Chat",
+      "url": "https://developer.rocket.chat/docs/server-environment-setup",
+      "steps": [
+        "Set up Node.js and Yarn, then check the Meteor version in `apps/meteor/.meteor/release`.",
+        "From the repository root, run `yarn` and then `yarn dsv`.",
+        "Open `localhost:3000` to see the workspace."
+      ],
+      "firstStep": "In a private local workspace, draft a multiline message, edit it and check how its line breaks appear in a thread."
+    }
+  ],
+  "stdlib": [
+    {
+      "repo": "stdlib-js/stdlib",
+      "url": "https://github.com/stdlib-js/stdlib/blob/HEAD/CONTRIBUTING.md#step-2-initial-setup",
+      "steps": [
+        "From the repository root, run `make install` for dependencies.",
+        "Run `make init` once to set up Git hooks."
+      ],
+      "firstStep": "Pick one math function. Compare its documented examples with the test cases and check how it handles zero."
+    }
+  ],
+  "webpack": [
+    {
+      "repo": "webpack/webpack-cli",
+      "url": "https://github.com/webpack/webpack-cli/blob/HEAD/.github/CONTRIBUTING.md#setup",
+      "steps": [
+        "With Node.js installed, clone your fork and open `webpack-cli/`.",
+        "Run `npm install`, then `npm run build`.",
+        "Check the CLI with `npm run test`."
+      ],
+      "firstStep": "Choose one command-line option with a test. Compare its help text to the behavior exercised when the option is left out."
+    },
+    {
+      "repo": "webpack/webpack",
+      "url": "https://github.com/webpack/webpack/blob/HEAD/_SETUP.md",
+      "steps": [
+        "From your local webpack checkout, run `yarn setup` with Yarn installed.",
+        "Check the unit tests with `yarn test:unit`."
+      ]
+    }
+  ]
+}
