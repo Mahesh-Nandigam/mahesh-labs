@@ -120,8 +120,8 @@
       "AI"
     ],
     "status": "Preparing",
-    "update": "Draft LLM web app track. Build a client-side demo for a real workflow. Save prompt and full chat in a fresh, public-safe session. Submission repo and mentors still TBD.",
-    "evidence": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2027/Ideas/LLMPoweredWebApps.md",
+    "update": "Published its first 2027 ideas, including a client-side LLM web app for its Incubator-ProgressiveWebApps repository. The list can still change. AOSSIE only accepts large projects that run for 22 weeks.",
+    "evidence": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2027/Ideas.md",
     "archive": "https://summerofcode.withgoogle.com/archive/2026/organizations/aossie",
     "directory": "https://www.gsocorganizations.dev/organization/aossie/",
     "ideas": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2026/Ideas.md",
@@ -2854,7 +2854,7 @@
     "evidence": "",
     "archive": "https://summerofcode.withgoogle.com/archive/2026/organizations/eclipse-foundation",
     "directory": "https://www.gsocorganizations.dev/organization/eclipse-foundation/",
-    "ideas": "https://gitlab.eclipse.org/eclipsefdn/emo-team/gsoc-at-the-ef/-/issues/?sort=created_date&state=opened&label_name%5B%5D=GSoC%202026&first_page_size=100",
+    "ideas": "",
     "contribute": "https://gitlab.eclipse.org/eclipsefdn/emo-team/gsoc-at-the-ef/-/blob/main/README.md"
   },
   {
@@ -6215,8 +6215,8 @@
     "evidence": "",
     "archive": "https://summerofcode.withgoogle.com/archive/2026/organizations/librecube-initiative",
     "directory": "https://www.gsocorganizations.dev/organization/librecube-initiative/",
-    "ideas": "https://librecube.org/google-summer-of-code/",
-    "contribute": "https://librecube.org/google-summer-of-code-proposal/"
+    "ideas": "",
+    "contribute": ""
   },
   {
     "slug": "librehealth",
@@ -7050,8 +7050,8 @@
     "evidence": "",
     "archive": "https://summerofcode.withgoogle.com/archive/2026/organizations/metaflow",
     "directory": "https://www.gsocorganizations.dev/organization/metaflow/",
-    "ideas": "https://github.com/Netflix/metaflow/blob/master/GSOC_2026_PROPOSALS.md",
-    "contribute": "https://github.com/Netflix/metaflow/blob/master/GSOC_CONTRIBUTOR_GUIDANCE.md"
+    "ideas": "https://github.com/Netflix/metaflow/blob/6cc34313f95fcc2a59a0acc8cbd1d406664f0f2b/GSOC_2026_PROPOSALS.md",
+    "contribute": "https://github.com/Netflix/metaflow/blob/6cc34313f95fcc2a59a0acc8cbd1d406664f0f2b/GSOC_CONTRIBUTOR_GUIDANCE.md"
   },
   {
     "slug": "metasploit",
@@ -8353,8 +8353,8 @@
     "evidence": "https://opensciencelabs.org/programs/external/gsoc/guides/contributor/",
     "archive": "https://summerofcode.withgoogle.com/archive/2026/organizations/open-science-labs",
     "directory": "https://www.gsocorganizations.dev/organization/open-science-labs/",
-    "ideas": "https://opensciencelabs.org/opportunities/gsoc/project-ideas",
-    "contribute": "https://opensciencelabs.org/opportunities/gsoc/guides/contributor/"
+    "ideas": "https://opensciencelabs.org/programs/external/gsoc/project-ideas/",
+    "contribute": "https://opensciencelabs.org/programs/external/gsoc/guides/contributor/"
   },
   {
     "slug": "open-states",
@@ -11664,7 +11664,7 @@
     "evidence": "",
     "archive": "https://summerofcode.withgoogle.com/archive/2026/organizations/tardis-rt-collaboration",
     "directory": "https://www.gsocorganizations.dev/organization/tardis-rt-collaboration/",
-    "ideas": "https://tardis-sn.github.io/summer_of_code/ideas/",
+    "ideas": "",
     "contribute": "https://tardis-sn.github.io/summer_of_code/gsoc_home/"
   },
   {

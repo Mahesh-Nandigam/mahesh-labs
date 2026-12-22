@@ -363,7 +363,7 @@
   "description": "Detects changes in your data and reacts to them.",
   "repo": "drasi-project/drasi-platform",
   "logo": "https://avatars.githubusercontent.com/u/159193111?v=4&s=96",
-  "last": "2026-12-21",
+  "last": "2026-10-10",
   "tags": [
    "Rust",
    "Docker"
@@ -460,7 +460,7 @@
   "description": "A minimal, self-updating Linux distribution made for running containers.",
   "repo": "flatcar/Flatcar",
   "logo": "https://avatars.githubusercontent.com/u/36193555?v=4&s=96",
-  "last": "2026-12-15",
+  "last": "2026-11-27",
   "tags": [
    "Go",
    "Linux",
@@ -863,6 +863,121 @@
     ],
     "issue": "https://github.com/headlamp-k8s/plugins/issues/939",
     "url": "https://mentorship.lfx.linuxfoundation.org/project/6ae7ef5c-c090-4c08-b4b8-f13d8f6aed9e"
+   },
+   {
+    "title": "Add Agones to Headlamp: Kubernetes Game Server Management UI",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/5261",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7b09c151-5b46-4c15-9146-6701e177b8d1"
+   },
+   {
+    "title": "Add Argo CD to Headlamp: GitOps Application Management UI",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/5260",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/09854509-4859-46ea-a5c8-36d9a55b8106"
+   },
+   {
+    "title": "Add Kueue to Headlamp: Kubernetes Batch Queueing UI",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/5265",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d86084ff-9aa9-46bd-9bdc-a4dd4e294649"
+   },
+   {
+    "title": "Add Metal3 to Headlamp: Kubernetes Bare Metal Management UI",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/5268",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/dbf009dd-6eed-4c15-b6fc-391c0bc418dc"
+   },
+   {
+    "title": "Add Tinkerbell to Headlamp: Bare Metal Provisioning UI",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/5262",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ef8fab6e-9b07-49cb-8d9d-836491fe8e69"
+   },
+   {
+    "title": "Add Cluster API to Headlamp: Cluster Lifecycle Management UI",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/headlamp-k8s/plugins/issues/485",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/250e2884-e196-4788-b8dd-fe9c5edb237d"
+   },
+   {
+    "title": "Add Kubeflow to Headlamp: Machine Learning Workflow Management UI",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Observability"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/3710",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/abe20383-80fd-496c-8a5a-453fcb732f55"
+   },
+   {
+    "title": "Add Strimzi to Headlamp: Kubernetes Kafka Management UI",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design"
+    ],
+    "issue": "https://github.com/headlamp-k8s/plugins/issues/488",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2f08a480-7e37-46f0-ab29-f3d18669dd17"
+   },
+   {
+    "title": "Polish Knative support in Headlamp: Serverless Workload Management UI",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design"
+    ],
+    "issue": "https://github.com/headlamp-k8s/plugins/issues/486",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b6178852-f18d-41e2-b352-c839b8570eae"
    },
    {
     "title": "Kubernetes Headlamp UI: UX Audit and Design Improvements for Plugins",
@@ -2494,20 +2609,7 @@
     "url": "https://mentorship.lfx.linuxfoundation.org/project/00419a67-c8d8-4c02-af7c-b3e72b3596bd"
    },
    {
-    "title": "Headlamp",
-    "year": 2026,
-    "term": 2,
-    "tags": [
-     "TypeScript",
-     "React",
-     "Kubernetes",
-     "Design"
-    ],
-    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/5261",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/7b09c151-5b46-4c15-9146-6701e177b8d1"
-   },
-   {
-    "title": "SIG Node / node-readiness-controller",
+    "title": "Node Readiness Controller: Per-Rule Metrics and Headlamp Plugin",
     "year": 2026,
     "term": 2,
     "tags": [
@@ -2520,7 +2622,20 @@
     "url": "https://mentorship.lfx.linuxfoundation.org/project/2d006047-8e79-446f-97f5-ceec8e52ea00"
    },
    {
-    "title": "Cluster API Provider AWS (CAPA)",
+    "title": "Node Readiness Controller: Scalability Testing and Release Reliability",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "CI/CD",
+     "Shell"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/node-readiness-controller/issues/151",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/052329cb-9237-4950-90b2-78461302f8af"
+   },
+   {
+    "title": "Cluster API Provider AWS (CAPA): Add OpenTelemetry support",
     "year": 2026,
     "term": 1,
     "tags": [
@@ -2531,7 +2646,7 @@
     "url": "https://mentorship.lfx.linuxfoundation.org/project/e60d11ff-bf0a-47d6-a873-0583428c8cb3"
    },
    {
-    "title": "Cluster API Provider AWS (CAPA)",
+    "title": "Cluster API Provider AWS (CAPA): Improve AMI Publication and Maintenance",
     "year": 2026,
     "term": 1,
     "tags": [
@@ -2542,20 +2657,18 @@
     "url": "https://mentorship.lfx.linuxfoundation.org/project/396fa725-9739-4f83-ac99-314ef1952e35"
    },
    {
-    "title": "Headlamp",
+    "title": "Kubespray: Automate building OS images for supported and CI-tested distributions",
     "year": 2026,
     "term": 1,
     "tags": [
-     "TypeScript",
-     "React",
-     "Kubernetes",
-     "Observability"
+     "Python",
+     "CI/CD"
     ],
-    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/3710",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/abe20383-80fd-496c-8a5a-453fcb732f55"
+    "issue": "https://github.com/kubernetes-sigs/kubespray/issues/12383",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d90c31a1-4027-4602-a318-48459008d3a7"
    },
    {
-    "title": "Kubernetes SIG Docs – Localization Subproject",
+    "title": "SIG Docs: AI-Era Localization Automation for Contributors and Reviewers",
     "year": 2026,
     "term": 1,
     "tags": [
@@ -2568,17 +2681,6 @@
     ],
     "issue": "https://github.com/kubernetes/website/issues/54075",
     "url": "https://mentorship.lfx.linuxfoundation.org/project/c71fdb2a-8e77-447d-ae8b-3e977e0fd86a"
-   },
-   {
-    "title": "Kubespray",
-    "year": 2026,
-    "term": 1,
-    "tags": [
-     "Python",
-     "CI/CD"
-    ],
-    "issue": "https://github.com/kubernetes-sigs/kubespray/issues/12383",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/d90c31a1-4027-4602-a318-48459008d3a7"
    },
    {
     "title": "Automate the release process",
@@ -2622,7 +2724,7 @@
   "description": "Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.",
   "repo": "kubescape/kubescape",
   "logo": "https://avatars.githubusercontent.com/u/100554170?v=4&s=96",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "tags": [
    "Go",
    "Kubernetes",
@@ -2708,7 +2810,7 @@
   "description": "Connects workloads across Kubernetes clusters.",
   "repo": "kubeslice/kubeslice-controller",
   "logo": "https://avatars.githubusercontent.com/u/99859346?v=4&s=96",
-  "last": "2026-11-18",
+  "last": "2026-06-12",
   "tags": [
    "Go",
    "Kubernetes",
@@ -3017,7 +3119,7 @@
   "description": "The Modern Application Platform.",
   "repo": "kubevela/kubevela",
   "logo": "https://avatars.githubusercontent.com/u/74584788?v=4&s=96",
-  "last": "2026-12-22",
+  "last": "2026-12-21",
   "tags": [
    "Go",
    "Kubernetes",
@@ -3161,15 +3263,7 @@
     "url": "https://mentorship.lfx.linuxfoundation.org/project/72445950-34e9-4e80-82ef-251882464336"
    },
    {
-    "title": "Enhance Kyverno Documentation",
-    "year": 2025,
-    "term": 3,
-    "tags": [],
-    "issue": "https://github.com/kyverno/kyverno/issues/13710",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/6efc64ce-3fd5-4489-b4c0-846f661ecb6b"
-   },
-   {
-    "title": "Kyverno",
+    "title": "Convert Kyverno Sample Policies to Use New CEL-Based Policy Types",
     "year": 2025,
     "term": 3,
     "tags": [
@@ -3181,7 +3275,15 @@
     "url": "https://mentorship.lfx.linuxfoundation.org/project/ae18aaf2-374a-4657-8294-a0066b9a11bd"
    },
    {
-    "title": "kube-burner",
+    "title": "Enhance Kyverno Documentation",
+    "year": 2025,
+    "term": 3,
+    "tags": [],
+    "issue": "https://github.com/kyverno/kyverno/issues/13710",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6efc64ce-3fd5-4489-b4c0-846f661ecb6b"
+   },
+   {
+    "title": "kube-burner: Enhancements around Kubernetes performance testing",
     "year": 2025,
     "term": 3,
     "tags": [
@@ -3190,6 +3292,19 @@
     ],
     "issue": "",
     "url": "https://mentorship.lfx.linuxfoundation.org/project/bafc9296-3069-432e-b1fc-600b7a6ad590"
+   },
+   {
+    "title": "Support Namespaced CEL-Based Policies",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Documentation",
+     "Security"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/13185",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6ad81eb7-295b-4ec8-b9b4-db20e1f3a346"
    },
    {
     "title": "Improve Test Coverage and Docs for New Policy Types",
@@ -3277,7 +3392,7 @@
   "description": "Litmus helps SREs and developers practice chaos engineering in a Cloud-native way. Chaos experiments are published at the ChaosHub (https://hub.litmuschaos.io). Community notes is at https://hackmd.io/a4Zu_sH4TZGeih-xCimi3Q.",
   "repo": "litmuschaos/litmus",
   "logo": "https://avatars.githubusercontent.com/u/49853472?v=4&s=96",
-  "last": "2026-12-22",
+  "last": "2026-12-02",
   "tags": [
    "Go",
    "Observability",
@@ -3602,7 +3717,7 @@
      "CI/CD"
     ],
     "issue": "https://github.com/meshery/meshery/issues/13514",
-    "url": ""
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/abd10fed-e03f-4425-863e-157accfe354f"
    },
    {
     "title": "Hands-on tutorials using Meshery Playground",
@@ -3613,7 +3728,7 @@
      "Documentation"
     ],
     "issue": "https://github.com/meshery/meshery/issues/13521",
-    "url": ""
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4cca92b8-ede6-4396-8d3f-68cfa2ec911c"
    },
    {
     "title": "Meshery Model Support for kro ResourceGraphDefinitions (RGDs)",
@@ -3624,7 +3739,7 @@
      "Kubernetes"
     ],
     "issue": "https://github.com/meshery/meshery/issues/13520",
-    "url": ""
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2ce4cf0b-05e0-430a-b9e1-3df46d917ef6"
    }
   ]
  },
@@ -3634,7 +3749,7 @@
   "description": "Mock and test APIs from their specifications.",
   "repo": "microcks/microcks",
   "logo": "https://avatars.githubusercontent.com/u/11051048?v=4&s=96",
-  "last": "2026-12-21",
+  "last": "2026-12-18",
   "tags": [
    "Go",
    "Docker",
@@ -3791,7 +3906,7 @@
   "description": "OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
   "repo": "openeverest/openeverest",
   "logo": "https://avatars.githubusercontent.com/u/243322663?v=4&s=96",
-  "last": "2026-12-22",
+  "last": "2026-12-21",
   "tags": [
    "Go",
    "Kubernetes",
@@ -3969,7 +4084,7 @@
      "Kubernetes"
     ],
     "issue": "https://github.com/openkruise/kruise/issues/2287",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/7426f5d7-1879-46cc-a933-880ee790d0eb"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b2d7982d-47c2-4adc-93b0-98f260106e86"
    },
    {
     "title": "OpenKruise: Rolling update for agent sandbox warm pool",
@@ -4166,7 +4281,7 @@
   "description": "OpenYurt - Extending your native Kubernetes to edge.",
   "repo": "openyurtio/openyurt",
   "logo": "https://avatars.githubusercontent.com/u/69286650?v=4&s=96",
-  "last": "2026-12-21",
+  "last": "2026-12-08",
   "tags": [
    "Go",
    "Kubernetes",
@@ -4495,7 +4610,7 @@
   "description": "Highly available Prometheus setup with long-term storage.",
   "repo": "thanos-io/thanos",
   "logo": "https://avatars.githubusercontent.com/u/49725059?v=4&s=96",
-  "last": "2026-12-17",
+  "last": "2026-12-22",
   "tags": [
    "Go"
   ],
@@ -4518,7 +4633,7 @@
   "description": "Python reference implementation of The Update Framework (TUF).",
   "repo": "theupdateframework/python-tuf",
   "logo": "https://avatars.githubusercontent.com/u/4633028?v=4&s=96",
-  "last": "2026-12-21",
+  "last": "2026-12-16",
   "tags": [
    "Documentation",
    "Python"
@@ -4550,7 +4665,7 @@
   "description": "a simple container runtime that aspires to become `runc` for unikernels.",
   "repo": "urunc-dev/urunc",
   "logo": "https://avatars.githubusercontent.com/u/213665315?v=4&s=96",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "tags": [
    "Go",
    "Docker",
@@ -4804,7 +4919,7 @@
     "url": "https://mentorship.lfx.linuxfoundation.org/project/6c797658-daa1-40d6-b24c-3bf496e75755"
    },
    {
-    "title": "AgentCube",
+    "title": "AgentCube: Support multi-AgentCube Capability",
     "year": 2026,
     "term": 2,
     "tags": [
@@ -4842,7 +4957,7 @@
     "url": "https://mentorship.lfx.linuxfoundation.org/project/9e582ac4-4e12-4fcc-a1cd-27855d79730a"
    },
    {
-    "title": "kthena",
+    "title": "Kthena Router: Support APIs for third-party models",
     "year": 2026,
     "term": 2,
     "tags": [

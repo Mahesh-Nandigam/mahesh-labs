@@ -23,14 +23,16 @@
     "https://docs.python.org/3/library/http.server.html"
   ],
   "AOSSIE": [
-    "https://github.com/AOSSIE-Org/Info/blob/main/Rules/AI.md",
+    "https://github.com/AOSSIE-Org/Info/blob/main/CONTRIBUTING.md#using-ai",
+    "https://github.com/AOSSIE-Org/Info/blob/main/CONTRIBUTING.md",
+    "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2027/Ideas.md",
     "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/GoogleSummerOfCode.md",
     "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2026/Ideas.md",
     "https://github.com/AOSSIE-Org/Info/blob/HEAD/README.md",
-    "https://github.com/AOSSIE-Org/Info/blob/HEAD/Rules/AI.md"
+    "https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps"
   ],
   "AOSSIE - The Australian National University's Open-Source Software Innovation and Education": [
-    "https://github.com/AOSSIE-Org/Info/blob/main/Rules/AI.md",
+    "https://github.com/AOSSIE-Org/Info/blob/main/CONTRIBUTING.md#using-ai",
     "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/GoogleSummerOfCode.md",
     "https://github.com/AOSSIE-Org/Resonate/blob/HEAD/README.md",
     "https://github.com/AOSSIE-Org/Resonate/blob/HEAD/CONTRIBUTING.md",
@@ -2335,7 +2337,8 @@
     "https://github.com/open-ephys/gui-docs/blob/HEAD/README.rst"
   ],
   "Open Food Facts": [
-    "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/HEAD/docs/CONTRIBUTING.md",
+    "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/HEAD/docs/CONTRIBUTING.md#use-of-llms-and-ai-tools",
+    "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/HEAD/README.md",
     "https://world.openfoodfacts.org/google-summer-of-code",
     "https://openfoodfacts.github.io/robotoff/introduction/contributing/",
     "https://github.com/openfoodfacts/robotoff/blob/HEAD/README.md"
@@ -3571,6 +3574,7 @@
   ],
   "The Rust Foundation": [
     "https://github.com/rust-lang/rust/blob/HEAD/CONTRIBUTING.md#llm-policy",
+    "https://github.com/rust-lang/google-summer-of-code/blob/main/gsoc/README.md#ai-policy",
     "https://github.com/rust-lang/google-summer-of-code/blob/main/gsoc/proposal-guide.md",
     "https://github.com/rust-lang/google-summer-of-code",
     "https://github.com/rust-lang/rust/blob/HEAD/CONTRIBUTING.md",
@@ -4061,8 +4065,8 @@
     "https://github.com/jquery/jquery/blob/HEAD/.github/PULL_REQUEST_TEMPLATE.md"
   ],
   "kro | Kube Resource Orchestrator": [
+    "https://github.com/kubernetes-sigs/kro/blob/main/CONTRIBUTING.md#ai-assisted-contributions",
     "https://github.com/kubernetes-sigs/kro/blob/main/CONTRIBUTING.md",
-    "https://github.com/kro-run/kro/blob/main/CONTRIBUTING.md",
     "https://github.com/kubernetes-sigs/kro/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/kubernetes-sigs/kro/blob/HEAD/README.md"
   ],

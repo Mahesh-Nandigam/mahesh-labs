@@ -1,19 +1,19 @@
 [
   {
     "organization": "AOSSIE",
-    "description": "AOSSIE brings together several open source projects. Its draft web app idea asks how a language model could make a real task easier.",
+    "description": "AOSSIE brings together several open source projects. Its 2027 web app idea asks how a language model could do a real task better than a plain prompt.",
     "setup": [
-      "Read the draft and pick a task you do often, such as turning notes into a checklist.",
+      "Read idea I1 on the 2027 page and pick a task you do often, such as turning notes into a checklist.",
       "Make a small `index.html` page with a text box and an editable list. Open it in your browser.",
       "Start with made-up notes and a sample response. Try a browser-based model once the controls work."
     ],
-    "setupUrl": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2027/Ideas/LLMPoweredWebApps.md",
-    "firstStep": "Give the app two notes with the same task and different due dates. Can someone spot the conflict and correct it before export? Keep this as a local experiment until the submission repository is named.",
-    "contributionUrl": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2027/Ideas.md",
-    "ai": "Disclose the models you used and test the code. If AI helps generate this app, the draft asks for your first prompt and full chat. Use a separate session with no personal data or secrets.",
-    "aiUrl": "https://github.com/AOSSIE-Org/Info/blob/main/Rules/AI.md",
-    "contact": "Ask in the project channel on AOSSIE’s main Discord, or a general channel if the project has none. Applicants must keep mentor discussions public.",
-    "contactUrl": "https://github.com/AOSSIE-Org/Info/blob/main/Rules/Communication.md",
+    "setupUrl": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2027/Ideas.md#ideas-for-incubating-projects",
+    "firstStep": "Give the app two notes with the same task and different due dates. Can someone spot the conflict and correct it before export? Keep this as a local experiment while you learn. Finished apps go to AOSSIE’s Incubator-ProgressiveWebApps repository.",
+    "contributionUrl": "https://github.com/AOSSIE-Org/Info/blob/main/CONTRIBUTING.md",
+    "ai": "AOSSIE encourages AI help. Say which tools you used and how in the pull request, and understand and run everything you submit. Projects sent to an incubator repository also need the prompts you used, so keep personal data and secrets out of them.",
+    "aiUrl": "https://github.com/AOSSIE-Org/Info/blob/main/CONTRIBUTING.md#using-ai",
+    "contact": "Ask in the project channel on AOSSIE’s Discord, or a general channel if the project has none. Applicants and mentors must not message each other privately.",
+    "contactUrl": "https://github.com/AOSSIE-Org/Info/blob/main/CONTRIBUTING.md#communication",
     "repo": "",
     "kind": "local"
   },

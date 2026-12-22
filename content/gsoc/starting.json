@@ -36,8 +36,8 @@
     "kind": "orientation",
     "url": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/GoogleSummerOfCode.md",
     "steps": [
-      "The directory lists this ANU group under its 2016 name. Open the current AOSSIE guide and find the AOSSIE Repos section.",
-      "Choose a project under AOSSIE-Org and read its own README alongside the organization’s selection criteria."
+      "The directory lists this ANU group under its 2016 name. Open the current AOSSIE guide and read Selection criteria.",
+      "Choose a project under AOSSIE-Org and compare its own README with those criteria."
     ],
     "firstStep": "Make a short list of the questions the umbrella guide answers and those that only your chosen team can answer."
   },
@@ -391,7 +391,7 @@
       "Choose two closed issues in a public project you know. Read the metric’s definition before measuring either one."
     ],
     "firstStep": "Write down what you counted as a response. Would an automated greeting and a human explanation tell a newcomer the same thing?",
-    "repo": "chaoss/augur"
+    "repo": "chaoss/CollectOSS"
   },
   "CHIPS Alliance": {
     "kind": "local",
@@ -2712,8 +2712,7 @@
       "Open How Quill Connect Works and read the four sentences about Patrick Henry.",
       "Write one combined sentence before reading the sample student attempts."
     ],
-    "firstStep": "Compare your answer with the feedback on concision. Revise once and check whether you kept all four ideas.",
-    "repo": "empirical-org/Empirical-Core"
+    "firstStep": "Compare your answer with the feedback on concision. Revise once and check whether you kept all four ideas."
   },
   "R project for statistical computing": {
     "url": "https://www.r-project.org/",
