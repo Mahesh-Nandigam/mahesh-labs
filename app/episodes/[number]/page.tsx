@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
+import { EpisodeCard } from "@/components/episode-card";
 import { EpisodeActions, EpisodePlayer } from "@/components/episode-player";
-import { episodePath } from "@/lib/episodes";
-import { getPublicEpisode } from "@/lib/content-store";
+import { episodePath, relatedEpisodes } from "@/lib/episodes";
+import { getPublicEpisode, getPublicEpisodes } from "@/lib/content-store";
 import { getSubscriberEpisode } from "@/lib/subscriber-access";
+import { ProfileLinks } from "@/components/profile-links";
 import { EarlyAccessForm } from "@/components/early-access-form";
 import { earlyAccessWindow, releaseTime } from "@/lib/episode-release";
 import "@/app/episode-watch.css";
@@ -37,9 +40,11 @@ export default async function EpisodePage({ params }: Props) {
   const unlocked = await getSubscriberEpisode(Number(number));
   const episode = unlocked || await getPublicEpisode(Number(number));
   if (!episode) notFound();
+  const related = relatedEpisodes(episode, await getPublicEpisodes());
 
   return (
-    <main id="main" className="episode-page wrap">
+    <main id="main" className="episode-page wrap hue-blue">
+      <Link className="back-link" href="/episodes/"><span aria-hidden="true">←</span>All conversations</Link>
       <article className="episode-page-content">
         {unlocked && <p className="preview-note" role="status">Subscriber early access · available to everyone on {new Date(episode.publicReleaseAt!).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" })} IST.</p>}
         {!episode.videoId && episode.publicReleaseAt && <p className="preview-note">The full episode arrives on {new Date(episode.publicReleaseAt).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" })} IST. Subscribers can watch one day early using their email link.</p>}
@@ -47,7 +52,7 @@ export default async function EpisodePage({ params }: Props) {
         {!episode.videoId && episode.publicReleaseAt && Date.now() >= releaseTime(episode) - earlyAccessWindow && Date.now() < releaseTime(episode) && <EarlyAccessForm episode={episode.number} />}
         <div className="dialog-body">
           <p className="eyebrow">
-            EPISODE {String(episode.number).padStart(2, "0")} ·{" "}
+            Episode {String(episode.number).padStart(2, "0")} ·{" "}
             {episode.duration}
             {episode.guest && ` · ${episode.guest}`}
           </p>
@@ -65,22 +70,17 @@ export default async function EpisodePage({ params }: Props) {
             <aside>
               <h2>Meet {episode.guest}</h2>
               <p className="preview-note">{episode.role}</p>
-              <div className="guest-links">
-                {episode.links.map((link) => (
-                  <a
-                    key={link.name}
-                    href={link.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {link.name}
-                  </a>
-                ))}
-              </div>
+              <ProfileLinks links={episode.links} />
             </aside>
           </div>
         </div>
       </article>
+      {related.length > 0 && <section className="episode-related" aria-labelledby="related-title">
+        <h2 id="related-title">Watch next</h2>
+        <div className="episode-grid">
+          {related.map((item) => <EpisodeCard key={item.number} episode={item} />)}
+        </div>
+      </section>}
     </main>
   );
 }

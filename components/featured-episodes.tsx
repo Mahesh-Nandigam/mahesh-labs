@@ -10,22 +10,22 @@ type FeaturedEpisode = Pick<Episode, "number" | "videoId" | "guest" | "title" | 
 
 const captions: Record<string, { topics: string; headline: [string, string]; description: string }> = {
   fuUFEIzRTbM: {
-    topics: "DSA · CAREERS",
+    topics: "DSA · Careers",
     headline: ["50 problems.", "Three job offers."],
     description: "Karthik on DSA, development & placements",
   },
   gyVbt46nM00: {
-    topics: "GSoC · OPEN SOURCE",
+    topics: "GSoC · Open source",
     headline: ["Beyond the PR count.", "Inside a GSoC selection."],
     description: "Yash Bavadiya on Kdenlive, proposals & building projects",
   },
   kMeQgxn6R4w: {
-    topics: "GSoC · AI & RESEARCH",
+    topics: "GSoC · AI & research",
     headline: ["Two GSoCs.", "A path into research."],
     description: "Ria Khatoniar on GSoC, AI & research",
   },
   "4rsdSg4dU9g": {
-    topics: "OPEN SOURCE · CAREERS",
+    topics: "Open source · Careers",
     headline: ["It starts with", "one contribution."],
     description: "J Prakash on GSoC, LFX & remote work",
   },
@@ -80,8 +80,8 @@ export function FeaturedEpisodes({ episodes }: { episodes: FeaturedEpisode[] }) 
   return (
     <div className="hero-feature" role="region" aria-roledescription="carousel" aria-label="Featured conversations">
       <div className="feature-topline">
-        <span><span className="live-dot" aria-hidden="true" />{activeIndex === 0 ? "THE LATEST CONVERSATION" : "FROM THE ARCHIVE"}</span>
-        <span>EP. {String(activeEpisode.number).padStart(2, "0")}</span>
+        <span>{activeIndex === 0 ? "The latest conversation" : "From the archive"}</span>
+        <span>Ep. {String(activeEpisode.number).padStart(2, "0")}</span>
       </div>
       <div
         className="feature-viewport"
@@ -121,7 +121,6 @@ export function FeaturedEpisodes({ episodes }: { episodes: FeaturedEpisode[] }) 
         </div>
       </div>
       <div className="feature-footnote">
-        <span className="feature-signoff"><span className="waveform" aria-hidden="true"><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /></span><span>Less noise. More perspective.</span></span>
         {episodes.length > 1 && <div className="feature-navigation" role="group" aria-label="Browse conversations" onKeyDown={onNavigationKeyDown}>
           <button className="feature-step" type="button" aria-label="Newer episode" aria-controls="featured-conversations" disabled={activeIndex === 0} onClick={() => moveTo(activeIndex - 1)}><Chevron direction="left" /></button>
           <div className="feature-pages">

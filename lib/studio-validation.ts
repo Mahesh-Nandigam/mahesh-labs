@@ -1,7 +1,11 @@
 import { z } from "zod";
 import { chapterSeconds } from "./chapters";
-export const consentText =
-  "Subscribed to MaheshLabs newsletters and early-access podcast updates using the newsletter signup form.";
+export const consentText = {
+  website:
+    "Subscribed to MaheshLabs newsletters and early-access podcast updates using the newsletter signup form.",
+  academy:
+    "Ticked “Also send me the newsletter” when signing in to MaheshLabs Academy.",
+};
 export const emailSchema = z.string().trim().toLowerCase().email().max(254);
 const safeUrl = (value: string) => {
   try {

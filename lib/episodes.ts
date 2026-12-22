@@ -37,36 +37,12 @@ export const sortEpisodes = (episodes: Episode[]) =>
       b.number - a.number,
   );
 
-export interface ChapterMatch {
-  episode: Episode;
-  chapter: Chapter;
-}
-
-export function findChapters(
-  query: string,
-  episodes: Episode[],
-): ChapterMatch[] {
-  const term = query.trim().toLowerCase();
-  const chapters = episodes
-    .filter((episode) => episode.videoId)
-    .flatMap((episode) =>
-      episode.chapters.map((chapter) => ({ episode, chapter })),
-    );
-  if (!term) {
-    const featured: [string, number][] = [
-      ["4rsdSg4dU9g", 1452],
-      ["kMeQgxn6R4w", 1994],
-      ["4rsdSg4dU9g", 4042],
-    ];
-    return featured.flatMap(([videoId, seconds]) =>
-      chapters.filter(
-        (item) =>
-          item.episode.videoId === videoId && item.chapter.seconds === seconds,
-      ),
-    );
-  }
-  return chapters.filter(({ episode, chapter }) => {
-    const text = `${chapter.title} ${episode.guest}`.toLowerCase();
-    return term === "ai" ? /\bai\b/.test(text) : text.includes(term);
-  });
-}
+/** Released episodes that share the most topics, newest first among equals. */
+export const relatedEpisodes = (current: Episode, episodes: Episode[]) => {
+  const shared = (episode: Episode) =>
+    episode.topics.filter((topic) => current.topics.includes(topic)).length;
+  return episodes
+    .filter((episode) => episode.videoId && episode.number !== current.number)
+    .sort((a, b) => shared(b) - shared(a) || b.number - a.number)
+    .slice(0, 3);
+};

@@ -1,3 +1,15 @@
+/* The public site turns off text selection and sets heavier headings. Studio keeps its own. */
+:where(.studio-shell, .studio-login) {
+  -webkit-user-select: text;
+  user-select: text;
+}
+:is(.studio-shell, .studio-login) :is(h1, h2, h3):where(:not(.blog-prose *)) {
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: normal;
+  text-wrap: wrap;
+}
+
 .studio-shell {
   display: grid;
   grid-template-columns: 15rem minmax(0, 1fr);

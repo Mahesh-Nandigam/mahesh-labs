@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { SocialsIcon } from "@/components/navigation-icons";
+import { PageHeading } from "@/components/page-heading";
 import { SocialIcon } from "@/components/social-icon";
 import { socialChannels } from "@/lib/socials";
 
@@ -15,12 +17,12 @@ export const metadata: Metadata = {
 
 export default function SocialsPage() {
   return (
-    <main id="main" className="socials-page wrap">
-      <div className="socials-intro">
-        <p className="eyebrow">FIND US AROUND THE INTERNET</p>
-        <h1>The conversation<br /><em>continues here.</em></h1>
-        <p>Stay for a full episode. Catch a quick insight. Join the conversation wherever you feel at home.</p>
-      </div>
+    <main id="main" className="socials-page wrap hue-purple">
+      <PageHeading
+        icon={<SocialsIcon />}
+        eyebrow="Find us around the internet"
+        title={<>The conversation <em>continues here.</em></>}
+      />
       <section className="socials-grid" aria-label="Our channels and social profiles">
         {socialChannels.map((channel) => (
           <article className="social-card" key={channel.name}>

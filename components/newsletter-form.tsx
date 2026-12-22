@@ -59,7 +59,7 @@ export function NewsletterForm({
       >
         Your email address
       </label>
-      <div className="newsletter-input-row">
+      <div className="field">
         <input
           id={id}
           type="email"
@@ -71,7 +71,7 @@ export function NewsletterForm({
           disabled={busy}
         />
         <button className="button button-blue" disabled={busy}>
-          {busy ? "Joining…" : "Subscribe"}
+          {busy ? "Signing up…" : "Sign up"}
         </button>
       </div>
       <div className="signup-honeypot" aria-hidden="true">

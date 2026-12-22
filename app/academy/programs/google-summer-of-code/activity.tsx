@@ -27,7 +27,7 @@ export function Snapshot({ data }: { data: ActivitySnapshot }) {
         </p>
         <div className={s.links}>
           <External href={data.source}>Project information</External>
-          <Link href="/gsoc/2027/start/#methods">How we checked →</Link>
+          <Link href="/academy/programs/google-summer-of-code/start/#methods">How we checked →</Link>
         </div>
       </section>
     );
@@ -176,7 +176,7 @@ export function Snapshot({ data }: { data: ActivitySnapshot }) {
         {data.source !== url && (
           <External href={data.source}>Project reference</External>
         )}
-        <Link href="/gsoc/2027/start/#methods">Sample and limits →</Link>
+        <Link href="/academy/programs/google-summer-of-code/start/#methods">Sample and limits →</Link>
       </div>
     </section>
   );

@@ -7,7 +7,6 @@ import {
 } from "@/components/home-sections";
 import { GsocBanner } from "@/components/gsoc-banner";
 import { EpisodeArchive } from "@/components/episode-archive";
-import { ChapterSearch } from "@/components/chapter-search";
 import { LegacyEpisodeLinks } from "@/components/legacy-episode-links";
 import { getPublicEpisodes } from "@/lib/content-store";
 import { showGsocGuideLinks } from "@/lib/site";
@@ -15,6 +14,7 @@ import { NewsletterSignup } from "@/components/newsletter-signup";
 import content from "@/content/homepage.json";
 
 import { getBlogPosts } from "@/lib/blog-store";
+import { BlogIcon } from "@/components/navigation-icons";
 import { BlogCards } from "@/components/blog-cards";
 import Link from "next/link";
 
@@ -32,13 +32,15 @@ export default async function HomePage() {
       {showGsocGuideLinks && <GsocBanner />}
       <EpisodeArchive episodes={episodes} preview />
       <OurStory content={content} />
-      <ChapterSearch episodes={episodes} />
       <OurTeam content={content} />
       {posts.length > 0 && (
-        <section className="wrap section-space home-blog">
+        <section className="wrap section-space home-blog hue-red">
           <div className="section-heading">
             <div>
-              <p className="eyebrow">FROM THE NOTEBOOK</p>
+              <p className="eyebrow">
+                <BlogIcon />
+                From the notebook
+              </p>
               <h2>
                 Beyond the <em>conversation.</em>
               </h2>

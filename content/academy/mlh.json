@@ -1,0 +1,1122 @@
+[
+ {
+  "slug": "adafruit-adafruit-beaglebone-io-python",
+  "name": "adafruit-beaglebone-io-python",
+  "repo": "adafruit/adafruit-beaglebone-io-python",
+  "description": "Adafruit's BeagleBone IO Python Library.",
+  "language": "C",
+  "topics": [
+   "beaglebone",
+   "beaglebone-black",
+   "python"
+  ],
+  "stars": 476,
+  "last": "2026-06-30",
+  "logo": "https://avatars.githubusercontent.com/u/181069?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "alicevision-alicevision",
+  "name": "AliceVision",
+  "repo": "alicevision/AliceVision",
+  "description": "3D Computer Vision Framework.",
+  "language": "C++",
+  "topics": [
+   "3d-computer-vision",
+   "3d-reconstruction",
+   "ai"
+  ],
+  "stars": 3564,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/9333123?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "aws-amplify-amplify-cli",
+  "name": "amplify-cli",
+  "repo": "aws-amplify/amplify-cli",
+  "description": "The AWS Amplify CLI is a toolchain for simplifying serverless web and mobile development.",
+  "language": "TypeScript",
+  "topics": [
+   "analytics",
+   "api",
+   "authentication"
+  ],
+  "stars": 2875,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/41077760?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "aws-amplify-amplify-js",
+  "name": "amplify-js",
+  "repo": "aws-amplify/amplify-js",
+  "description": "A declarative JavaScript library for application development using cloud services.",
+  "language": "TypeScript",
+  "topics": [
+   "amazon-cognito",
+   "analytics",
+   "aws"
+  ],
+  "stars": 9554,
+  "last": "2026-12-16",
+  "logo": "https://avatars.githubusercontent.com/u/41077760?v=4&s=96",
+  "year": 2026
+ },
+ {
+  "slug": "otter-sec-anchor",
+  "name": "anchor",
+  "repo": "otter-sec/anchor",
+  "description": "Solana Program Framework.",
+  "language": "Rust",
+  "topics": [
+   "blockchain",
+   "rust",
+   "smart-contracts"
+  ],
+  "stars": 5176,
+  "last": "2026-12-10",
+  "logo": "https://avatars.githubusercontent.com/u/99055801?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "google-ar-arcore-unity-extensions",
+  "name": "arcore-unity-extensions",
+  "repo": "google-ar/arcore-unity-extensions",
+  "description": "Google ARCore Extensions and Geospatial Creator for Unity's AR Foundation.",
+  "language": "C#",
+  "topics": [],
+  "stars": 396,
+  "last": "2026-12-08",
+  "logo": "https://avatars.githubusercontent.com/u/31216907?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "aws-aws-cdk",
+  "name": "aws-cdk",
+  "repo": "aws/aws-cdk",
+  "description": "The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code.",
+  "language": "TypeScript",
+  "topics": [
+   "aws",
+   "cloud-infrastructure",
+   "hacktoberfest"
+  ],
+  "stars": 13008,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/2232217?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "aws-aws-cli",
+  "name": "aws-cli",
+  "repo": "aws/aws-cli",
+  "description": "Universal Command Line Interface for Amazon Web Services.",
+  "language": "Python",
+  "topics": [
+   "aws",
+   "aws-cli",
+   "cloud"
+  ],
+  "stars": 17434,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/2232217?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "babel-babel",
+  "name": "babel",
+  "repo": "babel/babel",
+  "description": "Babel is a compiler for writing next generation JavaScript.",
+  "language": "TypeScript",
+  "topics": [
+   "ast",
+   "babel",
+   "compiler"
+  ],
+  "stars": 44117,
+  "last": "2026-12-20",
+  "logo": "https://avatars.githubusercontent.com/u/9637642?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "bentoml-bentoml",
+  "name": "BentoML",
+  "repo": "bentoml/BentoML",
+  "description": "The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!",
+  "language": "Python",
+  "topics": [
+   "ai-inference",
+   "deep-learning",
+   "generative-ai"
+  ],
+  "stars": 8991,
+  "last": "2026-12-10",
+  "logo": "https://avatars.githubusercontent.com/u/49176046?v=4&s=96",
+  "year": 2021
+ },
+ {
+  "slug": "boto-botocore",
+  "name": "botocore",
+  "repo": "boto/botocore",
+  "description": "The low-level, core functionality of boto3 and the AWS CLI.",
+  "language": "Python",
+  "topics": [],
+  "stars": 1651,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/327752?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "adafruit-circuitpython",
+  "name": "circuitpython",
+  "repo": "adafruit/circuitpython",
+  "description": "CircuitPython - a Python implementation for teaching coding with microcontrollers.",
+  "language": "C",
+  "topics": [
+   "beginner",
+   "circuitpython",
+   "cpython"
+  ],
+  "stars": 4608,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/181069?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "react-native-community-cli",
+  "name": "cli",
+  "repo": "react-native-community/cli",
+  "description": "The React Native Community CLI — Command line tools to help you build React Native apps.",
+  "language": "TypeScript",
+  "topics": [
+   "android",
+   "cli",
+   "hacktoberfest"
+  ],
+  "stars": 2951,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/20269980?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "pallets-click",
+  "name": "click",
+  "repo": "pallets/click",
+  "description": "Python composable command line interface toolkit.",
+  "language": "Python",
+  "topics": [
+   "cli",
+   "click",
+   "pallets"
+  ],
+  "stars": 17890,
+  "last": "2026-12-10",
+  "logo": "https://avatars.githubusercontent.com/u/16748505?v=4&s=96",
+  "year": 2026
+ },
+ {
+  "slug": "python-cpython",
+  "name": "cpython",
+  "repo": "python/cpython",
+  "description": "The Python programming language.",
+  "language": "Python",
+  "topics": [],
+  "stars": 76918,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/1525981?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "sciml-diffeqflux-jl",
+  "name": "DiffEqFlux.jl",
+  "repo": "SciML/DiffEqFlux.jl",
+  "description": "Pre-built implicit layer architectures with O(1) backprop, GPUs, and stiff+non-stiff DE solvers, demonstrating scientific machine learning (SciML) and physics-informed machine learning methods.",
+  "language": "Julia",
+  "topics": [
+   "delay-differential-equations",
+   "differential-equations",
+   "differentialequations"
+  ],
+  "stars": 932,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/21238080?v=4&s=96",
+  "year": 2021
+ },
+ {
+  "slug": "aws-amplify-docs",
+  "name": "docs",
+  "repo": "aws-amplify/docs",
+  "description": "AWS Amplify Framework Documentation.",
+  "language": "MDX",
+  "topics": [
+   "aws",
+   "aws-amplify",
+   "aws-lambda"
+  ],
+  "stars": 505,
+  "last": "2026-12-18",
+  "logo": "https://avatars.githubusercontent.com/u/41077760?v=4&s=96",
+  "year": 2023
+ },
+ {
+  "slug": "docsifyjs-docsify",
+  "name": "docsify",
+  "repo": "docsifyjs/docsify",
+  "description": "A magical documentation site generator.",
+  "language": "JavaScript",
+  "topics": [
+   "doc",
+   "docs",
+   "docsify"
+  ],
+  "stars": 31625,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/40133106?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "docsifyjs-docsify-cli",
+  "name": "docsify-cli",
+  "repo": "docsifyjs/docsify-cli",
+  "description": "docsify cli tool - A magical documentation generator.",
+  "language": "JavaScript",
+  "topics": [
+   "docsify",
+   "docsify-cli",
+   "javascript"
+  ],
+  "stars": 778,
+  "last": "2026-12-15",
+  "logo": "https://avatars.githubusercontent.com/u/40133106?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "juliadocs-documenter-jl",
+  "name": "Documenter.jl",
+  "repo": "JuliaDocs/Documenter.jl",
+  "description": "A documentation generator for Julia.",
+  "language": "Julia",
+  "topics": [
+   "documentation-generator",
+   "documentation-tool",
+   "julia"
+  ],
+  "stars": 924,
+  "last": "2026-11-24",
+  "logo": "https://avatars.githubusercontent.com/u/19620248?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "meta-docusaurus",
+  "name": "docusaurus",
+  "repo": "meta/docusaurus",
+  "description": "Easy to maintain open source documentation websites.",
+  "language": "TypeScript",
+  "topics": [
+   "documentation",
+   "hacktoberfest",
+   "javascript"
+  ],
+  "stars": 66983,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/69631?v=4&s=96",
+  "year": 2021
+ },
+ {
+  "slug": "fsprojects-fantomas",
+  "name": "fantomas",
+  "repo": "fsprojects/fantomas",
+  "description": "FSharp source code formatter.",
+  "language": "F#",
+  "topics": [
+   "ast",
+   "formatter",
+   "fsharp"
+  ],
+  "stars": 840,
+  "last": "2026-12-16",
+  "logo": "https://avatars.githubusercontent.com/u/6001315?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "fastapi-fastapi",
+  "name": "fastapi",
+  "repo": "fastapi/fastapi",
+  "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production.",
+  "language": "Python",
+  "topics": [
+   "api",
+   "async",
+   "fastapi"
+  ],
+  "stars": 105629,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/156354296?v=4&s=96",
+  "year": 2026
+ },
+ {
+  "slug": "pallets-flask",
+  "name": "flask",
+  "repo": "pallets/flask",
+  "description": "The Python micro framework for building web applications.",
+  "language": "Python",
+  "topics": [
+   "flask",
+   "jinja",
+   "pallets"
+  ],
+  "stars": 73694,
+  "last": "2026-10-30",
+  "logo": "https://avatars.githubusercontent.com/u/16748505?v=4&s=96",
+  "year": 2026
+ },
+ {
+  "slug": "pallets-eco-flask-sqlalchemy",
+  "name": "flask-sqlalchemy",
+  "repo": "pallets-eco/flask-sqlalchemy",
+  "description": "Adds SQLAlchemy support to Flask.",
+  "language": "Python",
+  "topics": [
+   "flask",
+   "flask-sqlalchemy",
+   "python"
+  ],
+  "stars": 4301,
+  "last": "2026-05-18",
+  "logo": "https://avatars.githubusercontent.com/u/84816014?v=4&s=96",
+  "year": 2023
+ },
+ {
+  "slug": "fluxml-flux-jl",
+  "name": "Flux.jl",
+  "repo": "FluxML/Flux.jl",
+  "description": "Relax! Flux is the ML library that doesn't make you tensor.",
+  "language": "Julia",
+  "topics": [
+   "data-science",
+   "deep-learning",
+   "flux"
+  ],
+  "stars": 4756,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/26222520?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "forem-forem",
+  "name": "forem",
+  "repo": "forem/forem",
+  "description": "For empowering community.",
+  "language": "Ruby",
+  "topics": [
+   "community",
+   "discussion",
+   "feedback"
+  ],
+  "stars": 22856,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/65030610?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "juliaearth-geostats-jl",
+  "name": "GeoStats.jl",
+  "repo": "JuliaEarth/GeoStats.jl",
+  "description": "An extensible framework for geospatial data science and geostatistical modeling fully written in Julia.",
+  "language": "Julia",
+  "topics": [
+   "datascience",
+   "geo",
+   "geomodeling"
+  ],
+  "stars": 597,
+  "last": "2026-12-17",
+  "logo": "https://avatars.githubusercontent.com/u/59541313?v=4&s=96",
+  "year": 2024
+ },
+ {
+  "slug": "gradle-gradle",
+  "name": "gradle",
+  "repo": "gradle/gradle",
+  "description": "Adaptable, fast automation for all.",
+  "language": "Groovy",
+  "topics": [
+   "build-tool",
+   "good-first-issue",
+   "gradle"
+  ],
+  "stars": 18982,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/124156?v=4&s=96",
+  "year": 2023
+ },
+ {
+  "slug": "meta-hermes",
+  "name": "hermes",
+  "repo": "meta/hermes",
+  "description": "A JavaScript engine optimized for running React Native.",
+  "language": "C++",
+  "topics": [],
+  "stars": 11497,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/69631?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "gleitz-howdoi",
+  "name": "howdoi",
+  "repo": "gleitz/howdoi",
+  "description": "instant coding answers via the command line.",
+  "language": "Python",
+  "topics": [],
+  "stars": 10842,
+  "last": "2026-09-30",
+  "logo": "https://avatars.githubusercontent.com/u/395254?v=4&s=96",
+  "year": 2025
+ },
+ {
+  "slug": "m4rs-mt-ilgpu",
+  "name": "ILGPU",
+  "repo": "m4rs-mt/ILGPU",
+  "description": "ILGPU JIT Compiler for high-performance .Net GPU programs.",
+  "language": "C#",
+  "topics": [
+   "amd",
+   "cil",
+   "compiler"
+  ],
+  "stars": 1778,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/23275995?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "jestjs-jest",
+  "name": "jest",
+  "repo": "jestjs/jest",
+  "description": "Delightful JavaScript Testing.",
+  "language": "TypeScript",
+  "topics": [
+   "easy",
+   "expectation",
+   "facebook"
+  ],
+  "stars": 45472,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/103283236?v=4&s=96",
+  "year": 2023
+ },
+ {
+  "slug": "pallets-jinja",
+  "name": "jinja",
+  "repo": "pallets/jinja",
+  "description": "A very fast and expressive template engine.",
+  "language": "Python",
+  "topics": [
+   "jinja",
+   "jinja2",
+   "pallets"
+  ],
+  "stars": 11856,
+  "last": "2026-12-20",
+  "logo": "https://avatars.githubusercontent.com/u/16748505?v=4&s=96",
+  "year": 2023
+ },
+ {
+  "slug": "julialang-julia",
+  "name": "julia",
+  "repo": "JuliaLang/julia",
+  "description": "The Julia Programming Language.",
+  "language": "Julia",
+  "topics": [
+   "hacktoberfest",
+   "hpc",
+   "julia"
+  ],
+  "stars": 49345,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/743164?v=4&s=96",
+  "year": 2026
+ },
+ {
+  "slug": "jupyterlab-jupyterlab-git",
+  "name": "jupyterlab-git",
+  "repo": "jupyterlab/jupyterlab-git",
+  "description": "A Git extension for JupyterLab.",
+  "language": "TypeScript",
+  "topics": [
+   "git",
+   "jupyterlab",
+   "jupyterlab-extension"
+  ],
+  "stars": 1617,
+  "last": "2026-12-09",
+  "logo": "https://avatars.githubusercontent.com/u/22800682?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "keras-team-keras-io",
+  "name": "keras-io",
+  "repo": "keras-team/keras-io",
+  "description": "Keras documentation, hosted live at keras.io.",
+  "language": "Jupyter Notebook",
+  "topics": [],
+  "stars": 3033,
+  "last": "2026-12-17",
+  "logo": "https://avatars.githubusercontent.com/u/34455048?v=4&s=96",
+  "year": 2024
+ },
+ {
+  "slug": "kiwitcms-kiwitcms",
+  "name": "kiwitcms",
+  "repo": "kiwitcms/kiwitcms",
+  "description": "open source test management system with over 2 million downloads!",
+  "language": "Python",
+  "topics": [
+   "management",
+   "qa",
+   "qa-team"
+  ],
+  "stars": 1317,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/31894430?v=4&s=96",
+  "year": 2026
+ },
+ {
+  "slug": "meta-lexical",
+  "name": "lexical",
+  "repo": "meta/lexical",
+  "description": "Lexical is an extensible text editor framework that provides excellent reliability, accessibility and performance.",
+  "language": "TypeScript",
+  "topics": [],
+  "stars": 24112,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/69631?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "meta-litho",
+  "name": "litho",
+  "repo": "meta/litho",
+  "description": "A declarative framework for building efficient UIs on Android.",
+  "language": "Kotlin",
+  "topics": [],
+  "stars": 7812,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/69631?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "magma-magma",
+  "name": "magma",
+  "repo": "magma/magma",
+  "description": "Platform for building access networks and modular network services.",
+  "language": "C++",
+  "topics": [
+   "3gpp",
+   "4g",
+   "5g"
+  ],
+  "stars": 1858,
+  "last": "2026-07-11",
+  "logo": "https://avatars.githubusercontent.com/u/66266171?v=4&s=96",
+  "year": 2021
+ },
+ {
+  "slug": "juliageometry-meshes-jl",
+  "name": "Meshes.jl",
+  "repo": "JuliaGeometry/Meshes.jl",
+  "description": "Computational geometry in Julia.",
+  "language": "Julia",
+  "topics": [
+   "computational-geometry",
+   "geometry-algorithms",
+   "geometry-processing"
+  ],
+  "stars": 477,
+  "last": "2026-12-17",
+  "logo": "https://avatars.githubusercontent.com/u/10924607?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "alicevision-meshroom",
+  "name": "Meshroom",
+  "repo": "alicevision/Meshroom",
+  "description": "Node-based Visual Programming Toolbox.",
+  "language": "Python",
+  "topics": [
+   "3d-reconstruction",
+   "alicevision",
+   "camera-tracking"
+  ],
+  "stars": 13225,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/9333123?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "fluxml-metalhead-jl",
+  "name": "Metalhead.jl",
+  "repo": "FluxML/Metalhead.jl",
+  "description": "AI models in Julia on top of Flux.jl.",
+  "language": "Julia",
+  "topics": [
+   "computer-vision",
+   "deep-learning",
+   "flux"
+  ],
+  "stars": 356,
+  "last": "2026-12-10",
+  "logo": "https://avatars.githubusercontent.com/u/26222520?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "facebookincubator-metapython",
+  "name": "MetaPython",
+  "repo": "facebookincubator/MetaPython",
+  "description": "This is Meta's fork of the CPython runtime. If you are looking for Cinder, see https://github.com/facebookincubator/cinderx for the Python extension / JIT compiler.",
+  "language": "Python",
+  "topics": [
+   "compiler",
+   "interpreter",
+   "jit"
+  ],
+  "stars": 3795,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/19538647?v=4&s=96",
+  "year": 2023
+ },
+ {
+  "slug": "mlflow-mlflow",
+  "name": "mlflow",
+  "repo": "mlflow/mlflow",
+  "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+  "language": "Python",
+  "topics": [
+   "agentops",
+   "agents",
+   "ai"
+  ],
+  "stars": 29358,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/39938107?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "fluxml-model-zoo",
+  "name": "model-zoo",
+  "repo": "FluxML/model-zoo",
+  "description": "Please do not feed the models.",
+  "language": "Julia",
+  "topics": [
+   "deep-learning",
+   "flux",
+   "julia"
+  ],
+  "stars": 935,
+  "last": "2026-07-01",
+  "logo": "https://avatars.githubusercontent.com/u/26222520?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "n8n-io-n8n",
+  "name": "n8n",
+  "repo": "n8n-io/n8n",
+  "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "language": "TypeScript",
+  "topics": [
+   "ai",
+   "apis",
+   "automation"
+  ],
+  "stars": 214934,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/45487711?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "n8n-io-n8n-docs",
+  "name": "n8n-docs",
+  "repo": "n8n-io/n8n-docs",
+  "description": "Documentation for n8n, a fair-code licensed automation tool with a free community edition and powerful enterprise options. Build AI functionality into your workflows.",
+  "language": "JavaScript",
+  "topics": [],
+  "stars": 1897,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/45487711?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "sciml-neuralpde-jl",
+  "name": "NeuralPDE.jl",
+  "repo": "SciML/NeuralPDE.jl",
+  "description": "Physics-Informed Neural Networks (PINN) Solvers of (Partial) Differential Equations for Scientific Machine Learning (SciML) accelerated simulation.",
+  "language": "Julia",
+  "topics": [
+   "differential-equations",
+   "differentialequations",
+   "machine-learning"
+  ],
+  "stars": 1243,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/21238080?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "vercel-next-js",
+  "name": "next.js",
+  "repo": "vercel/next.js",
+  "description": "The React Framework.",
+  "language": "JavaScript",
+  "topics": [
+   "blog",
+   "browser",
+   "compiler"
+  ],
+  "stars": 144119,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/14985020?v=4&s=96",
+  "year": 2026
+ },
+ {
+  "slug": "fluxml-nnlib-jl",
+  "name": "NNlib.jl",
+  "repo": "FluxML/NNlib.jl",
+  "description": "Neural Network primitives with multiple backends.",
+  "language": "Julia",
+  "topics": [
+   "deep-learning",
+   "julia",
+   "machine-learning"
+  ],
+  "stars": 258,
+  "last": "2026-12-20",
+  "logo": "https://avatars.githubusercontent.com/u/26222520?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "nvm-sh-nvm",
+  "name": "nvm",
+  "repo": "nvm-sh/nvm",
+  "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
+  "language": "Shell",
+  "topics": [
+   "bash",
+   "install",
+   "lts"
+  ],
+  "stars": 96522,
+  "last": "2026-12-21",
+  "logo": "https://avatars.githubusercontent.com/u/49963700?v=4&s=96",
+  "year": 2025
+ },
+ {
+  "slug": "sciml-ordinarydiffeq-jl",
+  "name": "OrdinaryDiffEq.jl",
+  "repo": "SciML/OrdinaryDiffEq.jl",
+  "description": "High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML).",
+  "language": "Julia",
+  "topics": [
+   "adaptive",
+   "differential-equations",
+   "differentialequations"
+  ],
+  "stars": 706,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/21238080?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "solana-foundation-pay",
+  "name": "pay",
+  "repo": "solana-foundation/pay",
+  "description": "Building blocks (CLI + MCP) for Agentic payments (x402, MPP).",
+  "language": "Rust",
+  "topics": [],
+  "stars": 1816,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/58729655?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "juliaplots-plots-jl",
+  "name": "Plots.jl",
+  "repo": "JuliaPlots/Plots.jl",
+  "description": "Powerful convenience for Julia visualizations and data analysis.",
+  "language": "Julia",
+  "topics": [
+   "hacktoberfest",
+   "julia",
+   "julia-language"
+  ],
+  "stars": 1967,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/19197049?v=4&s=96",
+  "year": 2026
+ },
+ {
+  "slug": "juliapluto-pluto-jl",
+  "name": "Pluto.jl",
+  "repo": "JuliaPluto/Pluto.jl",
+  "description": "Simple reactive notebooks for Julia.",
+  "language": "JavaScript",
+  "topics": [
+   "designed-for-teachers",
+   "education",
+   "exploration"
+  ],
+  "stars": 5423,
+  "last": "2026-12-13",
+  "logo": "https://avatars.githubusercontent.com/u/74617459?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "pycqa-pyflakes",
+  "name": "pyflakes",
+  "repo": "PyCQA/pyflakes",
+  "description": "A simple program which checks Python source files for errors.",
+  "language": "Python",
+  "topics": [
+   "hacktoberfest",
+   "linter",
+   "python"
+  ],
+  "stars": 1465,
+  "last": "2026-10-28",
+  "logo": "https://avatars.githubusercontent.com/u/8749848?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "meta-rapid",
+  "name": "Rapid",
+  "repo": "meta/Rapid",
+  "description": "The OpenStreetMap editor driven by open data, AI, and supercharged features.",
+  "language": "JavaScript",
+  "topics": [],
+  "stars": 650,
+  "last": "2026-05-28",
+  "logo": "https://avatars.githubusercontent.com/u/69631?v=4&s=96",
+  "year": 2024
+ },
+ {
+  "slug": "react-react",
+  "name": "react",
+  "repo": "react/react",
+  "description": "The library for web and native user interfaces.",
+  "language": "JavaScript",
+  "topics": [
+   "declarative",
+   "frontend",
+   "javascript"
+  ],
+  "stars": 251557,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/102812?v=4&s=96",
+  "year": 2021
+ },
+ {
+  "slug": "reactjs-react-docgen",
+  "name": "react-docgen",
+  "repo": "reactjs/react-docgen",
+  "description": "A CLI and library to extract information from React component files for documentation generation purposes.",
+  "language": "TypeScript",
+  "topics": [
+   "docgen",
+   "documentation",
+   "json"
+  ],
+  "stars": 3814,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/6412038?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "rjsf-team-react-jsonschema-form",
+  "name": "react-jsonschema-form",
+  "repo": "rjsf-team/react-jsonschema-form",
+  "description": "A React component for building Web forms from JSON Schema.",
+  "language": "TypeScript",
+  "topics": [
+   "data-validation",
+   "forms",
+   "json"
+  ],
+  "stars": 15956,
+  "last": "2026-12-18",
+  "logo": "https://avatars.githubusercontent.com/u/54508719?v=4&s=96",
+  "year": 2023
+ },
+ {
+  "slug": "react-react-native",
+  "name": "react-native",
+  "repo": "react/react-native",
+  "description": "A framework for building native applications using React.",
+  "language": "C++",
+  "topics": [
+   "android",
+   "app-framework",
+   "cross-platform"
+  ],
+  "stars": 127204,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/102812?v=4&s=96",
+  "year": 2021
+ },
+ {
+  "slug": "meta-relay",
+  "name": "relay",
+  "repo": "meta/relay",
+  "description": "Relay is a JavaScript framework for building data-driven React applications.",
+  "language": "Rust",
+  "topics": [],
+  "stars": 18993,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/69631?v=4&s=96",
+  "year": 2021
+ },
+ {
+  "slug": "browserify-resolve",
+  "name": "resolve",
+  "repo": "browserify/resolve",
+  "description": "Implements the node.js require.resolve() algorithm.",
+  "language": "JavaScript",
+  "topics": [
+   "javascript",
+   "module",
+   "modules"
+  ],
+  "stars": 799,
+  "last": "2026-11-03",
+  "logo": "https://avatars.githubusercontent.com/u/6320506?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "scikit-learn-scikit-learn",
+  "name": "scikit-learn",
+  "repo": "scikit-learn/scikit-learn",
+  "description": "scikit-learn: machine learning in Python.",
+  "language": "Python",
+  "topics": [
+   "data-analysis",
+   "data-science",
+   "machine-learning"
+  ],
+  "stars": 68664,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/365630?v=4&s=96",
+  "year": 2021
+ },
+ {
+  "slug": "sktime-sktime",
+  "name": "sktime",
+  "repo": "sktime/sktime",
+  "description": "A unified framework for machine learning with time series.",
+  "language": "Python",
+  "topics": [
+   "ai",
+   "anomaly-detection",
+   "changepoint-detection"
+  ],
+  "stars": 10150,
+  "last": "2026-12-20",
+  "logo": "https://avatars.githubusercontent.com/u/56396127?v=4&s=96",
+  "year": 2021
+ },
+ {
+  "slug": "ianstormtaylor-slate",
+  "name": "slate",
+  "repo": "ianstormtaylor/slate",
+  "description": "A completely customizable framework for building rich text editors. (Currently in beta.).",
+  "language": "TypeScript",
+  "topics": [
+   "browser",
+   "editor",
+   "framework"
+  ],
+  "stars": 31760,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/311752?v=4&s=96",
+  "year": 2026
+ },
+ {
+  "slug": "solana-foundation-solana-web3-js",
+  "name": "solana-web3.js",
+  "repo": "solana-foundation/solana-web3.js",
+  "description": "Solana JavaScript SDK.",
+  "language": "TypeScript",
+  "topics": [
+   "blockchain",
+   "javascript",
+   "js"
+  ],
+  "stars": 2781,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/58729655?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "sciml-surrogates-jl",
+  "name": "Surrogates.jl",
+  "repo": "SciML/Surrogates.jl",
+  "description": "Surrogate modeling and optimization for scientific machine learning (SciML).",
+  "language": "Julia",
+  "topics": [
+   "automatic-differentiation",
+   "differential-equations",
+   "high-performance-computing"
+  ],
+  "stars": 386,
+  "last": "2026-12-22",
+  "logo": "https://avatars.githubusercontent.com/u/21238080?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "fastapi-typer",
+  "name": "typer",
+  "repo": "fastapi/typer",
+  "description": "Typer, build great CLIs. Easy to code. Based on Python type hints.",
+  "language": "Python",
+  "topics": [
+   "cli",
+   "click",
+   "python"
+  ],
+  "stars": 20612,
+  "last": "2026-12-19",
+  "logo": "https://avatars.githubusercontent.com/u/156354296?v=4&s=96",
+  "year": 2020
+ },
+ {
+  "slug": "anza-xyz-wallet-adapter",
+  "name": "wallet-adapter",
+  "repo": "anza-xyz/wallet-adapter",
+  "description": "Modular TypeScript wallet adapters and components for Solana applications.",
+  "language": "TypeScript",
+  "topics": [
+   "blockchain",
+   "crypto",
+   "cryptocurrency"
+  ],
+  "stars": 2036,
+  "last": "2026-10-06",
+  "logo": "https://avatars.githubusercontent.com/u/142632002?v=4&s=96",
+  "year": 2022
+ },
+ {
+  "slug": "pallets-werkzeug",
+  "name": "werkzeug",
+  "repo": "pallets/werkzeug",
+  "description": "The comprehensive WSGI web application library.",
+  "language": "Python",
+  "topics": [
+   "http",
+   "pallets",
+   "python"
+  ],
+  "stars": 6892,
+  "last": "2026-11-09",
+  "logo": "https://avatars.githubusercontent.com/u/16748505?v=4&s=96",
+  "year": 2026
+ }
+]

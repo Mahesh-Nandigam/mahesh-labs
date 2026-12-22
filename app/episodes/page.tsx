@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { EpisodeArchive } from "@/components/episode-archive";
 import { getPublicEpisodes } from "@/lib/content-store";
 import { sortEpisodes } from "@/lib/episodes";
+const topics = ["Open source", "GSoC", "AI & research", "Careers"];
+
 export const metadata: Metadata = {
   title: "All conversations",
   description: "Browse every MaheshLabs podcast by guest, topic, or question.",
@@ -14,7 +16,21 @@ export default async function EpisodesPage({
   const params = await searchParams;
   const q = (params.q || "").slice(0, 200),
     topic = (params.topic || "All").slice(0, 60);
-  const items = sortEpisodes(await getPublicEpisodes()).filter(
+  const episodes = await getPublicEpisodes();
+  // A topic every episode shares can't narrow the list, so don't offer it.
+  const filters = [
+    { topic: "All", count: episodes.length },
+    ...topics
+      .map((name) => ({
+        topic: name,
+        count: episodes.filter((e) => e.topics.includes(name)).length,
+      }))
+      .filter(
+        ({ topic: name, count }) =>
+          name === topic || (count > 0 && count < episodes.length),
+      ),
+  ];
+  const items = sortEpisodes(episodes).filter(
     (e) =>
       (topic === "All" || e.topics.includes(topic)) &&
       `${e.guest || ""} ${e.title} ${e.description} ${e.topics.join(" ")}`
@@ -35,6 +51,7 @@ export default async function EpisodesPage({
         initialTopic={topic}
         page={page}
         total={items.length}
+        filters={filters}
       />
     </main>
   );

@@ -15,9 +15,9 @@ export function BlogArticle({
   const author = creators.find((creator) => creator.name === post.author);
   const date = post.publishedAt ? new Date(post.publishedAt) : null;
   return (
-    <main id="main" className="blog-article wrap">
+    <main id="main" className="blog-article wrap hue-red">
       <header className="blog-article-heading">
-        <Link className="blog-back-link" href={editorHref || "/blog/"}>
+        <Link className="back-link" href={editorHref || "/blog/"}>
           <span aria-hidden="true">←</span>
           {editorHref ? "Back to editor" : "Back to blog"}
         </Link>

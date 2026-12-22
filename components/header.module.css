@@ -1,21 +1,8 @@
-.shell nav a {
-  gap: 0.4em;
-  font-weight: 550;
-}
-
 .icon {
   flex: none;
   width: 1.55em;
   height: 1.55em;
   overflow: visible;
-}
-
-@media (min-width: 961px) {
-  header .shell nav {
-    margin-inline-start: auto;
-    gap: clamp(1rem, 5vw - 2rem, 2.125rem);
-    white-space: nowrap;
-  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

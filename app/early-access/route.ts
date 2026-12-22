@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export async function GET(request: Request) {
   const data = readNewsletterToken(new URL(request.url).searchParams.get("token") || "", "access");
   const headers = { "Cache-Control": "private, no-store", "Referrer-Policy": "no-referrer", "X-Robots-Tag": "noindex, nofollow" };
-  if (!data) return new Response("This early-access link is invalid or has expired. Please use the latest email from Mahesh Labs.", { status: 410, headers });
+  if (!data) return new Response("This early-access link is invalid or has expired. Please use the latest email from MaheshLabs.", { status: 410, headers });
   const result = await db().query("SELECT e.content FROM studio_episodes e WHERE e.number=$1 AND e.published=true AND EXISTS(SELECT 1 FROM newsletter_subscribers WHERE id=$2 AND status='subscribed')", [data.episode, data.subscriber]);
   const episode = result.rows[0]?.content as Episode | undefined;
   if (!episode) return new Response("This early-access link is no longer available.", { status: 410, headers });

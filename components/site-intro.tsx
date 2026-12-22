@@ -5,14 +5,23 @@ import { useLayoutEffect, useState } from "react";
 
 const captions = ["We democratize knowledge.", "From the top 0.1%."];
 
+const seenKey = "maheshlabs-intro-seen";
+
 function isHomeEntry() {
   if (window.location.pathname !== "/" || window.location.hash) return false;
 
   const navigation = performance.getEntriesByType("navigation")[0] as
     PerformanceNavigationTiming | undefined;
-  if (navigation?.type === "reload") return true;
   if (navigation?.type === "back_forward") return false;
   return !document.referrer.startsWith(window.location.origin + "/");
+}
+
+function alreadySeen() {
+  try {
+    return sessionStorage.getItem(seenKey) === "1";
+  } catch {
+    return false;
+  }
 }
 
 export function SiteIntro() {
@@ -23,7 +32,7 @@ export function SiteIntro() {
 
   useLayoutEffect(() => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (motion.matches || !isHomeEntry()) return;
+    if (motion.matches || !isHomeEntry() || alreadySeen()) return;
 
     let typingTimer: number;
     let captionIndex = 0;
@@ -36,25 +45,28 @@ export function SiteIntro() {
           text: captions[captionIndex].slice(0, characterCount),
           index: captionIndex,
         });
-        typingTimer = window.setTimeout(typeNextCharacter, 42);
+        typingTimer = window.setTimeout(typeNextCharacter, 18);
       } else if (captionIndex < captions.length - 1) {
         typingTimer = window.setTimeout(() => {
           captionIndex += 1;
           characterCount = 1;
           setCaption({ text: captions[captionIndex][0], index: captionIndex });
-          typingTimer = window.setTimeout(typeNextCharacter, 42);
-        }, 550);
+          typingTimer = window.setTimeout(typeNextCharacter, 18);
+        }, 260);
       }
     }
 
     function finish() {
       cleanup();
       setVisible(false);
+      try {
+        sessionStorage.setItem(seenKey, "1");
+      } catch {}
     }
 
     setVisible(true);
-    typingTimer = window.setTimeout(typeNextCharacter, 42);
-    const timer = window.setTimeout(finish, 4500);
+    typingTimer = window.setTimeout(typeNextCharacter, 18);
+    const timer = window.setTimeout(finish, 2200);
     const dismissEvents = [
       "pointerdown",
       "click",

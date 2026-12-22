@@ -2,7 +2,11 @@ import type { NewsletterDraft } from "./studio-validation";
 
 const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
 
-type Options = { watchUrl?: string; unsubscribeUrl?: string; test?: boolean; preview?: boolean };
+type Options = {
+  watchUrl?: string; unsubscribeUrl?: string; test?: boolean; preview?: boolean;
+  /** For emails that aren't newsletters, such as sign-in links. */
+  notice?: { label: string; action: string; footer: string };
+};
 
 export function newsletterTemplate(draft: NewsletterDraft, options: Options) {
   const subject = `${options.test ? "[Test] " : ""}${draft.subject}`;
@@ -10,8 +14,8 @@ export function newsletterTemplate(draft: NewsletterDraft, options: Options) {
   const link = options.watchUrl || draft.earlyAccessUrl;
   const safeLink = link && /^https?:\/\//i.test(link) ? link : "";
   const episode = draft.earlyAccessEpisode;
-  const label = episode ? `Episode ${episode} · Early access` : "For curious minds";
-  const action = episode ? `Watch episode ${episode} early` : "Watch early";
+  const label = options.notice?.label ?? (episode ? `Episode ${episode} · Early access` : "For curious minds");
+  const action = options.notice?.action ?? (episode ? `Watch episode ${episode} early` : "Watch early");
   const paragraphs = draft.body.split(/\n\s*\n/).map((p) =>
     `<p style="margin:0 0 18px;font-size:17px;line-height:27px;color:#31435a">${escapeHtml(p).replace(/\r?\n/g, "<br>")}</p>`
   ).join("");
@@ -21,7 +25,7 @@ export function newsletterTemplate(draft: NewsletterDraft, options: Options) {
         <a href="${escapeHtml(safeLink)}" style="display:inline-block;border:14px solid #2458ce;border-width:14px 22px;border-radius:9px;color:#ffffff;font:bold 16px/20px Arial,sans-serif;text-decoration:none">${action} &nbsp;→</a>
       </td></tr>
     </table>` : "";
-  const footer = options.unsubscribeUrl
+  const footer = options.notice ? escapeHtml(options.notice.footer) : options.unsubscribeUrl
     ? `You subscribed to Mahesh Labs updates. &nbsp;<a href="${escapeHtml(options.unsubscribeUrl)}" style="color:#445878;text-decoration:underline">Unsubscribe</a>`
     : options.preview ? "You subscribed to Mahesh Labs updates. &nbsp;<u>Unsubscribe</u>"
     : "Test email · Subscriber links are added to live deliveries.";
@@ -59,6 +63,6 @@ ${options.preview ? "a { pointer-events:none }" : ""}
   </table>
   <!--[if mso]></td></tr></table><![endif]-->
 </td></tr></table></body></html>`;
-  const text = `${draft.body}${safeLink ? `\n\n${action}: ${safeLink}` : ""}\n\n${options.unsubscribeUrl ? `Unsubscribe: ${options.unsubscribeUrl}` : "Test email · Subscriber links are added to live deliveries."}`;
+  const text = `${draft.body}${safeLink ? `\n\n${action}: ${safeLink}` : ""}\n\n${options.notice ? options.notice.footer : options.unsubscribeUrl ? `Unsubscribe: ${options.unsubscribeUrl}` : "Test email · Subscriber links are added to live deliveries."}`;
   return { subject, html, text };
 }

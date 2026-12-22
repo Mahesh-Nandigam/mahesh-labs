@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { SiteFrame } from "@/components/site-frame";
+import { showSignIn, signInReady } from "@/lib/auth";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -67,7 +68,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <a className="skip-link" href="#main">
           Skip to content
         </a>
-        <SiteFrame>{children}</SiteFrame>
+        <SiteFrame
+          signIn={signInReady ? "ready" : showSignIn ? "preview" : "hidden"}
+        >
+          {children}
+        </SiteFrame>
       </body>
     </html>
   );

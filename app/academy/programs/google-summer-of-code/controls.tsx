@@ -453,7 +453,7 @@ export function GuideSearch({
                 links.current[i] = a;
               }}
               onClick={box.close}
-              href={`/gsoc/2027/${org.slug}/${suffix}`}
+              href={`/academy/programs/google-summer-of-code/${org.slug}/${suffix}`}
             >
               <Logo src={org.logo} name={org.name} />
               <span>

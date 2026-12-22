@@ -16,7 +16,7 @@ export const socialChannels: SocialChannel[] = [
   {
     name: "YouTube Main",
     platform: "youtube",
-    category: "THE FULL CONVERSATION",
+    category: "The full conversation",
     description: "Full episodes, thoughtful questions, and the stories behind the journey.",
     url: channelUrl,
     action: "Watch full episodes",
@@ -24,7 +24,7 @@ export const socialChannels: SocialChannel[] = [
   {
     name: "YouTube Shorts",
     platform: "youtube",
-    category: "A MOMENT OF INSIGHT",
+    category: "A moment of insight",
     description: "A fresh perspective or a useful lesson, in a minute or less.",
     url: "https://www.youtube.com/@MaheshNandigamShorts",
     action: "Watch shorts",
@@ -32,7 +32,7 @@ export const socialChannels: SocialChannel[] = [
   {
     name: "YouTube Clips",
     platform: "youtube",
-    category: "WORTH A CLOSER LISTEN",
+    category: "Worth a closer listen",
     description: "Standout moments and focused discussions from our longer conversations.",
     url: "https://www.youtube.com/@MaheshNandigamClips",
     action: "Watch clips",
@@ -40,7 +40,7 @@ export const socialChannels: SocialChannel[] = [
   {
     name: "X",
     platform: "x",
-    category: "BETWEEN EPISODES",
+    category: "Between episodes",
     description: "New episodes, questions we're thinking about, and conversations with you.",
     url: "https://x.com/mahesh_labs",
     action: "Follow MaheshLabs",
@@ -52,7 +52,7 @@ export const socialChannels: SocialChannel[] = [
   {
     name: "LinkedIn",
     platform: "linkedin",
-    category: "IDEAS TO TAKE WITH YOU",
+    category: "Ideas to take with you",
     description: "Lessons, perspectives, and stories to bring into your own work and journey.",
     url: "https://www.linkedin.com/company/mahesh-labs/",
     action: "Follow MaheshLabs",
@@ -64,7 +64,7 @@ export const socialChannels: SocialChannel[] = [
   {
     name: "Instagram",
     platform: "instagram",
-    category: "BEHIND THE CONVERSATION",
+    category: "Behind the conversation",
     description: "Episode highlights, new faces, and a look at what we're making next.",
     url: "https://www.instagram.com/mahesh.labs/",
     action: "Follow MaheshLabs",

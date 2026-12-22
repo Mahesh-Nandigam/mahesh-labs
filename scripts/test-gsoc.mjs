@@ -34,7 +34,7 @@ const {
   defaults,
   guideKinds,
   matchingChoices,
-} = load("app/gsoc/2027/filters.ts");
+} = load("app/academy/programs/google-summer-of-code/filters.ts");
 const choices = (labels) => labels.map((label) => ({ value: label, label }));
 const pages = choices(Array.from({ length: 44 }, (_, i) => String(i + 1)));
 assert.deepEqual(

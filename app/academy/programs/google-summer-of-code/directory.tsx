@@ -103,7 +103,7 @@ function Compare({ orgs, filters }: { orgs: Summary[]; filters: Filters }) {
   if (!orgs.length) return null;
   const suffix = query(filters);
   const path = (o: Summary, repo?: string) =>
-    `/gsoc/2027/${o.slug}/${suffix}` +
+    `/academy/programs/google-summer-of-code/${o.slug}/${suffix}` +
     (repo ? `${suffix ? "&" : "?"}repo=${encodeURIComponent(repo)}` : "");
   const ratio = (n?: number | null, total?: number | null) =>
     total && n != null ? `${n} / ${total}` : "—";
@@ -215,7 +215,7 @@ function Compare({ orgs, filters }: { orgs: Summary[]; filters: Filters }) {
         />
         <p>
           PR references can be indirect. A repository may only be a mirror.{" "}
-          <Link href="/gsoc/2027/start/#methods">
+          <Link href="/academy/programs/google-summer-of-code/start/#methods">
             How to read these numbers
           </Link>
         </p>
@@ -243,7 +243,7 @@ function Compare({ orgs, filters }: { orgs: Summary[]; filters: Filters }) {
           />
           <p>
             19 Dec 2026 · — means no sample. Activity cannot predict selection.{" "}
-            <Link href="/gsoc/2027/start/#methods">Sample and limits</Link>
+            <Link href="/academy/programs/google-summer-of-code/start/#methods">Sample and limits</Link>
           </p>
         </details>
       )}
@@ -521,7 +521,7 @@ export default function Directory({
                   <h3>
                     <Link
                       prefetch={false}
-                      href={`/gsoc/2027/${o.slug}/${query(filters)}`}
+                      href={`/academy/programs/google-summer-of-code/${o.slug}/${query(filters)}`}
                     >
                       {o.name}
                     </Link>

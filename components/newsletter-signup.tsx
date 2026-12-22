@@ -1,5 +1,5 @@
 "use client";
-import Image from "next/image";
+import { NewsletterIcon } from "./navigation-icons";
 import { NewsletterForm } from "./newsletter-form";
 import { useNewsletter } from "./newsletter-provider";
 
@@ -12,10 +12,10 @@ export function NewsletterSignup({
 }) {
   const { subscribed, markSubscribed } = useNewsletter();
   return (
-    <section id="newsletter" className="newsletter-section">
-      <div className="wrap newsletter-layout">
+    <section id="newsletter" className="newsletter-section panel wrap hue-green">
+      <div className="newsletter-layout">
         <div className="newsletter-copy">
-          <Image src="/assets/brand-mark.svg" width={44} height={44} alt="" />
+          <NewsletterIcon />
           <div>
             <h2>{title}</h2>
             <p>{description}</p>

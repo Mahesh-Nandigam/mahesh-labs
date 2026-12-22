@@ -71,7 +71,7 @@ export function BlogContents({
 
   return (
     <aside className="blog-toc" ref={sidebar}>
-      <p>IN THIS ARTICLE</p>
+      <p>In this article</p>
       <nav aria-label="Table of contents">
         {contents.map((item) => (
           <a

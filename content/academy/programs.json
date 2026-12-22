@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "google-summer-of-code",
+    "name": "Google Summer of Code",
+    "description": "Build a project with an open source organization and a mentor over the summer.",
+    "who": "18 and over, new to open source",
+    "stipend": "Paid",
+    "format": "Remote",
+    "url": "https://summerofcode.withgoogle.com/",
+    "guide": "/academy/programs/google-summer-of-code/",
+    "action": "Explore organizations"
+  },
+  {
+    "slug": "lfx-mentorship",
+    "name": "LFX Mentorship",
+    "description": "Work with maintainers on Linux Foundation projects for a full term.",
+    "who": "18 and over, students or not",
+    "stipend": "Some paid",
+    "format": "",
+    "url": "https://mentorship.linuxfoundation.org/",
+    "guide": "/academy/programs/lfx-mentorship/",
+    "action": "Explore projects"
+  },
+  {
+    "slug": "mlh-fellowship",
+    "name": "MLH Fellowship",
+    "description": "Contribute to open source in a small group for 12 weeks, at least 20 hours a week.",
+    "who": "Over 18, students or not",
+    "stipend": "Some paid",
+    "format": "Remote",
+    "url": "https://fellowship.mlh.com/programs/open-source",
+    "guide": "/academy/programs/mlh-fellowship/",
+    "action": "Explore projects"
+  },
+  {
+    "slug": "summer-of-bitcoin",
+    "name": "Summer of Bitcoin",
+    "description": "A summer internship working on open source Bitcoin projects.",
+    "who": "Students",
+    "stipend": "Paid in bitcoin",
+    "format": "Remote",
+    "url": "https://www.summerofbitcoin.org/",
+    "guide": "",
+    "action": ""
+  },
+  {
+    "slug": "season-of-kde",
+    "name": "Season of KDE",
+    "description": "Take on a mentored project with the KDE community.",
+    "who": "Open to everyone",
+    "stipend": "Unpaid",
+    "format": "Remote",
+    "url": "https://mentorship.kde.org/sok/",
+    "guide": "",
+    "action": ""
+  },
+  {
+    "slug": "outreachy",
+    "name": "Outreachy",
+    "description": "Three-month internships for people underrepresented in tech, twice a year.",
+    "who": "18 and over, no past GSoC interns",
+    "stipend": "Paid",
+    "format": "Remote",
+    "url": "https://www.outreachy.org/docs/applicant/",
+    "guide": "",
+    "action": ""
+  }
+]

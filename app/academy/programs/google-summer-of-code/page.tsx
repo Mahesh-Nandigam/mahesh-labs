@@ -1,6 +1,7 @@
 import { External } from "./guide-links";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { programTheme } from "@/components/program-icons";
 import { organizations } from "@/lib/gsoc";
 import { GsocTitle } from "@/components/gsoc-title";
 import Directory from "./directory";
@@ -11,16 +12,18 @@ export const metadata: Metadata = {
   title: "GSoC 2027 for beginners",
   description:
     "Explore open source organizations, compare contribution guides and AI policies, and learn how to make a first contribution for Google Summer of Code.",
-  alternates: { canonical: "/gsoc/2027/" },
+  alternates: { canonical: "/academy/programs/google-summer-of-code/" },
   openGraph: {
     title: "GSoC 2027 for beginners | MaheshLabs",
     description:
       "Explore organizations, setup instructions and AI rules for your first contribution.",
-    url: "/gsoc/2027/",
+    url: "/academy/programs/google-summer-of-code/",
     type: "website",
   },
   twitter: { card: "summary", title: "GSoC 2027 for beginners | MaheshLabs" },
 };
+
+const theme = programTheme("google-summer-of-code");
 
 export default async function Guide({
   searchParams,
@@ -29,10 +32,16 @@ export default async function Guide({
 }) {
   const filters = parseFilters(await searchParams);
   return (
-    <main id="main" className={`wrap ${styles.page}`}>
+    <main id="main" className={`wrap ${theme.hue} ${styles.page}`}>
+      <Link className="back-link" href="/academy/programs/">
+        <span aria-hidden="true">←</span>Programs
+      </Link>
       <div className={styles.hero}>
         <div>
-          <p className={`eyebrow ${styles.kicker}`}>Google Summer of Code</p>
+          <p className={`eyebrow ${styles.kicker}`}>
+            {theme.icon}
+            Google Summer of Code
+          </p>
           <h1>
             <GsocTitle /> <em>for beginners.</em>
           </h1>
@@ -40,7 +49,7 @@ export default async function Guide({
             Find a community, set up a project and make your first contribution.
           </p>
           <div className={styles.links}>
-            <Link href="/gsoc/2027/start/">
+            <Link href="/academy/programs/google-summer-of-code/start/">
               <span className={styles.prelude}>New to open source? </span> Start
               here <span aria-hidden="true">→</span>
             </Link>
@@ -85,7 +94,7 @@ export default async function Guide({
           </a>
           , <a href="https://www.gsocorganizations.dev/">GSoC Organizations</a>{" "}
           and <a href="https://ossium.in/home/gsoc">Ossium</a>.{" "}
-          <Link href="/gsoc/2027/start/#methods">
+          <Link href="/academy/programs/google-summer-of-code/start/#methods">
             How we checked the data →
           </Link>
         </p>

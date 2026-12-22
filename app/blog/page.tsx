@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getBlogPosts } from "@/lib/blog-store";
+import { BlogIcon } from "@/components/navigation-icons";
+import { PageHeading } from "@/components/page-heading";
 import { BlogCards } from "@/components/blog-cards";
 export const metadata: Metadata = {
   title: "The MaheshLabs blog",
@@ -25,16 +27,16 @@ export default async function BlogPage({
     url = (n: number) =>
       `/blog/?${new URLSearchParams({ page: String(n), tag })}`;
   return (
-    <main id="main" className="blog-index wrap">
-      <div className="blog-index-heading">
-        <p className="eyebrow">BEYOND THE CONVERSATION</p>
-        <h1>
-          Ideas worth
-          <br />
-          <em>sitting with.</em>
-        </h1>
-        <p>Notes, lessons, and things we’re figuring out along the way.</p>
-      </div>
+    <main id="main" className="blog-index wrap hue-red">
+      <PageHeading
+        icon={<BlogIcon />}
+        eyebrow="Beyond the conversation"
+        title={
+          <>
+            Ideas worth <em>sitting with.</em>
+          </>
+        }
+      />
       {tags.length > 0 && (
         <nav
           className="blog-tag-filter"
@@ -58,7 +60,7 @@ export default async function BlogPage({
         <BlogCards posts={posts.slice((page - 1) * 9, page * 9)} />
       ) : (
         <section className="blog-empty">
-          <span aria-hidden="true">✳</span>
+          <BlogIcon />
           <h2>The first page is still being written.</h2>
           <p>
             We’ll share our notes here soon. Until then, pull up a conversation.

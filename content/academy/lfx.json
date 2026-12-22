@@ -1,0 +1,5231 @@
+[
+ {
+  "slug": "antrea",
+  "name": "Antrea",
+  "description": "Kubernetes networking based on Open vSwitch.",
+  "repo": "antrea-io/antrea",
+  "logo": "https://avatars.githubusercontent.com/u/56945369?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "Networking",
+   "eBPF",
+   "AI",
+   "CI/CD"
+  ],
+  "mentorships": [
+   {
+    "title": "Compare Antrea BPF generation for PacketCapture to tcpdump / libpcap",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "eBPF",
+     "AI"
+    ],
+    "issue": "https://github.com/antrea-io/antrea/issues/7701",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/39be2843-94f8-4ac6-aa0a-3537631aca86"
+   },
+   {
+    "title": "Improvements to the PacketCapture feature",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Networking"
+    ],
+    "issue": "https://github.com/antrea-io/antrea/issues/6861",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7dc05f9c-b90d-4fe0-bf43-d6bf10ea29a2"
+   },
+   {
+    "title": "Replace Dependabot with Renovate for automatic dependency updates",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "CI/CD"
+    ],
+    "issue": "https://github.com/antrea-io/antrea/issues/7155",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/62d69fd5-6c90-4ba1-b260-a5dc247fc3cf"
+   },
+   {
+    "title": "Support L4 protocol filters in PacketCapture API",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Networking"
+    ],
+    "issue": "https://github.com/antrea-io/antrea/issues/6864",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c1b6fda9-e2e6-41e1-8495-68abe9e980ca"
+   }
+  ]
+ },
+ {
+  "slug": "apicurio-registry",
+  "name": "Apicurio Registry",
+  "description": "An API/Schema registry - stores APIs and Schemas.",
+  "repo": "Apicurio/apicurio-registry",
+  "logo": "https://avatars.githubusercontent.com/u/28107283?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Java",
+   "TypeScript",
+   "React",
+   "SQL",
+   "Design"
+  ],
+  "mentorships": [
+   {
+    "title": "CloudEvents Webhook Notifications for Schema Changes",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Java",
+     "SQL"
+    ],
+    "issue": "https://github.com/Apicurio/apicurio-registry/issues/8426",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f85f019e-f28a-4116-a87f-fe77608b7ac9"
+   },
+   {
+    "title": "Federated AI Agent Search Across Instances",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Java",
+     "TypeScript",
+     "React"
+    ],
+    "issue": "https://github.com/Apicurio/apicurio-registry/issues/8424",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/06ed3695-1b51-4166-a1df-0131887ec4fb"
+   },
+   {
+    "title": "MCP Tool Validation and Compatibility Checking",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Java",
+     "TypeScript",
+     "React"
+    ],
+    "issue": "https://github.com/Apicurio/apicurio-registry/issues/8427",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/764a7403-9878-463f-a12f-9b173c3fd0a7"
+   },
+   {
+    "title": "Prompt Template Playground in the Registry UI",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Java",
+     "TypeScript",
+     "React",
+     "Design"
+    ],
+    "issue": "https://github.com/Apicurio/apicurio-registry/issues/8425",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/20cb824d-ab31-4d28-ae2e-f54c24ebb00e"
+   }
+  ]
+ },
+ {
+  "slug": "cartography",
+  "name": "Cartography",
+  "description": "Cartography is a Python tool that pulls infrastructure assets and their relationships into a Neo4j graph database.",
+  "repo": "cartography-cncf/cartography",
+  "logo": "https://avatars.githubusercontent.com/u/180463937?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Python",
+   "Security",
+   "Machine learning"
+  ],
+  "mentorships": [
+   {
+    "title": "IAM Whatever You Say IAM - GCP and Azure edition",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Python",
+     "Security"
+    ],
+    "issue": "https://github.com/cartography-cncf/cartography/issues/1734",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/28c3d20f-2bb6-42d1-93b5-45bdb33c72bf"
+   },
+   {
+    "title": "Make map of Azure and Google Compute Cloud resources",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Python",
+     "Machine learning",
+     "Security"
+    ],
+    "issue": "https://github.com/cartography-cncf/cartography/issues/1736",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6e60c1da-b78a-40c5-b527-613c00375e72"
+   },
+   {
+    "title": "Fill in missing AWS resource types for CloudGoat scenarios",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Python",
+     "Security"
+    ],
+    "issue": "https://github.com/cartography-cncf/cartography/issues/1552",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/de67557d-4c27-4ca6-9c93-015636d28682"
+   }
+  ]
+ },
+ {
+  "slug": "chaos-mesh",
+  "name": "Chaos Mesh",
+  "description": "A Chaos Engineering Platform for Kubernetes.",
+  "repo": "chaos-mesh/chaos-mesh",
+  "logo": "https://avatars.githubusercontent.com/u/59082378?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "Networking"
+  ],
+  "mentorships": [
+   {
+    "title": "Refactor PodChaos and NetworkChaos E2E Tests into Gherkin-based BDD Scenarios",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/chaos-mesh/chaos-mesh/issues/4902",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/383fa84a-116a-414e-94e9-4e050fc5b6a8"
+   },
+   {
+    "title": "Runtime Fact Checker for Chaos Mesh Experiments",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Networking"
+    ],
+    "issue": "https://github.com/chaos-mesh/chaos-mesh/issues/4903",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3ee1332b-7cdb-4b63-ba02-a4e6a8d67897"
+   }
+  ]
+ },
+ {
+  "slug": "cilium",
+  "name": "Cilium",
+  "description": "eBPF-based networking, security, and observability for Kubernetes.",
+  "repo": "cilium/cilium",
+  "logo": "https://avatars.githubusercontent.com/u/21054566?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Documentation",
+   "JavaScript",
+   "Design",
+   "AI",
+   "React",
+   "Kubernetes"
+  ],
+  "mentorships": [
+   {
+    "title": "Cilium Project Pillar Pages",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Documentation",
+     "Design"
+    ],
+    "issue": "https://github.com/cilium/cilium.io/issues/841",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/854310e3-e1ac-472c-945f-97bb16bc1aca"
+   },
+   {
+    "title": "Evaluate SEO, AEO, and AIO for cilium.io",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "AI",
+     "Documentation"
+    ],
+    "issue": "https://github.com/cilium/cilium.io/issues/633",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ab291439-bfbe-411f-ae31-91e552f01e66"
+   },
+   {
+    "title": "Cilium Technical Outcomes",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "JavaScript",
+     "React",
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/cilium/cilium.io/issues/492",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8c677ed1-cec0-44b7-93aa-60f90ddb7949"
+   }
+  ]
+ },
+ {
+  "slug": "cloudnativepg",
+  "name": "CloudNativePG",
+  "description": "The most popular Kubernetes Operator for PostgreSQL.",
+  "repo": "cloudnative-pg/cloudnative-pg",
+  "logo": "https://avatars.githubusercontent.com/u/100373852?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Kubernetes",
+   "SQL",
+   "Go",
+   "Observability",
+   "Documentation"
+  ],
+  "mentorships": [
+   {
+    "title": "Chaos Testing",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Kubernetes",
+     "Observability",
+     "SQL"
+    ],
+    "issue": "https://github.com/cloudnative-pg/cloudnative-pg/issues/8174",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0858ce07-0c90-47fa-a1a0-95c6762f00ff"
+   },
+   {
+    "title": "Rebuilding CloudNativePG Documentation for Multi-Version Support with Docusaurus",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Kubernetes",
+     "Documentation",
+     "SQL"
+    ],
+    "issue": "https://github.com/cloudnative-pg/cloudnative-pg/issues/8122",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/86a647c1-88c7-474f-b093-6abb58197083"
+   },
+   {
+    "title": "Refresh cnpg-i-hello-world to align with the current state of CNPG-I",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/cloudnative-pg/cnpg-i-hello-world/issues/183",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/cabc7391-4956-42b2-b91c-d261816b7289"
+   },
+   {
+    "title": "Implementing “Declarative Management of PostgreSQL Foreign Data Wrappers” in CloudNativePG",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "SQL"
+    ],
+    "issue": "https://github.com/cloudnative-pg/cloudnative-pg/issues/4683",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/53fa853e-b5fa-4d68-be71-f005c75aea89"
+   }
+  ]
+ },
+ {
+  "slug": "copacetic",
+  "name": "Copacetic",
+  "description": "CLI tool for directly patching container images!",
+  "repo": "project-copacetic/copacetic",
+  "logo": "https://avatars.githubusercontent.com/u/121986893?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Docker"
+  ],
+  "mentorships": [
+   {
+    "title": "Wiz Scanning Support",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "https://github.com/project-copacetic/copacetic/issues/867",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a4839420-3881-46cd-849a-f57784158f49"
+   }
+  ]
+ },
+ {
+  "slug": "drasi",
+  "name": "Drasi",
+  "description": "Detects changes in your data and reacts to them.",
+  "repo": "drasi-project/drasi-platform",
+  "logo": "https://avatars.githubusercontent.com/u/159193111?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Rust",
+   "Docker"
+  ],
+  "mentorships": [
+   {
+    "title": "Drasi for IoT: MQTT Integration and Real-Time Sensor Monitoring",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Rust",
+     "Docker"
+    ],
+    "issue": "https://github.com/drasi-project/drasi-core/issues/155",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/febb9f7b-8516-41b5-8815-770d333ac978"
+   }
+  ]
+ },
+ {
+  "slug": "envoy-gateway",
+  "name": "Envoy Gateway",
+  "description": "Manages Envoy Proxy as a Standalone or Kubernetes-based Application Gateway.",
+  "repo": "envoyproxy/gateway",
+  "logo": "https://avatars.githubusercontent.com/u/30125649?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "Documentation",
+   "Networking"
+  ],
+  "mentorships": [
+   {
+    "title": "Progressive Rollouts of the Envoy Proxy fleet during Envoy Gateway upgrades",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/envoyproxy/gateway/issues/4494",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5c427ca3-19f3-4c66-887c-3a3489893300"
+   },
+   {
+    "title": "Enhancing Envoy Gateway Documentation Using CNCF Tech Docs Analysis Framework",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Kubernetes",
+     "Documentation",
+     "Networking"
+    ],
+    "issue": "https://github.com/envoyproxy/gateway/issues/5203",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2b752e3d-d55b-40de-a702-13b88aff974a"
+   },
+   {
+    "title": "Integrating CNCF Fuzzing Framework for Envoy Gateway",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/envoyproxy/gateway/issues/3124",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/44020e81-1218-49aa-95e0-ee3e03998eb3"
+   }
+  ]
+ },
+ {
+  "slug": "etcd",
+  "name": "etcd",
+  "description": "Distributed reliable key-value store for the most critical data of a distributed system.",
+  "repo": "etcd-io/etcd",
+  "logo": "https://avatars.githubusercontent.com/u/41972792?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go"
+  ],
+  "mentorships": [
+   {
+    "title": "Dive deep into etcd by contributing to the self-Assessment of etcd",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/etcd-io/etcd/issues/21159",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/90bcea22-62eb-4e81-aa0f-89b517b2a620"
+   }
+  ]
+ },
+ {
+  "slug": "flatcar-container-linux",
+  "name": "Flatcar Container Linux",
+  "description": "A minimal, self-updating Linux distribution made for running containers.",
+  "repo": "flatcar/Flatcar",
+  "logo": "https://avatars.githubusercontent.com/u/36193555?v=4&s=96",
+  "last": "2026-12-15",
+  "tags": [
+   "Go",
+   "Linux",
+   "TypeScript",
+   "React",
+   "Observability",
+   "SQL"
+  ],
+  "mentorships": [
+   {
+    "title": "Cloud-Init to Butane YAML config transpiler",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Linux"
+    ],
+    "issue": "https://github.com/flatcar/Flatcar/issues/2226",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5245ead5-180e-4117-92cd-1d3ec075ed97"
+   },
+   {
+    "title": "Nebraska Reporting & Metrics Uplift",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Observability",
+     "SQL"
+    ],
+    "issue": "https://github.com/flatcar/Flatcar/issues/2239",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7be547a2-488d-493f-ab5b-a0ad32fa17d9"
+   }
+  ]
+ },
+ {
+  "slug": "fluid",
+  "name": "Fluid",
+  "description": "Fluid, elastic data abstraction and acceleration for BigData/AI applications in cloud.",
+  "repo": "fluid-cloudnative/fluid",
+  "logo": "https://avatars.githubusercontent.com/u/68415741?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Machine learning",
+   "Kubernetes"
+  ],
+  "mentorships": [
+   {
+    "title": "Design and implement a CLI tool to help easily use Fluid",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Machine learning"
+    ],
+    "issue": "https://github.com/fluid-cloudnative/fluid/issues/5567",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/26709fdd-cf31-4643-ba12-88c0a47530ca"
+   },
+   {
+    "title": "Extend Cache Runtime Interface to Support Full Data Lifecycle and In-Place Operations",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/fluid-cloudnative/fluid/issues/5412",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/44b75328-8f4b-48f0-a4d5-c8c6d5e86a0a"
+   },
+   {
+    "title": "Unify and Modernize Fluid’s Unit Testing Framework and enhance testing coverage",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/fluid-cloudnative/fluid/issues/5407",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/daf54f56-a7e6-48a8-ab9f-45915d05a203"
+   }
+  ]
+ },
+ {
+  "slug": "hami",
+  "name": "HAMi",
+  "description": "Heterogeneous GPU Sharing on Kubernetes.",
+  "repo": "Project-HAMi/HAMi",
+  "logo": "https://avatars.githubusercontent.com/u/157583413?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Kubernetes",
+   "C++",
+   "C",
+   "Linux",
+   "Go",
+   "Docker",
+   "Security",
+   "Observability"
+  ],
+  "mentorships": [
+   {
+    "title": "Fix GPU Memory Isolation for Child and SSH Processes",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "C++",
+     "C",
+     "Kubernetes",
+     "Docker",
+     "Linux",
+     "Security"
+    ],
+    "issue": "https://github.com/Project-HAMi/HAMi/issues/2125",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e5e55e8c-fab1-4453-9d49-a4a5e013c4c5"
+   },
+   {
+    "title": "HAMi GPU Observability: Metrics and Dashboards",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Observability"
+    ],
+    "issue": "https://github.com/Project-HAMi/HAMi/issues/2126",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/dd302799-03ec-4184-b289-4d59a41fe7ed"
+   },
+   {
+    "title": "HAMi GPU Sharing Workshop and Documentation",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/Project-HAMi/website/issues/656",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ab5693b7-9759-48e2-b609-f48af6b82206"
+   },
+   {
+    "title": "Reduce HAMi-core Initialization Lock Contention",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "C++",
+     "C",
+     "Linux"
+    ],
+    "issue": "https://github.com/Project-HAMi/HAMi/issues/1662",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ce2ebae3-6936-409d-a9d7-c98b109ec814"
+   }
+  ]
+ },
+ {
+  "slug": "harbor",
+  "name": "Harbor",
+  "description": "A container registry that stores, signs, and scans images.",
+  "repo": "goharbor/harbor",
+  "logo": "https://avatars.githubusercontent.com/u/40275816?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Docker",
+   "Kubernetes",
+   "Security",
+   "Helm"
+  ],
+  "mentorships": [
+   {
+    "title": "Air-Gapped Peer-to-Peer Image Proxying in Harbor-Satellite",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "https://github.com/container-registry/harbor-satellite/issues/542",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/65f18185-8b71-4b12-bccf-478a50896c16"
+   },
+   {
+    "title": "Harbor CLI: Bubbletea v2 TUI Refactor and OIDC Device-Flow Login",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/goharbor/harbor-cli/issues/821",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/007ce352-4c84-441c-9665-5f2fdc4ffb42"
+   },
+   {
+    "title": "Harbor Satellite: Ground Control CLI and Kubernetes Fleet Operator",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Helm"
+    ],
+    "issue": "https://github.com/container-registry/harbor-satellite/issues/375",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0d89fb23-337d-45a1-a108-23424efa2bf8"
+   },
+   {
+    "title": "Harbor CLI",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/89a4b97d-77c7-4b57-907b-6bc746389b87"
+   },
+   {
+    "title": "Harbor Satellite",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6e2de11e-5baf-4c55-b3ea-4bec95e16fc2"
+   },
+   {
+    "title": "Harbor Satellite - Hardware-Backed Zero-Trust Device Identity via PARSEC",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Docker",
+     "Security"
+    ],
+    "issue": "https://github.com/container-registry/harbor-satellite/issues/327",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b0ef2748-ab96-4c81-b824-14a400c29b5c"
+   },
+   {
+    "title": "Extend Harbor's Pluggable Scanner API for Runtime Behavior Profiles",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Docker",
+     "Security"
+    ],
+    "issue": "https://github.com/goharbor/pluggable-scanner-spec/issues/22",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f6cffefc-f326-4313-bc1d-3f44111c2938"
+   },
+   {
+    "title": "Harbor CLI - System Settings and Configuration",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/goharbor/harbor-cli/issues/450",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/19eb2e9d-df35-4a19-a0dd-cf42103a9a5d"
+   },
+   {
+    "title": "Harbor Satellite: Implementing a Eventing System for Satellite",
+    "year": 2025,
+    "term": 3,
+    "tags": [],
+    "issue": "https://github.com/goharbor/harbor/issues/21986",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/98096893-507a-4c78-a46a-e7541b441e2d"
+   },
+   {
+    "title": "Harbor Satellite: Q&A and Docs",
+    "year": 2025,
+    "term": 3,
+    "tags": [],
+    "issue": "https://github.com/goharbor/harbor/issues/21959",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/efdf193a-727e-4183-9f12-d72857922e2f"
+   },
+   {
+    "title": "Harbor CLI",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/goharbor/harbor-cli/issues/450",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0d80c83f-259b-46e7-98af-47406891649a"
+   },
+   {
+    "title": "Harbor Satellite: Implementing a Eventing System for Satellite",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/goharbor/harbor/issues/21986",
+    "url": ""
+   },
+   {
+    "title": "Implementing Ground Control for Harbor Satellite",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/goharbor/harbor/issues/21959",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c445172e-5a5f-41f9-b4eb-89cbfe2f3434"
+   },
+   {
+    "title": "Harbor CLI",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/goharbor/harbor-cli/issues/315",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/769b7e87-f2f5-4532-b247-392b1897ea50"
+   },
+   {
+    "title": "Harbor Satellite",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "https://github.com/goharbor/harbor/issues/21469",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ff3431c0-3cb1-4c07-bd10-21a8e495c897"
+   }
+  ]
+ },
+ {
+  "slug": "headlamp",
+  "name": "Headlamp",
+  "description": "A Kubernetes web UI that is fully-featured, user-friendly and extensible.",
+  "repo": "kubernetes-sigs/headlamp",
+  "logo": "https://avatars.githubusercontent.com/u/36015203?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "TypeScript",
+   "Kubernetes",
+   "React",
+   "Design",
+   "Go",
+   "Observability",
+   "Shell"
+  ],
+  "mentorships": [
+   {
+    "title": "Adding Dynamic Resource Allocation (DRA) to Headlamp",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/4831",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d5b57a08-b6b6-4818-9a66-880544d4a7e9"
+   },
+   {
+    "title": "Improving Kueue plugin for Headlamp",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/headlamp-k8s/plugins/issues/937",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e5ab53ad-037e-4ca2-8246-58bf48d826ec"
+   },
+   {
+    "title": "Knative eventing and other improvements",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design"
+    ],
+    "issue": "https://github.com/headlamp-k8s/plugins/issues/922",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f02e7ef7-4c89-4da4-9e2c-ccf14ace2af5"
+   },
+   {
+    "title": "Kyverno Policy Visualization & Operational Improvements",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design",
+     "Observability"
+    ],
+    "issue": "https://github.com/headlamp-k8s/plugins/issues/938",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/db537dd6-3ea7-49d0-9a53-f0b4ad772add"
+   },
+   {
+    "title": "Velero Backup Management Plugin",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design"
+    ],
+    "issue": "https://github.com/headlamp-k8s/plugins/issues/939",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6ae7ef5c-c090-4c08-b4b8-f13d8f6aed9e"
+   },
+   {
+    "title": "Kubernetes Headlamp UI: UX Audit and Design Improvements for Plugins",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/3233",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4d736149-aa95-4f31-b01c-a54c754614d0"
+   },
+   {
+    "title": "Kubernetes UI Headlamp Plugin: Karpenter Autoscaling Insights and Management",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/3231",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5ca70394-f568-4bbf-a88d-4e5af8b235cf"
+   },
+   {
+    "title": "Kubernetes UI Headlamp: Gateway API Service Mesh Visualization",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/2798",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/62e272ef-e950-45dd-9c57-71d216d22ed2"
+   },
+   {
+    "title": "Kubernetes UI Headlamp: Implement Kubernetes API Caching, Pagination, and Search",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/3230",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1b9a4a99-2d92-4c1a-ac34-7fe554bf6393"
+   },
+   {
+    "title": "Headlamp: Build Plugin Installation Container",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "TypeScript",
+     "Kubernetes",
+     "Shell"
+    ],
+    "issue": "https://github.com/headlamp-k8s/headlamp/issues/2787",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/992fc67e-ff9e-41fd-8062-28ec8733903f"
+   },
+   {
+    "title": "Headlamp: Instrument with OpenTelemetry",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "TypeScript"
+    ],
+    "issue": "https://github.com/headlamp-k8s/headlamp/issues/2799",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d961bfc7-00e1-4c05-bf1a-f9c7ddf1756a"
+   },
+   {
+    "title": "Headlamp: Make a Headlamp plugin for KEDA",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/headlamp-k8s/headlamp/issues/2791",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ceebb991-978f-4782-8435-195637f433aa"
+   }
+  ]
+ },
+ {
+  "slug": "inspektor-gadget",
+  "name": "Inspektor Gadget",
+  "description": "Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.",
+  "repo": "inspektor-gadget/inspektor-gadget",
+  "logo": "https://avatars.githubusercontent.com/u/111520143?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "eBPF",
+   "Documentation",
+   "Rust",
+   "WebAssembly",
+   "C"
+  ],
+  "mentorships": [
+   {
+    "title": "[PM Mentorship] Traceloop GTM Strategy and Execution",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Documentation"
+    ],
+    "issue": "https://github.com/inspektor-gadget/inspektor-gadget/issues/4417",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a5f01d86-252f-48c2-90b7-c616dc5072d8"
+   },
+   {
+    "title": "Building gadgets with Rust",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Rust",
+     "eBPF",
+     "WebAssembly"
+    ],
+    "issue": "https://github.com/inspektor-gadget/inspektor-gadget/issues/3950",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/42dd5a60-47f9-4f7c-b895-49ce6c81a59a"
+   },
+   {
+    "title": "Implementing unit tests",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/inspektor-gadget/inspektor-gadget/issues/3835",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d3a1a899-1ca0-4e10-a402-01ef6fde26f2"
+   },
+   {
+    "title": "Inspekting and analysing gadgets",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "eBPF"
+    ],
+    "issue": "https://github.com/inspektor-gadget/inspektor-gadget/issues/3387",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a6d66c40-3d12-4fa4-88bf-18574f6b4ec0"
+   }
+  ]
+ },
+ {
+  "slug": "istio",
+  "name": "Istio",
+  "description": "Connect, secure, control, and observe services.",
+  "repo": "istio/istio",
+  "logo": "https://avatars.githubusercontent.com/u/23534644?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Shell",
+   "Kubernetes",
+   "Networking",
+   "Rust"
+  ],
+  "mentorships": [
+   {
+    "title": "Expand testing for Multi-Cluster in Ambient",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Networking"
+    ],
+    "issue": "https://github.com/istio/istio/issues/56228",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/958b17bf-e4f2-42fc-a7f3-01d95c53ee73"
+   },
+   {
+    "title": "Update documentation CMS build pipeline",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Shell"
+    ],
+    "issue": "https://github.com/istio/istio.io/issues/16491",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3c42c0b6-cd32-42ca-b32e-1865f42a9f21"
+   },
+   {
+    "title": "Implement new site search",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Shell"
+    ],
+    "issue": "https://github.com/istio/istio.io/issues/15464",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a8165dc1-fb52-40ca-bd1f-862a5176df98"
+   },
+   {
+    "title": "Improve documentation build infrastructure",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Shell"
+    ],
+    "issue": "https://github.com/istio/istio.io/issues/15463",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2fe99eb2-abc3-454f-b80a-ffd336fa2788"
+   },
+   {
+    "title": "Support TLS for Istio metrics endpoints",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Rust",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/istio/istio/issues/54760",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/9b1a1e87-2757-4f4f-aa58-49d55fc07b16"
+   }
+  ]
+ },
+ {
+  "slug": "jaeger",
+  "name": "Jaeger",
+  "description": "CNCF Jaeger, a Distributed Tracing Platform.",
+  "repo": "jaegertracing/jaeger",
+  "logo": "https://avatars.githubusercontent.com/u/28545596?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "React",
+   "Go",
+   "TypeScript",
+   "Observability",
+   "Machine learning",
+   "AI",
+   "JavaScript",
+   "Kubernetes"
+  ],
+  "mentorships": [
+   {
+    "title": "Benchmarking the AI Assistant's MCP Tools and Skills",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Python",
+     "TypeScript",
+     "Docker",
+     "Machine learning",
+     "AI",
+     "Observability"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger/issues/9135",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/72e84a43-6be8-4967-a077-53e06b769096"
+   },
+   {
+    "title": "OpenTelemetry-Native Query and State Layers Migration",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Observability"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger-ui/issues/4278",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/36d66a45-bf3f-4bd2-8032-438436557e11"
+   },
+   {
+    "title": "AI-Powered Trace Analysis: Phase 2 - Self-Service \"Skills\" Framework",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Machine learning",
+     "AI",
+     "Observability"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger/issues/8440",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4f36fd67-e77b-4c40-91be-1d3150ad34f9"
+   },
+   {
+    "title": "Jaeger for GenAI Observability: Specialized Trace Visualization",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Machine learning",
+     "AI",
+     "Observability"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger/issues/8401",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/46a525b2-568b-4aff-8156-459c8600c759"
+   },
+   {
+    "title": "AI-Powered Trace Analysis with Local LLM Support",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "JavaScript",
+     "React",
+     "Machine learning",
+     "AI",
+     "Observability"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger/issues/7832",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/27ef67ba-24a4-4683-872e-d56bcc11d66a"
+   },
+   {
+    "title": "Upgrading Core Routing and State Management in Jaeger UI",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "JavaScript",
+     "TypeScript",
+     "React"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger-ui/issues/3313",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d13df7c9-06d3-4589-bef8-c13e5c79c2a2"
+   },
+   {
+    "title": "Next-Generation Jaeger Demo with OpenTelemetry and OpenSearch (2025 Term 3)",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Kubernetes",
+     "Security"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger/issues/7327",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/216f0f5d-6a7a-45f1-9592-2336ce734b2c"
+   },
+   {
+    "title": "Jaeger demo on Kubernetes",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Kubernetes",
+     "Security"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger/issues/7115",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/14c5fcdd-61b9-40a1-8a10-27a1bba76b3d"
+   },
+   {
+    "title": "Upgrade Jaeger-UI to React v19",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "JavaScript",
+     "React",
+     "Design"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger-ui/issues/2764",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6816e614-2e9e-492e-9d28-c91506cde073"
+   },
+   {
+    "title": "Jaeger: Upgrade Storage Backends to V2 Storage API",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger/issues/6458",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5ce2b62c-94a9-44e9-95bc-b83a13c0a0e6"
+   },
+   {
+    "title": "Upgrade charts and graphs in Jaeger UI",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "JavaScript",
+     "TypeScript",
+     "React"
+    ],
+    "issue": "https://github.com/jaegertracing/jaeger-ui/issues/2534",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/48ebfb59-eab7-4d22-8373-30a0bbfb12f7"
+   }
+  ]
+ },
+ {
+  "slug": "kagent",
+  "name": "kagent",
+  "description": "Build and run AI agents on Kubernetes.",
+  "repo": "kagent-dev/kagent",
+  "logo": "https://avatars.githubusercontent.com/u/195942545?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Python",
+   "Kubernetes",
+   "Docker",
+   "Machine learning",
+   "AI",
+   "Go"
+  ],
+  "mentorships": [
+   {
+    "title": "Building cloud native agents for Kagent",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Python",
+     "Kubernetes",
+     "Docker",
+     "Machine learning",
+     "AI"
+    ],
+    "issue": "https://github.com/kagent-dev/kagent/issues/662",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/cda38f44-e4b4-4f86-8b5a-a89bc08ac34a"
+   }
+  ]
+ },
+ {
+  "slug": "karmada",
+  "name": "Karmada",
+  "description": "Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration.",
+  "repo": "karmada-io/karmada",
+  "logo": "https://avatars.githubusercontent.com/u/74165798?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "Documentation",
+   "CI/CD",
+   "Shell",
+   "React",
+   "Python",
+   "AI"
+  ],
+  "mentorships": [
+   {
+    "title": "Build Karmada Agent Skills",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Python",
+     "Kubernetes",
+     "AI",
+     "Documentation",
+     "CI/CD",
+     "Shell"
+    ],
+    "issue": "https://github.com/karmada-io/community/issues/190",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/12821d1d-9528-4cf3-ac3c-d57a6b585599"
+   },
+   {
+    "title": "Enhance Karmada's Quick Start Experience and Incorporate macOS Support",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Documentation",
+     "CI/CD",
+     "Shell"
+    ],
+    "issue": "https://github.com/karmada-io/community/issues/170",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/28f6a413-4190-40bd-9226-cdce5767e210"
+   },
+   {
+    "title": "OmniControl for Karmada Dashboard",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "React",
+     "Kubernetes",
+     "Documentation",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/karmada-io/dashboard/issues/227",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2fc906da-cc46-4606-8b8d-600b47ff0a95"
+   },
+   {
+    "title": "Protect Karmada Component Flags from Unexpected Changes",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Documentation",
+     "CI/CD",
+     "Shell"
+    ],
+    "issue": "https://github.com/karmada-io/community/issues/170",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/cb8a5f0e-fdd4-4e6d-b937-b98b2c80381e"
+   },
+   {
+    "title": "Support RayCluster and RayJob in Karmada via Default Resource Interpreters",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/karmada-io/karmada/issues/6588",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/cf5e8dff-48ec-4ce6-ad92-cfb963f2d6b1"
+   },
+   {
+    "title": "Support TFJob and PyTorchJob in Karmada via Default Resource Interpreters",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/karmada-io/karmada/issues/6586",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5b276804-9268-44c8-b339-1699c04397eb"
+   },
+   {
+    "title": "Support TrainJob and SparkApplication in Karmada via Default Resource Interpreters",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/karmada-io/karmada/issues/6587",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/10cff3a7-3993-450f-a385-ebbcbf923805"
+   },
+   {
+    "title": "Support Volcano Job and Notebook in Karmada via Default Resource Interpreters",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/karmada-io/karmada/issues/6589",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1419023b-5f92-49af-a550-8cc25dc85290"
+   },
+   {
+    "title": "Implement multi-cluster management in the Karmada dashboard",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/karmada-io/dashboard/issues/182",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4fb84d25-bcc0-4190-a233-760ef0b22797"
+   },
+   {
+    "title": "Karmada Self-Signed Certificate Content Standardization",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/karmada-io/karmada/issues/6091",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8d2d522f-8838-4baa-9be4-d13dab30289b"
+   }
+  ]
+ },
+ {
+  "slug": "kcl",
+  "name": "KCL",
+  "description": "A configuration language with validation built in.",
+  "repo": "kcl-lang/kcl",
+  "logo": "https://avatars.githubusercontent.com/u/118160501?v=4&s=96",
+  "last": "2026-12-08",
+  "tags": [
+   "Rust",
+   "Go"
+  ],
+  "mentorships": [
+   {
+    "title": "A test framework developed for the KCL package management tool",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Rust"
+    ],
+    "issue": "https://github.com/kcl-lang/kpm/issues/593",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b9fafd6f-194a-48c8-be37-05a644b00b6d"
+   },
+   {
+    "title": "KPM & LSP Integrated",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Rust"
+    ],
+    "issue": "https://github.com/kcl-lang/kcl/issues/1847",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/012a9fb4-286b-4a76-ad7a-2de644427109"
+   }
+  ]
+ },
+ {
+  "slug": "kgateway",
+  "name": "kgateway",
+  "description": "The Cloud-Native API Gateway and AI Gateway.",
+  "repo": "kgateway-dev/kgateway",
+  "logo": "https://avatars.githubusercontent.com/u/186092512?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Kubernetes",
+   "Go",
+   "Documentation",
+   "Rust",
+   "AI",
+   "Python",
+   "Networking"
+  ],
+  "mentorships": [
+   {
+    "title": "Documentation improvements for OIDC and JWT IdPs integrations",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/kgateway-dev/kgateway.dev/issues/725",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/13040ac0-7b51-48c1-bcd9-8e4e0cf4a905"
+   },
+   {
+    "title": "Add support for Chaos Engineering/Fault Injection",
+    "year": 2026,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/kgateway-dev/kgateway/issues/11188",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b8acc432-094a-431a-877a-97f209893672"
+   },
+   {
+    "title": "Ecosystem Integrations & Tutorials for kgateway's AI Gateway",
+    "year": 2026,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/kgateway-dev/kgateway.dev/issues/606",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1c354620-3475-474a-9641-a0a93f6961cf"
+   },
+   {
+    "title": "Modernize and improve kgateway end-to-end testing",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kgateway-dev/kgateway/issues/13351",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4343c10e-7c14-416f-b26b-6094312aa397"
+   },
+   {
+    "title": "Improve kgateway ecosystem integrations documentation",
+    "year": 2025,
+    "term": 3,
+    "tags": [],
+    "issue": "https://github.com/kgateway-dev/kgateway.dev/issues/327",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1badb86d-1aa1-4879-9399-3bb459f2aa0e"
+   },
+   {
+    "title": "kgateway, agentgateway, and observability improvements",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Rust",
+     "Kubernetes",
+     "AI"
+    ],
+    "issue": "https://github.com/kgateway-dev/kgateway/issues/11818",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0a9d8439-6c3b-49f6-8167-503f05161b43"
+   },
+   {
+    "title": "Mission: Scale Possible! Build Automated Scale Tests for kgateway",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/kgateway-dev/kgateway/issues/11210",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d713bc73-3257-4d21-b533-97e0ccadf7bb"
+   },
+   {
+    "title": "OpenTelemetry is an AI Gateway’s Best Friend: Extending Observability to kgateway’s AI Extensions",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Python",
+     "Kubernetes",
+     "Networking"
+    ],
+    "issue": "https://github.com/kgateway-dev/kgateway/issues/11177",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/347952bc-15c6-48f7-9c4e-aad7dffb3817"
+   }
+  ]
+ },
+ {
+  "slug": "kmesh",
+  "name": "Kmesh",
+  "description": "High Performance ServiceMesh Data Plane Based on eBPF and Programmable Kernel.",
+  "repo": "kmesh-net/kmesh",
+  "logo": "https://avatars.githubusercontent.com/u/139313052?v=4&s=96",
+  "last": "2026-12-04",
+  "tags": [
+   "Go",
+   "eBPF",
+   "Rust",
+   "Kubernetes",
+   "JavaScript",
+   "Docker",
+   "C",
+   "AI"
+  ],
+  "mentorships": [
+   {
+    "title": "Develop MCP Server for AI-Native Kmesh Service Mesh Management",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Rust",
+     "Kubernetes",
+     "AI"
+    ],
+    "issue": "https://github.com/kmesh-net/kmesh/issues/1800",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/267f9270-0d36-4999-bdf5-c942b95c8e7a"
+   },
+   {
+    "title": "Integrating Kmesh into Headlamp UI",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kmesh-net/kmesh/issues/1658",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c5b8d1fa-b75a-4f88-a63b-e6487dc7e39b"
+   },
+   {
+    "title": "Kmesh supports multi-clusters",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "https://github.com/kmesh-net/kmesh/issues/1570",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/78522dca-df54-4fc6-a9f2-1ae05af77789"
+   },
+   {
+    "title": "Optimize long connection load balance and support more load balance algorithm",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "https://github.com/kmesh-net/kmesh/issues/1571",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2df8e950-a1cc-4c2b-9cbe-15574ce001ad"
+   },
+   {
+    "title": "Improving Ipsec's Stability and Ease of Use",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "C",
+     "eBPF",
+     "Networking"
+    ],
+    "issue": "https://github.com/kmesh-net/kmesh/issues/1457",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a72ca16e-c309-45b3-a2fe-40bdd5e8e754"
+   },
+   {
+    "title": "Kmesh Orion replace waypopint",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Rust"
+    ],
+    "issue": "https://github.com/kmesh-net/kmesh/issues/1450",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/532690f7-802d-488e-a5e6-2e4ba532d189"
+   },
+   {
+    "title": "Add the Kmesh e2e Test",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/kmesh-net/kmesh/issues/1210",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2a955954-1a86-4835-be29-f4c70bfd77d2"
+   },
+   {
+    "title": "Kmesh eBPF unit test",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "C",
+     "eBPF"
+    ],
+    "issue": "https://github.com/kmesh-net/kmesh/issues/1209",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/58b458ba-6be0-4dd9-b194-bfe6f98d2a2c"
+   },
+   {
+    "title": "Metrics for TCP Long Connection",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "eBPF"
+    ],
+    "issue": "https://github.com/kmesh-net/kmesh/issues/1211",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c5dadaed-445e-4a74-825b-3e2f1a8b2be1"
+   },
+   {
+    "title": "Re-design and implement the Kmesh website",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "JavaScript"
+    ],
+    "issue": "https://github.com/kmesh-net/website/issues/115",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6269bdd1-1004-465c-bbdc-6a230988c899"
+   }
+  ]
+ },
+ {
+  "slug": "knative",
+  "name": "Knative",
+  "description": "Kubernetes-based, scale-to-zero, request-driven compute.",
+  "repo": "knative/serving",
+  "logo": "https://avatars.githubusercontent.com/u/35583233?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Design",
+   "Python",
+   "Kubernetes",
+   "Machine learning",
+   "AI",
+   "CI/CD",
+   "Documentation"
+  ],
+  "mentorships": [
+   {
+    "title": "End-to-End Agentic Workflow for Serverless Functions",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Python",
+     "Kubernetes",
+     "Machine learning",
+     "AI",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/knative/func/issues/3646",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/26086dfb-1c88-487c-a2de-e11cfc857c1a"
+   },
+   {
+    "title": "Enhancing the Knative Educational Game with Advanced EDA Patterns and Web Deployment",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Design"
+    ],
+    "issue": "https://github.com/knative-extensions/educational-game/issues/52",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/414b7749-fe19-4874-a260-b6017c2c3242"
+   },
+   {
+    "title": "Enhancing the Knative func CLI Experience",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Documentation",
+     "Design"
+    ],
+    "issue": "https://github.com/knative/ux/issues/196",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/42557ffb-deb4-4b9f-a0b2-78f7f397216c"
+   },
+   {
+    "title": "Design and Implement Levels for Educational Game",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/knative-extensions/educational-game/issues/8",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/58392ddd-4d5a-491e-9b09-6035aa4c907e"
+   }
+  ]
+ },
+ {
+  "slug": "koordinator",
+  "name": "Koordinator",
+  "description": "A QoS-based scheduling system brings optimal layout and status to workloads such as microservices, web services, big data jobs, AI jobs, etc.",
+  "repo": "koordinator-sh/koordinator",
+  "logo": "https://avatars.githubusercontent.com/u/101698007?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "CI/CD",
+   "Shell",
+   "WebAssembly"
+  ],
+  "mentorships": [
+   {
+    "title": "End-to-End Performance and Scalability Test Harness for Koordinator Scheduler",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "CI/CD",
+     "Shell"
+    ],
+    "issue": "",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ffaf5547-3e90-42e5-a136-d9bc2e80c001"
+   },
+   {
+    "title": "Fragmentation-Aware Rescheduling and Scale-Down Binpack for Koordinator",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/koordinator-sh/koordinator/issues/2332",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/448a259f-07a9-4e1e-94c2-d9994396498d"
+   },
+   {
+    "title": "Native Support for AI Agent Orchestration and High-Concurrency Sandbox Scheduling",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "WebAssembly"
+    ],
+    "issue": "https://github.com/koordinator-sh/koordinator/issues/2879",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ad7652bf-cf72-4f6b-b26c-93ea4e8fb48a"
+   },
+   {
+    "title": "Plugin-level Cache and Nominator Shared Across Scheduler Profiles",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/koordinator-sh/koordinator/issues/2749",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f4a8321c-4135-49df-bbfc-e8b297bb4b73"
+   }
+  ]
+ },
+ {
+  "slug": "krkn",
+  "name": "Krkn",
+  "description": "Chaos and resiliency testing tool for Kubernetes with a focus on improving performance under failure conditions. A CNCF sandbox project.",
+  "repo": "krkn-chaos/krkn",
+  "logo": "https://avatars.githubusercontent.com/u/155478418?v=4&s=96",
+  "last": "2026-12-11",
+  "tags": [
+   "Python",
+   "Kubernetes",
+   "Machine learning",
+   "Docker",
+   "AI",
+   "CI/CD",
+   "Observability",
+   "Go"
+  ],
+  "mentorships": [
+   {
+    "title": "Automated Documentation Sync Bot for Krkn-Chaos Projects",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Python",
+     "Machine learning",
+     "AI",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/krkn-chaos/website/issues/320",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5b44929d-7570-43a7-80ea-474062b813fb"
+   },
+   {
+    "title": "Dynamic Cluster-Aware Configuration Generation for Krkn-AI",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Python",
+     "Kubernetes",
+     "Observability"
+    ],
+    "issue": "https://github.com/krkn-chaos/krkn-ai/issues/188",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b89f3736-7588-4e64-9040-1235ed77155a"
+   },
+   {
+    "title": "Enhancing Krkn-AI Result Analysis with Interactive Visualization and Insights",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Python",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/krkn-chaos/krkn-ai/issues/74",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3a44c772-0447-4094-a5d3-dac1d41c3ab4"
+   },
+   {
+    "title": "Natural Language–Based Chaos Scenario Discovery",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Python",
+     "Docker",
+     "Machine learning"
+    ],
+    "issue": "https://github.com/krkn-chaos/krkn/issues/1051",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4550c85f-2451-47bd-9873-94b60f9cf701"
+   },
+   {
+    "title": "Implementing the resiliency score feature",
+    "year": 2025,
+    "term": 3,
+    "tags": [],
+    "issue": "https://github.com/krkn-chaos/krkn/issues/125",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e3a6c68a-d3c5-414d-91a2-3681f4bc4473"
+   },
+   {
+    "title": "Chaos scenario rollback feature",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Python",
+     "Kubernetes",
+     "Docker"
+    ],
+    "issue": "https://github.com/krkn-chaos/krkn/issues/804",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/92e42a9c-fc0a-46bf-8ca7-69ad673dcce0"
+   }
+  ]
+ },
+ {
+  "slug": "kuadrant",
+  "name": "Kuadrant",
+  "description": "Policies for securing and controlling traffic through Kubernetes gateways.",
+  "repo": "Kuadrant/mcp-gateway",
+  "logo": "https://avatars.githubusercontent.com/u/78971243?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "AI",
+   "Networking",
+   "TypeScript",
+   "React"
+  ],
+  "mentorships": [
+   {
+    "title": "Implement AccessPolicy CRD for tool-level authorization in the Kuadrant agentic gateway",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "AI",
+     "Networking"
+    ],
+    "issue": "https://github.com/Kuadrant/mcp-gateway/issues/804",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d6231715-be24-40f0-b2a5-1b66652eb835"
+   },
+   {
+    "title": "Investigate and prototype A2A protocol support in the Kuadrant agentic gateway project",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "AI",
+     "Networking"
+    ],
+    "issue": "https://github.com/Kuadrant/mcp-gateway/issues/766",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/530ba5e1-d3ac-4cbc-bad1-824683e97d1a"
+   },
+   {
+    "title": "Investigate native Envoy MCP filter as replacement for ext-proc parsing in the Kuadrant agentic gateway",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "AI",
+     "Networking"
+    ],
+    "issue": "https://github.com/Kuadrant/mcp-gateway/issues/809",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1acff18b-c4da-4166-9a79-ceb8a8ad112b"
+   },
+   {
+    "title": "Transform Kuadrant Policy YAML Editors into Interactive Form Views",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/Kuadrant/kuadrant-console-plugin/issues/378",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/02638e62-0bba-40d9-bf8e-345b8ca46930"
+   }
+  ]
+ },
+ {
+  "slug": "kube-burner",
+  "name": "kube-burner",
+  "description": "Kubernetes performance and scale test orchestration framework written in golang.",
+  "repo": "kube-burner/kube-burner",
+  "logo": "https://avatars.githubusercontent.com/u/152512373?v=4&s=96",
+  "last": "2026-12-15",
+  "tags": [
+   "Go",
+   "Kubernetes"
+  ],
+  "mentorships": [
+   {
+    "title": "Enhancements around k8s performance testing",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kube-burner/kube-burner/issues/1079",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8f651e4b-a0bf-468a-ab2b-a8167bd85e87"
+   },
+   {
+    "title": "Enhancements around k8s performance testing",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/fa247b88-8f80-4b1e-97b3-903ae3ea2be5"
+   }
+  ]
+ },
+ {
+  "slug": "kubearmor",
+  "name": "KubeArmor",
+  "description": "Runtime Security Enforcement System. Workload hardening/sandboxing and implementing least-permissive policies made easy leveraging LSMs (LSM-BPF, AppArmor).",
+  "repo": "kubearmor/KubeArmor",
+  "logo": "https://avatars.githubusercontent.com/u/86793284?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "CI/CD"
+  ],
+  "mentorships": [
+   {
+    "title": "KubeArmor Supply Chain Security with SLSA Level 3 Compliance and OpenSSF Scorecard Hardening",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubearmor/KubeArmor/issues/1164",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7fbac80e-bc33-4362-81fa-47950ef45bb2"
+   },
+   {
+    "title": "KubeArmor Observability Spectrum Enhancement",
+    "year": 2025,
+    "term": 3,
+    "tags": [],
+    "issue": "https://github.com/kubearmor/KubeArmor/issues/1902",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ca9220f2-1d8d-4977-80fd-068a6f756cc6"
+   },
+   {
+    "title": "KubeArmor Unit Test Coverage Audit",
+    "year": 2025,
+    "term": 3,
+    "tags": [],
+    "issue": "https://github.com/kubearmor/KubeArmor/issues/2130",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c0ae5caa-3c82-4b4a-8890-703278ca7fda"
+   },
+   {
+    "title": "Providing Zero-Trust policies for popular workloads",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubearmor/KubeArmor/issues/1959",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5f7ef24a-a57b-477d-940f-9989f1bec481"
+   }
+  ]
+ },
+ {
+  "slug": "kubeedge",
+  "name": "KubeEdge",
+  "description": "Kubernetes Native Edge Computing Framework.",
+  "repo": "kubeedge/kubeedge",
+  "logo": "https://avatars.githubusercontent.com/u/41812520?v=4&s=96",
+  "last": "2026-11-28",
+  "tags": [
+   "Python",
+   "Go",
+   "Machine learning",
+   "AI",
+   "Kubernetes",
+   "Linux",
+   "Docker",
+   "CI/CD"
+  ],
+  "mentorships": [
+   {
+    "title": "Comprehensive Example Restoration for KubeEdge Ianvs: Phase IV",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Python",
+     "Machine learning",
+     "AI"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/230",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0a346d47-1eff-480c-990d-fa8bf6d9e24a"
+   },
+   {
+    "title": "Enable RuntimeClass and Confidential Containers on KubeEdge",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Docker",
+     "Linux"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/7106",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ef5b6ae6-99be-42e0-aeae-897684b0e9c8"
+   },
+   {
+    "title": "KubeEdge-Ianvs Simulation Sandbox: Environment-Isolated Execution",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Python",
+     "Kubernetes",
+     "Docker",
+     "Linux",
+     "Machine learning",
+     "AI"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/348",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0aca7087-4985-4d22-a7c2-b8d5845e962b"
+   },
+   {
+    "title": "Modernize KubeEdge Controllers and Admission Webhooks",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Docker",
+     "Linux",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/7105",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/104f564b-8f94-436b-b52e-8915ff290ef9"
+   },
+   {
+    "title": "Building an Edge-Cloud Collaborative Framework for Embodied AI Applications with KubeEdge",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Python",
+     "Kubernetes",
+     "AI"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6755",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6cc78cc8-721d-4ea9-9cbf-59f31fd02f25"
+   },
+   {
+    "title": "Comprehensive Example Restoration for KubeEdge Ianvs: Phase III",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Python",
+     "Machine learning",
+     "AI"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/230",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/123576ab-9c3a-4c63-a1b0-4f35c41845f2"
+   },
+   {
+    "title": "Enabling Edge-Native Inference for Lightweight Large Language Models with KubeEdge",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Python",
+     "Kubernetes",
+     "Machine learning",
+     "AI"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6756",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4e2c706d-5a79-4816-acd8-8d5ca643a88a"
+   },
+   {
+    "title": "Exploring AI PCs as KubeEdge-Managed Edge Nodes for Intelligent Workload Orchestration",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Python",
+     "Kubernetes",
+     "AI"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6757",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/39438a1c-0d94-41d6-9363-d5901f85cae8"
+   },
+   {
+    "title": "Exploring Alternatives to iptableManager: Optimizing Edge-Cloud Request Forwarding via Apiserver Redirection to cloudcore",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6754",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/9838c889-671f-4b1e-a17f-d1a4c4f9279e"
+   },
+   {
+    "title": "Batch Enable/Disable of EdgeHub on Edge Nodes via kubeedge/keadm",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6609",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e7dd489f-a50e-4dd7-aad2-174112862118"
+   },
+   {
+    "title": "Cloud-Edge Simulation Benchmark for LLM Speculative Decoding in KubeEdge-Ianvs",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Python",
+     "Machine learning"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/304",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/fe439c9b-819f-43c3-b42d-b9b0c0b7afb0"
+   },
+   {
+    "title": "Comprehensive Example Restoration for KubeEdge Ianvs",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Python",
+     "Machine learning",
+     "AI"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/230",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/9826762a-9960-4310-9d94-8d626b387a1c"
+   },
+   {
+    "title": "Enable and Verify KubeEdge Support on RISC-V Architecture",
+    "year": 2026,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6614",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5f891584-5ffa-4f7c-87ca-765962d2d467"
+   },
+   {
+    "title": "Comprehensive Example Restoration for KubeEdge Ianvs",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Python",
+     "Machine learning",
+     "AI"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/230",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/82d71e63-2e1e-48d6-8c93-91c9e8bf8d5d"
+   },
+   {
+    "title": "Deep integration of KubeEdge with AMD edge nodes",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Linux",
+     "Machine learning",
+     "AI"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6429",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/15043686-0866-4d5a-9016-3a6cbfd448fc"
+   },
+   {
+    "title": "Device Anomaly Detection Framework Based on KubeEdge",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Machine learning"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6312",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8cf4ff37-e638-4b73-a5a1-521806ac8db1"
+   },
+   {
+    "title": "Industrial Embodied Intelligence Benchmarking Dataset for KubeEdge-Ianvs",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Python"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/197",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c066ac53-5435-4057-a84c-0e0be62e8b65"
+   },
+   {
+    "title": "Research on Deploying Small Language Models with KubeEdge and Integrating with Enterprise AI Platforms",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Python",
+     "Machine learning"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6428",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2e9d0538-0941-4f10-8c52-9afd6294e16e"
+   },
+   {
+    "title": "Automatically generate unit tests and e2e tests based on LLM",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Machine learning"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6318",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c936cda3-d842-4286-a38a-7138d5b04f51"
+   },
+   {
+    "title": "Device Anomaly Detection Framework Based on KubeEdge",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Machine learning"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6312",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1d432ec0-17cf-4092-9356-f69b1d5e140e"
+   },
+   {
+    "title": "Embodied Intelligence Benchmarking Framework for Industrial Manufacturing with KubeEdge-Ianvs",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Python"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/197",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/bd625cf2-dba9-4246-8c32-746fcc05c8e0"
+   },
+   {
+    "title": "Support KubeEdge EdgeNode Runing on RK3588 Chip",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6320",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6ea6aa02-023f-492f-addd-28087e9810a3"
+   },
+   {
+    "title": "Community Website Comprehensive Upgrade Project: Homepage Renewal and Expansion of Core Pages",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "JavaScript"
+    ],
+    "issue": "https://github.com/kubeedge/website/issues/665",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/576c6710-942b-41cc-9e51-113c1957fc02"
+   },
+   {
+    "title": "Domain-specific large model benchmarks: the edge perspective",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Python",
+     "Machine learning"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/177",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e3fc44d9-9ddd-42e6-a9be-8f6c2a114672"
+   },
+   {
+    "title": "Enhance Dependency Management and Documentation for KubeEdge-Ianvs",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Python",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubeedge/ianvs/issues/178",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8961c0b4-0e34-43be-9022-384a4847f5d3"
+   },
+   {
+    "title": "Enhance KubeEdge testing coverage",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/kubeedge/kubeedge/issues/6101",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a85be883-5139-4e69-8859-6662f7ffd71d"
+   },
+   {
+    "title": "KubeEdge Dashboard Enhancement - BFF",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "JavaScript",
+     "React"
+    ],
+    "issue": "https://github.com/kubeedge/dashboard/issues/37",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/16217666-64ec-45e7-842b-9df5ceb07382"
+   }
+  ]
+ },
+ {
+  "slug": "kubeflow",
+  "name": "Kubeflow",
+  "description": "The Cloud Native AI Platform.",
+  "repo": "kubeflow/kubeflow",
+  "logo": "https://avatars.githubusercontent.com/u/33164907?v=4&s=96",
+  "last": "2026-09-30",
+  "tags": [
+   "Kubernetes",
+   "Go",
+   "Python",
+   "TypeScript",
+   "Java",
+   "Machine learning",
+   "Observability"
+  ],
+  "mentorships": [
+   {
+    "title": "Abstracting Pod Lifecycle Diagnostics for Kubeflow Pipelines",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubeflow/pipelines/issues/12843",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/aba3293b-593c-4afd-a22d-27d70fc50ff8"
+   },
+   {
+    "title": "Evolve SparkClient into Kubeflow's Unified Data Processing Layer",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Python",
+     "Java",
+     "Kubernetes",
+     "Machine learning",
+     "Observability"
+    ],
+    "issue": "https://github.com/kubeflow/sdk/issues/655",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/01d5da81-e5d6-4693-920c-e0e6f4fbc9a8"
+   },
+   {
+    "title": "OptimizationJob CRD: HPO Engine for Kubeflow Trainer",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Python",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubeflow/trainer/issues/3562",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6a3ba49c-5202-4231-b86f-90b798e84997"
+   }
+  ]
+ },
+ {
+  "slug": "kubernetes",
+  "name": "Kubernetes",
+  "description": "Production-Grade Container Scheduling and Management.",
+  "repo": "kubernetes/kubernetes",
+  "logo": "https://avatars.githubusercontent.com/u/13629408?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "Observability",
+   "TypeScript",
+   "React",
+   "CI/CD",
+   "Python",
+   "AI"
+  ],
+  "mentorships": [
+   {
+    "title": "Expand Declarative Validation (DV) in Kubernetes",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/841f2363-4c93-4d3e-931b-030499af82df"
+   },
+   {
+    "title": "Extract and enforce shared behaviors between resolvers",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Observability"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/resource-state-metrics/issues/15",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/352c0c5d-ab96-4e12-bf6e-0ebcd4bf8ca6"
+   },
+   {
+    "title": "Headlamp Project for Node-Readiness-Controller",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Machine learning",
+     "AI",
+     "Observability"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/node-readiness-controller/issues/327",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/00419a67-c8d8-4c02-af7c-b3e72b3596bd"
+   },
+   {
+    "title": "Headlamp",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Design"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/5261",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7b09c151-5b46-4c15-9146-6701e177b8d1"
+   },
+   {
+    "title": "SIG Node / node-readiness-controller",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Observability"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/node-readiness-controller/issues/182",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2d006047-8e79-446f-97f5-ceec8e52ea00"
+   },
+   {
+    "title": "Cluster API Provider AWS (CAPA)",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/issues/2178",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e60d11ff-bf0a-47d6-a873-0583428c8cb3"
+   },
+   {
+    "title": "Cluster API Provider AWS (CAPA)",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Kubernetes",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/issues/5836",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/396fa725-9739-4f83-ac99-314ef1952e35"
+   },
+   {
+    "title": "Headlamp",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Observability"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/3710",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/abe20383-80fd-496c-8a5a-453fcb732f55"
+   },
+   {
+    "title": "Kubernetes SIG Docs – Localization Subproject",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Python",
+     "JavaScript",
+     "Kubernetes",
+     "AI",
+     "Documentation"
+    ],
+    "issue": "https://github.com/kubernetes/website/issues/54075",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c71fdb2a-8e77-447d-ae8b-3e977e0fd86a"
+   },
+   {
+    "title": "Kubespray",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Python",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/kubespray/issues/12383",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d90c31a1-4027-4602-a318-48459008d3a7"
+   },
+   {
+    "title": "Automate the release process",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubernetes/kube-state-metrics/issues/2711",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6f4f89b9-16e8-4cd5-933e-5478c32c448f"
+   },
+   {
+    "title": "Improve Kubernetes Reference Docs Generator",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Python",
+     "Documentation",
+     "Shell"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/reference-docs/issues/398",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/79146277-961a-4f69-af48-4c9ae0e1a7fd"
+   },
+   {
+    "title": "Graduate the kubeadm feature gate WaitForAllControlPlaneComponents to GA",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubernetes/kubeadm/issues/2907",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c546b376-f57d-4181-b2fe-4acf6586e0cb"
+   }
+  ]
+ },
+ {
+  "slug": "kubescape",
+  "name": "Kubescape",
+  "description": "Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.",
+  "repo": "kubescape/kubescape",
+  "logo": "https://avatars.githubusercontent.com/u/100554170?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "eBPF",
+   "TypeScript",
+   "React"
+  ],
+  "mentorships": [
+   {
+    "title": "Agent Sandbox: CRD Posture Controls + gVisor Runtime Visibility",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "eBPF"
+    ],
+    "issue": "https://github.com/kubescape/kubescape/issues/2557",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4758765a-88a2-4c7e-ac47-8d25f4a23d40"
+   },
+   {
+    "title": "Evidence of Finding: Path-Level Evidence in Scan Output",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubescape/kubescape/issues/1563",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8f7d8feb-9e09-4d31-a840-63097aaf9c39"
+   },
+   {
+    "title": "External VEX Ingestion for Kubescape Vulnerability Scanning",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubescape/kubevuln/issues/387",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f83cb3c4-2acf-4f80-b734-83bbd43e0ffd"
+   },
+   {
+    "title": "Native Multi-Cluster Fleet Posture Aggregation",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubescape/kubescape/issues/2004",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/784f1b4f-9e8b-41e9-a39a-b353099e2702"
+   },
+   {
+    "title": "CEL rule engine support and Rego-to-CEL control migration",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubescape/kubescape/issues/2001",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/01e645f6-b673-4b8e-8874-a446bb79c501"
+   },
+   {
+    "title": "In-cluster, GitOps-native SecurityException CRD for Kubescape, with Headlamp plugin support",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubescape/kubescape/issues/1982",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/207232a3-a41f-481b-bd8d-4838dcf1f37c"
+   }
+  ]
+ },
+ {
+  "slug": "kubeslice",
+  "name": "KubeSlice",
+  "description": "Connects workloads across Kubernetes clusters.",
+  "repo": "kubeslice/kubeslice-controller",
+  "logo": "https://avatars.githubusercontent.com/u/99859346?v=4&s=96",
+  "last": "2026-11-18",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "CI/CD",
+   "Networking"
+  ],
+  "mentorships": [
+   {
+    "title": "KubeSlice Controller HA (Active/Standby) Support",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubeslice/kubeslice-controller/issues/305",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f33a330a-a4e8-4e53-b354-2b976689ce40"
+   },
+   {
+    "title": "Partial Mesh Support (MVP: Hub-and-Spoke)",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubeslice/kubeslice-controller/issues/306",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0daa13c2-8a4b-4dd0-8520-20f20de2e580"
+   },
+   {
+    "title": "Enhance and Automate End-to-End (E2E) Testing Across the KubeSlice Ecosystem",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubeslice/kubeslice/issues/56",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/999f25bb-988c-48d5-a547-f353f8bcdf0d"
+   },
+   {
+    "title": "Implement Comprehensive Unit & Integration Testing for kubeslice-cli",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubeslice/kubeslice-cli/issues/46",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/617cbe05-da5f-4955-8745-28cce769d511"
+   },
+   {
+    "title": "Implement Custom Topology Definition for a Slice",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Networking"
+    ],
+    "issue": "https://github.com/kubeslice/kubeslice-controller/issues/253",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/db7a4bc3-3489-4ca9-9d6a-13f27fbee7fc"
+   },
+   {
+    "title": "Implement Dynamic IPAM for the Slice Overlay Network",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Networking"
+    ],
+    "issue": "https://github.com/kubeslice/kubeslice-controller/issues/252",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6123c24e-41ce-4335-88d1-dbd0f72e3631"
+   }
+  ]
+ },
+ {
+  "slug": "kubestellar",
+  "name": "KubeStellar",
+  "description": "KubeStellar - a flexible solution for multi-cluster configuration management for edge, multi-cloud, and hybrid cloud.",
+  "repo": "kubestellar/kubestellar",
+  "logo": "https://avatars.githubusercontent.com/u/134407106?v=4&s=96",
+  "last": "2026-12-17",
+  "tags": [
+   "Kubernetes",
+   "Go",
+   "TypeScript",
+   "Documentation",
+   "CI/CD",
+   "React",
+   "JavaScript",
+   "Docker"
+  ],
+  "mentorships": [
+   {
+    "title": "Documentation and Self-Service Enablement Specialist",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/kubestellar/kubestellar/issues/3521",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7a1357be-6d84-439a-8cad-4f9b90d491c9"
+   },
+   {
+    "title": "Integration and Ecosystem Development Specialist",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Documentation",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubestellar/kubestellar/issues/3501",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1cf30f20-dea9-42ae-a115-2747d6755d9c"
+   },
+   {
+    "title": "Allow a WDS to work with more than one ITS",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubestellar/kubestellar/issues/3072",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/77a6f9f0-bd0f-4eb4-9d37-408b517f9208"
+   },
+   {
+    "title": "Developer Relations & Community Growth for KubeStellar UI",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/kubestellar/ui/issues/1403",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/72839cf1-1b27-4008-aa11-dfea483bd6ee"
+   },
+   {
+    "title": "Implement KubeStellar controller logic to map WECs resources status to READY state of corresponding resource definitions in WDSes",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubestellar/kubestellar/issues/2809",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7b85c3fc-57ab-451d-a43a-c84251c4bc91"
+   },
+   {
+    "title": "Implementing End-to-End Playwright Testing for KubeStellar UI",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubestellar/ui/issues/1334",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b992256e-ed5f-44f3-8c13-8f3d8726fe00"
+   },
+   {
+    "title": "KubeStellar Design System Implementation and Cloud Hosting",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Docker",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kubestellar/docs/issues/5",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/df6a6816-6c24-4464-98ca-38acc0764f83"
+   },
+   {
+    "title": "Model Context Protocol and A2A Communication Framework for KubeStellar UI",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Python",
+     "TypeScript",
+     "AI"
+    ],
+    "issue": "https://github.com/kubestellar/ui/issues/1481",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ee612f4c-ddb8-4f80-8692-3c975bc500a3"
+   },
+   {
+    "title": "Building a Plugin System for KubeStellar",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/kubestellar/ui/issues/606",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/cf08311b-a7cf-4309-9989-5f85ba2b05b3"
+   },
+   {
+    "title": "Developing a Marketplace UI and Optimize the Current UI",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubestellar/ui/issues/615",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a23f93b7-e384-4515-a165-c01e4ecd00ad"
+   },
+   {
+    "title": "Enhancing KubeStellar core Helm chart by reducing its reliance on initContainers",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/kubestellar/kubestellar/issues/2890",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a56d987c-f754-4e2f-b159-2ea578ca5e56"
+   },
+   {
+    "title": "Extending KubeFlex with a new type of Control Plane",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubestellar/kubeflex/issues/347",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d5499737-549b-498a-922a-695ef3955725"
+   },
+   {
+    "title": "Implementing a Model Context Protocol for KubeStellar MCP Server",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/kubestellar/ui/issues/607",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/161ae153-3d60-499e-9791-863635d68864"
+   },
+   {
+    "title": "UX/UI Mentorship: Design System Foundations for KubeStellar",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Design"
+    ],
+    "issue": "https://github.com/kubestellar/kubestellar/issues/2912",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1cd69035-2bab-47f1-9774-952e9ec0d43e"
+   },
+   {
+    "title": "Implement a Binding Policy Backend to Support UI Frontend",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/kubestellar/ui/issues/53",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d9f46954-3b56-4e42-b83c-dd3dee2b8b6d"
+   },
+   {
+    "title": "Implement a Binding Policy Frontend Supported by Binding Policy Backend Endpoints",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/kubestellar/ui/issues/54",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8bbb76e3-07e5-404d-9335-28cc0d8ecf0c"
+   },
+   {
+    "title": "Implement a WDS Backend to Support UI Frontend Operations",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/kubestellar/ui/issues/52",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/885239e6-6a95-410f-9aae-00fd8b4c5f09"
+   },
+   {
+    "title": "Implement a WDS Frontend Supported by WDS Backend",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/kubestellar/ui/issues/51",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e549191d-6880-4a98-8fd2-ec5fc47ecc92"
+   },
+   {
+    "title": "Implement an ITS Backend to Support UI Frontend Operations",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/kubestellar/ui/issues/49",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/11478e3c-ac06-4d15-a11f-a7bf1f9994e3"
+   },
+   {
+    "title": "Implement an ITS Frontend Supported by ITS Backend Endpoints",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/kubestellar/ui/issues/50",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b3805d32-03c4-4d5f-b56e-613ac24629c1"
+   }
+  ]
+ },
+ {
+  "slug": "kubevela",
+  "name": "KubeVela",
+  "description": "The Modern Application Platform.",
+  "repo": "kubevela/kubevela",
+  "logo": "https://avatars.githubusercontent.com/u/74584788?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "Docker",
+   "Documentation",
+   "Helm"
+  ],
+  "mentorships": [
+   {
+    "title": "LRU Cache Eviction for the Native Helm Provider",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Docker",
+     "Documentation",
+     "Helm"
+    ],
+    "issue": "https://github.com/kubevela/kubevela/issues/7106",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e103d436-d906-413c-ae93-8aa4bffff377"
+   },
+   {
+    "title": "Native Secret-Sourced HTTP Headers and CRD-Based Config Management with Server-Side Validation",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubevela/kubevela/issues/7104",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5af163e9-b465-45d5-8f14-c18421e66e07"
+   }
+  ]
+ },
+ {
+  "slug": "kyverno",
+  "name": "Kyverno",
+  "description": "Unified Policy as Code.",
+  "repo": "kyverno/kyverno",
+  "logo": "https://avatars.githubusercontent.com/u/68448710?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "Documentation",
+   "Security",
+   "AI",
+   "CI/CD",
+   "Docker"
+  ],
+  "mentorships": [
+   {
+    "title": "AI Assistant",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "AI",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/16665",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c869e19a-8815-459b-8a2d-3a068e8863c3"
+   },
+   {
+    "title": "Policy Decision Log",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/16692",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e210712d-94de-4740-9ecf-201f7621425d"
+   },
+   {
+    "title": "Update Pod Security Standards for User Namespaces",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Docker",
+     "Security"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/15979",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/898098d8-ce58-409a-834e-32306fc2f46e"
+   },
+   {
+    "title": "Address findings from the Kyverno CNCF TAG Security & Compliance and General Technical Review assessments",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Documentation",
+     "Security"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/15999",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3ca9c0e6-475d-4db6-87bd-fcab072ab7b0"
+   },
+   {
+    "title": "Kyverno Technical Outcomes",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Kubernetes",
+     "Documentation",
+     "Security"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/15990",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a37b94f5-b609-48be-9c5c-68825b3b7a73"
+   },
+   {
+    "title": "DevRel",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/14726",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5c1581e3-04c2-40ed-ab50-b888e02f973f"
+   },
+   {
+    "title": "Test Enhancements -  Kyverno CLI Tests - envtest, fake client",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/14629",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/206776e3-e3c2-4418-8536-2ce9642302eb"
+   },
+   {
+    "title": "Test Enhancements -  Testing Framework / Toolset for integration tests",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/14725",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/72445950-34e9-4e80-82ef-251882464336"
+   },
+   {
+    "title": "Enhance Kyverno Documentation",
+    "year": 2025,
+    "term": 3,
+    "tags": [],
+    "issue": "https://github.com/kyverno/kyverno/issues/13710",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6efc64ce-3fd5-4489-b4c0-846f661ecb6b"
+   },
+   {
+    "title": "Kyverno",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/13709",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ae18aaf2-374a-4657-8294-a0066b9a11bd"
+   },
+   {
+    "title": "kube-burner",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/bafc9296-3069-432e-b1fc-600b7a6ad590"
+   },
+   {
+    "title": "Improve Test Coverage and Docs for New Policy Types",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/13011",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ef446774-4fe7-4027-8c9b-e1e125c643ae"
+   },
+   {
+    "title": "Optimize Kyverno CLI In-cluster Resource Loader",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/12973",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/98a5686a-3f18-4a79-ac9d-9ffa228a6e26"
+   },
+   {
+    "title": "Chainsaw Tests For New Policy Types",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/12065",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d9683d35-0ad4-4c32-b32d-f058d37cf94f"
+   },
+   {
+    "title": "Mutating Admission Policy Integration",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/10573",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1db4df12-49f2-467e-93c2-1625e462eb20"
+   },
+   {
+    "title": "Sample Policies For New Policy Types",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kyverno/kyverno/issues/12085",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/59295005-33de-4665-82b5-d315d108da31"
+   }
+  ]
+ },
+ {
+  "slug": "lima",
+  "name": "Lima",
+  "description": "Linux virtual machines, with a focus on running containers.",
+  "repo": "lima-vm/lima",
+  "logo": "https://avatars.githubusercontent.com/u/88128539?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go"
+  ],
+  "mentorships": [
+   {
+    "title": "Improve Windows support (host and guest)",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/lima-vm/lima/issues/4907",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f8bb0ffd-0c84-4cb9-8b66-ea63be76b6e2"
+   }
+  ]
+ },
+ {
+  "slug": "litmuschaos",
+  "name": "LitmusChaos",
+  "description": "Litmus helps SREs and developers practice chaos engineering in a Cloud-native way. Chaos experiments are published at the ChaosHub (https://hub.litmuschaos.io). Community notes is at https://hackmd.io/a4Zu_sH4TZGeih-xCimi3Q.",
+  "repo": "litmuschaos/litmus",
+  "logo": "https://avatars.githubusercontent.com/u/49853472?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Observability",
+   "Kubernetes",
+   "CI/CD",
+   "Documentation"
+  ],
+  "mentorships": [
+   {
+    "title": "Add Prometheus Metrics to LitmusChaos Control Plane Service",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Observability"
+    ],
+    "issue": "https://github.com/litmuschaos/litmus/issues/5338",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/9e3e1e1c-e04b-401e-8eba-edc5894fdf9f"
+   },
+   {
+    "title": "Enhancing CI/CD Integration for LitmusChaos: SDK Development and Chaos-CI-Lib Revamp",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/litmuschaos/litmus/issues/5038",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/445a6158-3ba7-429e-b0e1-f7417ff9a724"
+   },
+   {
+    "title": "Expanding the LitmusChaos Tutorials - Day 0, Day 1, and Day 2 User Flows",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Documentation"
+    ],
+    "issue": "https://github.com/litmuschaos/litmus/issues/5037",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e10bdb01-ef2b-41c5-9a84-6891ecaf6364"
+   },
+   {
+    "title": "Improve the code coverage for observability in the LitmusChaos components",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Observability"
+    ],
+    "issue": "https://github.com/litmuschaos/litmus/issues/5039",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/55d8f0a4-86d5-4a90-890b-e8750a27dc60"
+   }
+  ]
+ },
+ {
+  "slug": "meshery",
+  "name": "Meshery",
+  "description": "Design, deploy, and manage cloud native infrastructure.",
+  "repo": "meshery/meshery",
+  "logo": "https://avatars.githubusercontent.com/u/52376019?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Kubernetes",
+   "Go",
+   "React",
+   "CI/CD",
+   "Documentation",
+   "Machine learning",
+   "Docker",
+   "AI"
+  ],
+  "mentorships": [
+   {
+    "title": "AXI - Making mesheryctl Agent-Native",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/20979",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/82c28ded-28c6-4089-8d6a-5e9dcf7f1c11"
+   },
+   {
+    "title": "BYOM: Adapter for AI and LLMs",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "JavaScript",
+     "React",
+     "Kubernetes",
+     "Machine learning"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/20994",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/51d95093-086a-4931-9e9f-c71d022f7a74"
+   },
+   {
+    "title": "Grounding AI in the Meshery Registry",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "React",
+     "Kubernetes",
+     "SQL"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/20995",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/45b2ab48-4925-41eb-b91d-87f2e74be320"
+   },
+   {
+    "title": "MCP Server",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/19446",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/29b6958b-77df-4135-85b2-f4a3185c1155"
+   },
+   {
+    "title": "Adapter for AI and LLMs",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "React",
+     "Kubernetes",
+     "Docker",
+     "Machine learning",
+     "AI",
+     "Networking"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/19092",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/23c263a3-8575-4570-b602-87703a3cced1"
+   },
+   {
+    "title": "Agentic CI Pipelines: GitHub Action Workflow Overhaul",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "AI",
+     "CI/CD",
+     "Security"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/18795",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2ca5cf08-3206-4b21-88c8-e124f8766466"
+   },
+   {
+    "title": "Meshery Models Support for OCI Registries",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "React",
+     "Docker"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/19093",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ddccc7cc-e5b1-419e-825a-75be1f70aba2"
+   },
+   {
+    "title": "Relationships and Solutions Architecture of Cloud Native Deployments",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/14793",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f5ed20dd-5604-4c80-a63a-711a1685ecbf"
+   },
+   {
+    "title": "Adapter for AI and LLMs",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "React",
+     "Kubernetes",
+     "Docker",
+     "Machine learning",
+     "AI",
+     "Networking"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/17097",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a1320a25-58eb-48d6-ab0d-3c78a0e410cb"
+   },
+   {
+    "title": "Graph Database Integration",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/17098",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/90c028e7-967c-4240-aab9-9169742ecb8c"
+   },
+   {
+    "title": "Migration of docs.meshery.io from Jekyll to Hugo",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Documentation",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/17095",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c235efc7-da60-4eb2-814f-5aa8e1ac903e"
+   },
+   {
+    "title": "Relationships for AWS services",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/17096",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/546491c9-c046-44e0-82de-2d9cc09b13d4"
+   },
+   {
+    "title": "Workflow Engine in Meshery",
+    "year": 2026,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/meshery/meshery/issues/17099",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e5a8af13-9891-4ca5-8dca-b0151a4345fb"
+   },
+   {
+    "title": "Relationships for AWS services",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/15518",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6c0bb714-9858-43b0-9c04-2f4b14d6c263"
+   },
+   {
+    "title": "Relationships for GCP services",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/15531",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ed9d4af5-823a-4127-afdf-643c2b623f22"
+   },
+   {
+    "title": "Solutions Architecture of Popular Cloud Native Deployments",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/15532",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a183c51e-22c6-473b-93f4-6c286993e435"
+   },
+   {
+    "title": "Meshery Model Support for kro ResourceGraphDefinitions (RGDs)",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/13520",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b993ee7d-6b52-47e8-a651-e1c6c91e5d2b"
+   },
+   {
+    "title": "Model relationships for AWS services",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/14794",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d548f403-0d7f-4ca5-88f1-393ae592a05a"
+   },
+   {
+    "title": "Model relationships for Azure services",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/14793",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8a048110-059d-4928-bd94-00fd5f5e500d"
+   },
+   {
+    "title": "Solutions Architecture of Popular Cloud Native Deployments",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/14796",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b1fcdcd9-0066-4a9a-a879-7d5624b02727"
+   },
+   {
+    "title": "Workflow Engine in Meshery",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "React"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/14795",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6244b48c-1fc6-4b1c-b965-7df7e117b06d"
+   },
+   {
+    "title": "Expanding end-to-end test coverage in Meshery using Playwright",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "JavaScript",
+     "React",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/13514",
+    "url": ""
+   },
+   {
+    "title": "Hands-on tutorials using Meshery Playground",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/13521",
+    "url": ""
+   },
+   {
+    "title": "Meshery Model Support for kro ResourceGraphDefinitions (RGDs)",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/meshery/meshery/issues/13520",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "slug": "microcks",
+  "name": "Microcks",
+  "description": "Mock and test APIs from their specifications.",
+  "repo": "microcks/microcks",
+  "logo": "https://avatars.githubusercontent.com/u/11051048?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Docker",
+   "TypeScript",
+   "Design",
+   "Helm",
+   "CI/CD",
+   "Documentation"
+  ],
+  "mentorships": [
+   {
+    "title": "Microcks-CLI v2 - IDE (Vs code) Integration and Local Dev Loop Enhancement",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "Docker",
+     "Design"
+    ],
+    "issue": "https://github.com/microcks/microcks-cli/issues/255",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7e8b57e3-0f43-4298-b079-ba9d671b68d8"
+   },
+   {
+    "title": "Building Community-Driven documentation for deploying Microcks in cloud production environments",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/microcks/community/issues/32",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1b766ba2-3de6-4eb4-8e0d-f79105b000b0"
+   },
+   {
+    "title": "Expanding Microcks community documentation for advanced installations",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/microcks/community/issues/34",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6b4c516d-fc01-4ab3-8147-13273fcde76b"
+   },
+   {
+    "title": "Improving Microcks CLI",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/microcks/microcks-cli/issues/97",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7ceac2ef-6290-4e2a-87aa-db93d909b27b"
+   },
+   {
+    "title": "Improving Microcks delivery and validation with GitHub Actions CI deployment tests",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Docker",
+     "Helm",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/microcks/microcks/issues/1480",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0c667baa-94bf-405c-ada6-c2bea3bf3e56"
+   },
+   {
+    "title": "Microcks Hub: Expanding Sandbox and Mocking Capabilities for Key Industry APIs",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/microcks/hub.microcks.io/issues/77",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/04da9d38-b9f8-435f-9200-8359f55ccf92"
+   },
+   {
+    "title": "Streamlining Microcks Deployment on AWS Marketplace",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/microcks/community/issues/33",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/51c0d803-95ea-48c1-b966-5946b8599662"
+   },
+   {
+    "title": "Update the Microcks Hub frontend and make it deployable on-premises",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Documentation"
+    ],
+    "issue": "https://github.com/microcks/hub.microcks.io/issues/76",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/faccb875-1d96-44f5-aef7-95c53403d636"
+   }
+  ]
+ },
+ {
+  "slug": "opencost",
+  "name": "OpenCost",
+  "description": "Cost monitoring for Kubernetes workloads and cloud costs.",
+  "repo": "opencost/opencost",
+  "logo": "https://avatars.githubusercontent.com/u/105945214?v=4&s=96",
+  "last": "2026-12-18",
+  "tags": [
+   "Go",
+   "Documentation",
+   "React",
+   "Design",
+   "AI",
+   "Observability"
+  ],
+  "mentorships": [
+   {
+    "title": "OpenCost UI Revamp",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "React",
+     "Design"
+    ],
+    "issue": "https://github.com/opencost/opencost-ui/issues/155",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ee1610ae-5850-4aa2-b3aa-edf39fded503"
+   },
+   {
+    "title": "Develop MCP Server for Agentic AI interaction with OpenCost",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "AI",
+     "Documentation"
+    ],
+    "issue": "https://github.com/opencost/opencost/issues/3239",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3a83e46e-b950-4c57-bfa1-4b44bdadfad6"
+   },
+   {
+    "title": "OpenCost Data Model 2.0",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Documentation",
+     "Observability"
+    ],
+    "issue": "https://github.com/opencost/opencost/issues/3240",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c64774be-9c42-4405-9536-1e77977a5414"
+   },
+   {
+    "title": "Enterprise Ready OpenCost: Integration Testing",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/opencost/opencost/issues/3141",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/79cfd37e-3259-49ff-82d2-58970fbbef6f"
+   }
+  ]
+ },
+ {
+  "slug": "openeverest",
+  "name": "OpenEverest",
+  "description": "OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
+  "repo": "openeverest/openeverest",
+  "logo": "https://avatars.githubusercontent.com/u/243322663?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "TypeScript",
+   "React",
+   "SQL",
+   "Networking",
+   "Helm",
+   "Security"
+  ],
+  "mentorships": [
+   {
+    "title": "Develop the Object Storage provider",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Helm"
+    ],
+    "issue": "https://github.com/openeverest/openeverest/issues/2255",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f1ac447c-0f12-42d4-bc90-83c9a3bd2648"
+   },
+   {
+    "title": "Performance Testing Plugin",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "SQL"
+    ],
+    "issue": "https://github.com/openeverest/openeverest/issues/2464",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4ef073a5-7d7a-43be-a18c-68e9a9b61b5b"
+   },
+   {
+    "title": "Plugin Developer Playground: Interactive UI Schema Editor with Live Preview",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Networking",
+     "Security"
+    ],
+    "issue": "https://github.com/openeverest/openeverest/issues/2059",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/713b073e-adb4-4d46-95b5-474b8e4c64d9"
+   },
+   {
+    "title": "Transform everestctl into a Powerful Database Management CLI",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Networking",
+     "SQL"
+    ],
+    "issue": "https://github.com/openeverest/openeverest/issues/1818",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/42dff370-4958-4ec4-959c-4aaf6740698c"
+   }
+  ]
+ },
+ {
+  "slug": "openkruise",
+  "name": "OpenKruise",
+  "description": "Automated management of large-scale applications on Kubernetes.",
+  "repo": "openkruise/kruise",
+  "logo": "https://avatars.githubusercontent.com/u/49735278?v=4&s=96",
+  "last": "2026-12-18",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "CI/CD",
+   "Shell",
+   "Docker",
+   "AI",
+   "Documentation",
+   "JavaScript"
+  ],
+  "mentorships": [
+   {
+    "title": "Build OpenSandbox-Compatible API Adapter Layer",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Docker"
+    ],
+    "issue": "https://github.com/openkruise/agents/issues/690",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ada1c2fd-8eb7-45a5-8c95-4da156215a59"
+   },
+   {
+    "title": "Support identity provider based on keycloak etc.",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/agents/issues/659",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/9fd0145c-e463-481a-9cd9-f13f9dab8794"
+   },
+   {
+    "title": "Build Document Agent for OpenKruise Website",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "AI",
+     "Documentation",
+     "CI/CD",
+     "Shell"
+    ],
+    "issue": "https://github.com/openkruise/openkruise.io/issues/316",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c2c4ac27-70f0-41da-8969-7b22e3f21c68"
+   },
+   {
+    "title": "Dynamic Volume Mounting for JuiceFS and Ceph in OpenKruise Agents",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/agents/issues/314",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/76a279ba-ffb9-4e4e-baa9-e36a7fd9852a"
+   },
+   {
+    "title": "Lightweight and Continuous Load Testing for OpenKruise Agents Using Kwok",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "CI/CD",
+     "Shell"
+    ],
+    "issue": "https://github.com/openkruise/agents/issues/314",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/fe38c553-a066-44b0-8192-f5a5bee5074b"
+   },
+   {
+    "title": "KruiseGame Cloud-Hosted Version Development",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/kruise-game/issues/304",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d1e7cffe-6363-4439-8715-33019490da7f"
+   },
+   {
+    "title": "OpenKruise: Progressive Configmap Inplace Reloading",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/kruise/issues/2288",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/174fea66-b624-4642-8b07-5910176bee0d"
+   },
+   {
+    "title": "OpenKruise: Promote API Version to v1beta1 part 2",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/kruise/issues/2287",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7426f5d7-1879-46cc-a933-880ee790d0eb"
+   },
+   {
+    "title": "OpenKruise: Rolling update for agent sandbox warm pool",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/agents/issues/76",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/fdfeb5fd-0636-4f9a-a196-adc1ce3b7835"
+   },
+   {
+    "title": "Bring progressive delivery capability for native kubernetes DaemonSet",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/rollouts/issues/297",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f8a528a7-4473-4ce5-8cb5-9b6e412d93b0"
+   },
+   {
+    "title": "Enhance Robustness and Usability of Kruise-Game",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/kruise-game/issues/266",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2994906f-deff-4539-bf6d-e767b5cfcc31"
+   },
+   {
+    "title": "Promote kruise api version from v1alphal1 to v1beta1",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/kruise/issues/2122",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7426f5d7-1879-46cc-a933-880ee790d0eb"
+   },
+   {
+    "title": "SidecarSet support setting sidecar resources adaptively",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/kruise/issues/2123",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6226f066-2de6-4417-b985-6cbcab6163d8"
+   },
+   {
+    "title": "Build simple dashboard to view and operate OpenKruise workload",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "JavaScript",
+     "React",
+     "Design"
+    ],
+    "issue": "https://github.com/openkruise/kruise/issues/1497",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/217a88a5-ecbc-46b8-9e90-b68993a8ae45"
+   },
+   {
+    "title": "OpenKruiseGame controlplane HA deployment support",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/kruise-game/issues/220",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/411dea84-5f3c-46d5-823f-67b7c8f3d0e9"
+   },
+   {
+    "title": "Support progressDeadlineSeconds for Cloneset",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/openkruise/kruise/issues/2006",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f249fa01-8c21-4898-ab02-234653cb8256"
+   },
+   {
+    "title": "add best practice to use openkruise workload with Karmada etc",
+    "year": 2025,
+    "term": 2,
+    "tags": [],
+    "issue": "https://github.com/openkruise/kruise/issues/2005",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8e20df07-bd63-48ba-8078-18567c42597f"
+   },
+   {
+    "title": "Implement Fuzz testing for OpenKruise",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/openkruise/kruise/issues/1713",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/82bfa5b9-67a9-41ce-ba8b-f027cda4521e"
+   }
+  ]
+ },
+ {
+  "slug": "opentelemetry",
+  "name": "OpenTelemetry",
+  "description": "Tools and standards for collecting traces, metrics, and logs.",
+  "repo": "open-telemetry/community",
+  "logo": "https://avatars.githubusercontent.com/u/49998002?v=4&s=96",
+  "last": "2026-12-17",
+  "tags": [
+   "Go",
+   "Observability",
+   "Documentation",
+   "Design",
+   "CI/CD",
+   "Python"
+  ],
+  "mentorships": [
+   {
+    "title": "Declarative instrumentation configuration for otelc",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Observability"
+    ],
+    "issue": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/705",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3db981bf-404b-4c8e-96f8-b0433688e8cf"
+   },
+   {
+    "title": "Zero-code AI Agent observability for otelc",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Observability"
+    ],
+    "issue": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/709",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/91cab14a-42aa-4e08-9144-3b243309e68c"
+   },
+   {
+    "title": "Expanding Go Compile-Time Instrumentation Support and Improving otelc Tooling",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Observability"
+    ],
+    "issue": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/446",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3e530f5c-12f3-4321-836a-39de799a4d15"
+   },
+   {
+    "title": "UX Research & Information Architecture: How Users Discover and Use OpenTelemetry Instrumentation Information",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Documentation",
+     "Design"
+    ],
+    "issue": "https://github.com/open-telemetry/opentelemetry-ecosystem-explorer/issues/309",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/9e72750b-a515-4cef-86c8-0ffcdcd39298"
+   },
+   {
+    "title": "Tooling for detecting impact of behavioral changes in Go libraries",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/open-telemetry/opentelemetry-go-build-tools/issues/1528",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5f537fc2-548b-487a-99ed-c61f7e8bcd47"
+   },
+   {
+    "title": "Developing Guidelines for OTel Survey Analysis and Communication",
+    "year": 2025,
+    "term": 3,
+    "tags": [],
+    "issue": "https://github.com/open-telemetry/sig-end-user/issues/143",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4a1f10ed-82f8-4611-95c4-3bac0b165609"
+   }
+  ]
+ },
+ {
+  "slug": "openyurt",
+  "name": "OpenYurt",
+  "description": "OpenYurt - Extending your native Kubernetes to edge.",
+  "repo": "openyurtio/openyurt",
+  "logo": "https://avatars.githubusercontent.com/u/69286650?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "Documentation",
+   "TypeScript",
+   "React",
+   "Linux",
+   "Docker",
+   "Shell"
+  ],
+  "mentorships": [
+   {
+    "title": "Add Claude Code Skills for deploying OpenYurt and configuring Raven",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/openyurtio/openyurt/issues/2559",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/675bb1ec-015c-4b26-a1dd-e1ab517f20cf"
+   },
+   {
+    "title": "Implement Label-Driven Automated Installation and Uninstallation of YurtHub on Edge Nodes",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Linux",
+     "Documentation"
+    ],
+    "issue": "https://github.com/openyurtio/openyurt/issues/2494",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d92d9590-63ea-4551-93b7-047f32ae2b17"
+   },
+   {
+    "title": "OpenYurt Docker Extension for Simplified Deployment",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Docker",
+     "Shell"
+    ],
+    "issue": "https://github.com/openyurtio/openyurt/issues/2422",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d100c331-0f18-4728-9aa2-0c77bb486702"
+   },
+   {
+    "title": "OpenYurt Dashboard Enhancements",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "AI",
+     "Documentation"
+    ],
+    "issue": "https://github.com/openyurtio/yurt-dashboard/issues/50",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0d59f3ef-8de1-4264-9a0e-96afbe3558af"
+   }
+  ]
+ },
+ {
+  "slug": "pipecd",
+  "name": "PipeCD",
+  "description": "The One CD for All {applications, platforms, operations}.",
+  "repo": "pipe-cd/pipecd",
+  "logo": "https://avatars.githubusercontent.com/u/62555443?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Documentation",
+   "CI/CD",
+   "Kubernetes",
+   "TypeScript",
+   "SQL"
+  ],
+  "mentorships": [
+   {
+    "title": "PipeCD plugin for Headlamp",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "TypeScript",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/pipe-cd/pipecd/issues/6706",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a92ac5b3-b28c-4927-8e88-df0a6a8fa817"
+   },
+   {
+    "title": "Plugin Development Book, Docs DX, and Adoption Growth",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Documentation",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/pipe-cd/pipecd/issues/6679",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c6a906e7-e912-4443-a66d-a496cd0a74ea"
+   },
+   {
+    "title": "Amazon ECS plugin for Pipedv1",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/pipe-cd/pipecd/issues/6443",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2d9f66f5-4c10-435c-98f9-160e7caa0989"
+   },
+   {
+    "title": "Community Building and Social Media Growth for PipeCD",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Documentation",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/pipe-cd/pipecd/issues/6441",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/59990960-32be-4bb7-937f-4c749c02e715"
+   },
+   {
+    "title": "Multi-cluster Kubernetes plugin for Pipedv1",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/pipe-cd/pipecd/issues/6446",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d1c5f444-3679-4102-b0a8-dd66e225dc65"
+   },
+   {
+    "title": "Prepare documentation for PipeCD v1 release",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Documentation",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/pipe-cd/pipecd/issues/6077",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/cd5b3190-26c8-4b71-8ebc-4b83677bd30e"
+   },
+   {
+    "title": "Support deploy application using OpenTofu with PipeCD plugin",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/pipe-cd/pipecd/issues/5807",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ca6413f6-6f97-4e41-aad8-8d2bbe17251d"
+   },
+   {
+    "title": "Support managing SQL schema using PipeCD SQL plugin",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "SQL"
+    ],
+    "issue": "https://github.com/pipe-cd/pipecd/issues/5808",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f56d4b7f-be23-4349-8066-f6526b863068"
+   }
+  ]
+ },
+ {
+  "slug": "podman-container-tools",
+  "name": "Podman Container Tools",
+  "description": "Podman: A tool for managing OCI containers and pods.",
+  "repo": "podman-container-tools/podman",
+  "logo": "https://avatars.githubusercontent.com/u/277799342?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "CI/CD",
+   "Python",
+   "AI",
+   "TypeScript",
+   "React",
+   "Design",
+   "Rust"
+  ],
+  "mentorships": [
+   {
+    "title": "Agentic CI Flake Categorization and Analysis",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Python",
+     "AI",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/podman-container-tools/podman/issues/29265",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/050e89d9-aec2-47ad-9113-3ba41a639d55"
+   },
+   {
+    "title": "Website Design and UX Improvements",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Design",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/containers/podman.io/issues/512",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/42be74e1-704b-4b17-8b47-e38f37338414"
+   },
+   {
+    "title": "Implement flushing of conntrack entries in Netavark on network changes",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Rust",
+     "C",
+     "Networking"
+    ],
+    "issue": "https://github.com/containers/netavark/issues/1045",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/07efb861-3c5b-4bc2-9986-593656750ffc"
+   }
+  ]
+ },
+ {
+  "slug": "prometheus",
+  "name": "Prometheus",
+  "description": "The Prometheus monitoring system and time series database.",
+  "repo": "prometheus/prometheus",
+  "logo": "https://avatars.githubusercontent.com/u/3380462?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Go",
+   "Observability",
+   "Design",
+   "Documentation"
+  ],
+  "mentorships": [
+   {
+    "title": "Improving Documentation for Prometheus and OpenTelemetry Interoperability",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Documentation"
+    ],
+    "issue": "https://github.com/prometheus/prometheus/issues/17823",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b703834b-9250-4413-b056-76a8ad885ea2"
+   },
+   {
+    "title": "Start scraping immediately on startup without waiting for WAL replay to finish",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/prometheus/prometheus/issues/17058",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/dc27a939-6bb8-470c-8250-9f2d2ddfd64c"
+   },
+   {
+    "title": "Prometheus Native Summaries",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Observability"
+    ],
+    "issue": "https://github.com/prometheus/prometheus/issues/16949",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6bd5c5e0-25fc-4214-89ca-a48456d477b9"
+   },
+   {
+    "title": "Prometheus Remote Write 2.0 stability",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Observability"
+    ],
+    "issue": "https://github.com/prometheus/prometheus/issues/16945",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/cc7aedbe-d634-4b91-9d18-62df9e7d858b"
+   },
+   {
+    "title": "Prototyping Prometheus for exploratory use cases",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Design"
+    ],
+    "issue": "https://github.com/prometheus/prometheus/issues/16924",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d16f520b-2b77-4eac-bbd9-5c4cc5fdccf5"
+   },
+   {
+    "title": "Get `PrometheusRemoteWriteReceiver` in OTel-Collector to Alpha Maturity",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Observability"
+    ],
+    "issue": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/37277",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/47603a7d-4dc7-48f0-968f-21c2f18f4e3c"
+   },
+   {
+    "title": "UX Research: How users expect to use OTLP Resource Attributes in Prometheus",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Design"
+    ],
+    "issue": "https://github.com/prometheus/prometheus/issues/15909",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/36e3f336-ce78-4074-b833-012015eb59be"
+   }
+  ]
+ },
+ {
+  "slug": "thanos",
+  "name": "Thanos",
+  "description": "Highly available Prometheus setup with long-term storage.",
+  "repo": "thanos-io/thanos",
+  "logo": "https://avatars.githubusercontent.com/u/49725059?v=4&s=96",
+  "last": "2026-12-17",
+  "tags": [
+   "Go"
+  ],
+  "mentorships": [
+   {
+    "title": "Add support for new PromQL aggregations",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/thanos-io/promql-engine/issues/515",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d58c0d26-e276-4ca5-b2ca-21e6582fbcf7"
+   }
+  ]
+ },
+ {
+  "slug": "the-update-framework-tuf",
+  "name": "The Update Framework (TUF)",
+  "description": "Python reference implementation of The Update Framework (TUF).",
+  "repo": "theupdateframework/python-tuf",
+  "logo": "https://avatars.githubusercontent.com/u/4633028?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Documentation",
+   "Python"
+  ],
+  "mentorships": [
+   {
+    "title": "Add ELI5 documentation / video to TUF",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Documentation"
+    ],
+    "issue": "https://github.com/theupdateframework/theupdateframework.io/issues/132",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/514edf13-be1b-4b3c-a71c-2cacd81c9c8e"
+   },
+   {
+    "title": "Metadata Repository Visualization",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/theupdateframework/specification/issues/312",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ea1a5098-29ce-4799-82e0-07416ab4b56a"
+   }
+  ]
+ },
+ {
+  "slug": "urunc",
+  "name": "urunc",
+  "description": "a simple container runtime that aspires to become `runc` for unikernels.",
+  "repo": "urunc-dev/urunc",
+  "logo": "https://avatars.githubusercontent.com/u/213665315?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Docker",
+   "Kubernetes",
+   "Linux",
+   "Python",
+   "Shell",
+   "Networking",
+   "JavaScript"
+  ],
+  "mentorships": [
+   {
+    "title": "Fuzzing and robustness testing for urunc",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/urunc-dev/urunc/issues/852",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/013ae700-41b4-426c-b265-53edc10b7654"
+   },
+   {
+    "title": "Integration of urunc's sandbox execution with Argo",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Docker"
+    ],
+    "issue": "https://github.com/urunc-dev/urunc/issues/573",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3581574f-5f52-40c7-9a3b-b1dc019949d7"
+   },
+   {
+    "title": "Extensive evaluation of urunc's sandboxing execution model",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Python",
+     "Kubernetes",
+     "Docker",
+     "Shell"
+    ],
+    "issue": "https://github.com/urunc-dev/urunc/issues/574",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b4c74c69-7df6-45da-8727-2bca27ed1e8e"
+   },
+   {
+    "title": "Improve lifecycle management of sandbox monitors",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Docker",
+     "Linux"
+    ],
+    "issue": "https://github.com/urunc-dev/urunc/issues/112",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/02b6f81b-a96d-4fc5-894d-3da12a3564bf"
+   },
+   {
+    "title": "Improving DNS and localhost based networking compatibility for urunc across CNIs",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Linux",
+     "Networking"
+    ],
+    "issue": "https://github.com/urunc-dev/urunc/issues/575",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d11f903e-4d6f-49af-80d8-8fe0d728bce2"
+   },
+   {
+    "title": "Integration of urunc's sandbox execution with Argo",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Docker"
+    ],
+    "issue": "https://github.com/urunc-dev/urunc/issues/573",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/793f9d3c-179b-4e93-8f7a-2ef17caa1324"
+   },
+   {
+    "title": "Create a dashboard and a notification system for CI testing in `urunc",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Python",
+     "JavaScript",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/urunc-dev/urunc/issues/106",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6d6e52c9-d4a0-4d0d-a3d8-f289935d9906"
+   },
+   {
+    "title": "Investigate missing custom OCI Annotations in urunc containers",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "https://github.com/urunc-dev/urunc/issues/12",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f1fb6914-eab7-481b-85ce-78f095ad4989"
+   },
+   {
+    "title": "Optimizing Rootfs Handling with block-based snapshotters in `urunc",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Linux"
+    ],
+    "issue": "https://github.com/urunc-dev/urunc/issues/43",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/59a4a90b-fc38-4aae-a712-b622eab55d61"
+   }
+  ]
+ },
+ {
+  "slug": "velero",
+  "name": "Velero",
+  "description": "Backup and migrate Kubernetes applications and their persistent volumes.",
+  "repo": "velero-io/velero",
+  "logo": "https://avatars.githubusercontent.com/u/259300585?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Kubernetes",
+   "Docker",
+   "CI/CD",
+   "Shell"
+  ],
+  "mentorships": [
+   {
+    "title": "Add CSI Snapshot E2E Tests to Kind CI",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Docker",
+     "CI/CD",
+     "Shell"
+    ],
+    "issue": "https://github.com/velero-io/velero/issues/7507",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b46bf26c-b458-45eb-b842-cbeccfc8b04a"
+   }
+  ]
+ },
+ {
+  "slug": "vitess",
+  "name": "Vitess",
+  "description": "Vitess is a database clustering system for horizontal scaling of MySQL.",
+  "repo": "vitessio/vitess",
+  "logo": "https://avatars.githubusercontent.com/u/33043890?v=4&s=96",
+  "last": "2026-12-21",
+  "tags": [
+   "Go",
+   "Python",
+   "Machine learning"
+  ],
+  "mentorships": [
+   {
+    "title": "Develop an FAQ Chatbot for Vitess using Retrieval-Augmented Generation",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Python",
+     "Machine learning"
+    ],
+    "issue": "https://github.com/vitessio/vitess/issues/17690",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/077e714c-63ad-477d-8124-e879a7ea8fe2"
+   },
+   {
+    "title": "Enhance flag support across Vitess Components",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go"
+    ],
+    "issue": "https://github.com/vitessio/vitess/issues/17687",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2bb1bdc0-3fd7-4537-b44f-9afde27ed9fe"
+   }
+  ]
+ },
+ {
+  "slug": "volcano",
+  "name": "Volcano",
+  "description": "A Cloud Native Batch System.",
+  "repo": "volcano-sh/volcano",
+  "logo": "https://avatars.githubusercontent.com/u/47214749?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "Kubernetes",
+   "Go",
+   "React",
+   "JavaScript",
+   "TypeScript",
+   "Documentation",
+   "Observability",
+   "Docker"
+  ],
+  "mentorships": [
+   {
+    "title": "Build a KVCache-aware scheduler E2E test suite",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Observability"
+    ],
+    "issue": "https://github.com/volcano-sh/kthena/issues/1328",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/16e5821d-2ae3-4145-a729-1b0c755b613b"
+   },
+   {
+    "title": "Generic xPU Topology-Aware Scheduling",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano/issues/5751",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/087b7172-482e-4ae8-af7a-a27f56fbe09f"
+   },
+   {
+    "title": "Kthena LLM Resource Management in Volcano Dashboard",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Observability"
+    ],
+    "issue": "https://github.com/volcano-sh/dashboard/issues/307",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b2d21cb7-4380-4375-9384-ca791e652f0d"
+   },
+   {
+    "title": "Support inPlace rolling update",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/volcano-sh/kthena/issues/1420",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6c797658-daa1-40d6-b24c-3bf496e75755"
+   },
+   {
+    "title": "AgentCube",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "AI"
+    ],
+    "issue": "https://github.com/volcano-sh/agentcube/issues/301",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/9e7dd1c1-5d14-4c5e-af43-83454099e490"
+   },
+   {
+    "title": "Scheduler Management, Observability & Log Explorer UI",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Observability"
+    ],
+    "issue": "https://github.com/volcano-sh/dashboard/issues/197",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/ec54f49d-258f-49b9-9baf-c2c516fbe186"
+   },
+   {
+    "title": "Support Namespace-scoped Queue in Volcano",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Shell"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano/issues/5251",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/9e582ac4-4e12-4fcc-a1cd-27855d79730a"
+   },
+   {
+    "title": "kthena",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "Machine learning",
+     "Networking"
+    ],
+    "issue": "https://github.com/volcano-sh/kthena/issues/939",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/baa6fb1f-58c9-4255-849c-21aca35ce5e1"
+   },
+   {
+    "title": "Add Volcano to Headlamp: Job and Queue Management UI",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "TypeScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/kubernetes-sigs/headlamp/issues/4359",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6d823c50-31c8-4b43-8479-203a0a4685f7"
+   },
+   {
+    "title": "E2E Test Suite for Kthena",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "https://github.com/volcano-sh/kthena/issues/662",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/0b781423-cf4b-4a3c-b714-13f7350c1e63"
+   },
+   {
+    "title": "E2E Test Suite for Volcano Agent Scheduling",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes",
+     "AI",
+     "Documentation",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano/issues/4881",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b350f84f-3fdd-4062-81a9-d4875044ed7b"
+   },
+   {
+    "title": "E2E Test Suite for Volcano-global",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Kubernetes",
+     "Documentation",
+     "CI/CD"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano-global/issues/35",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/f0658f64-42f9-4301-8c2c-9ad7d3328638"
+   },
+   {
+    "title": "Establishing agentCube's authentication and authorisation capabilities",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "https://github.com/volcano-sh/agentcube/issues/156",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/02f3c9db-9462-47df-986c-47cd7c0a2a2a"
+   },
+   {
+    "title": "Optimising Kthena's autoscaler",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Docker"
+    ],
+    "issue": "https://github.com/volcano-sh/kthena/issues/663",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4127a1fe-a8cb-45fe-931f-2a31eb5ca57c"
+   },
+   {
+    "title": "Volcano Documentation & Website Revamp with Docusaurus",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Kubernetes",
+     "Documentation"
+    ],
+    "issue": "https://github.com/volcano-sh/website/issues/398",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/7243aae3-dfab-4d20-a453-b6daa513544b"
+   },
+   {
+    "title": "Enhance JobFlow Functionality",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano/issues/4275",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/6e853798-e2a3-445f-89f4-63c2e5acc58b"
+   },
+   {
+    "title": "Enhance Volcano Dashboard UX and Functionality",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "JavaScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano/issues/4277",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e81c895a-69f9-4c63-b4fe-e9352c3fa2e7"
+   },
+   {
+    "title": "Enhance Volcano Official Documentation",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Documentation"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano/issues/4278",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a8bafeea-f608-4e73-9a44-ca60c309536f"
+   },
+   {
+    "title": "Implement Volcano Scheduler Simulator",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano/issues/4276",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/017774aa-f821-49c6-b701-fef1a0fae17b"
+   },
+   {
+    "title": "Coordinate descheduler and Volcano to support resource defragmentation",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano/issues/3948",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/607246c3-f48b-446c-a7cc-10c0068c553f"
+   },
+   {
+    "title": "Volcano dashboard feature enhancements",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "JavaScript",
+     "React",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/volcano-sh/dashboard/issues/11",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/438c1fec-d3d3-4ab0-82ce-499993f8b681"
+   },
+   {
+    "title": "Volcano supports queue-level scheduling policies",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Go",
+     "Kubernetes"
+    ],
+    "issue": "https://github.com/volcano-sh/volcano/issues/3992",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a785c059-fb70-41aa-88a2-62692ab2ca98"
+   }
+  ]
+ },
+ {
+  "slug": "wasmedge",
+  "name": "WasmEdge",
+  "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices.",
+  "repo": "WasmEdge/WasmEdge",
+  "logo": "https://avatars.githubusercontent.com/u/83329692?v=4&s=96",
+  "last": "2026-12-22",
+  "tags": [
+   "C++",
+   "WebAssembly",
+   "Rust",
+   "Machine learning",
+   "C",
+   "AI",
+   "Python",
+   "Documentation"
+  ],
+  "mentorships": [
+   {
+    "title": "Support for the Wide Arithmetic Proposal",
+    "year": 2026,
+    "term": 3,
+    "tags": [
+     "C++",
+     "WebAssembly"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/5153",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/14d8a870-ed14-4a49-8b8c-8ac50c4605cc"
+   },
+   {
+    "title": "Memory alignment in WASM instructions",
+    "year": 2026,
+    "term": 2,
+    "tags": [
+     "C++",
+     "WebAssembly"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4820",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/64753a7f-5823-4909-86ac-9d36bd6b7323"
+   },
+   {
+    "title": "Enable JIT mode support for per-function compilation",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "C++",
+     "WebAssembly"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4516",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/59fd2575-e4ac-4526-8866-bda78d760533"
+   },
+   {
+    "title": "Extend sub-command of WasmEdge CLI tool",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "C++",
+     "C",
+     "WebAssembly"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4513",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5a701778-f5eb-493b-a8f9-d9a146ccefe6"
+   },
+   {
+    "title": "Module instance dependency tree in WASM store",
+    "year": 2026,
+    "term": 1,
+    "tags": [
+     "C++",
+     "C",
+     "WebAssembly"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4514",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/53085238-2bfa-4d26-99d6-2b797e693d08"
+   },
+   {
+    "title": "Implement the remaining features of wasmedgeup",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Rust"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4283",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/54acdf6e-e53f-4a18-9b4b-8797da503150"
+   },
+   {
+    "title": "Pointer alignment checking for WASI host function arguments",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "C++",
+     "C",
+     "WebAssembly"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4280",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a0542cf9-a862-4055-8961-d2aede3d91a6"
+   },
+   {
+    "title": "Rust Coder for Claude Code",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Python",
+     "Rust",
+     "C++"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4284",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/534539a6-9265-466e-8707-8f228a7e5c3d"
+   },
+   {
+    "title": "Support the Responses API in Llama Nexus",
+    "year": 2025,
+    "term": 3,
+    "tags": [
+     "Rust",
+     "AI"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4286",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/31044818-fe9d-478d-b740-5d4c8a4c49c2"
+   },
+   {
+    "title": "Create an MCP-based AI agent to help LF certificate prep",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Python",
+     "Rust",
+     "Machine learning",
+     "AI",
+     "Documentation"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4109",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5070cba4-8c1e-4392-8cf8-cd9bebb5277e"
+   },
+   {
+    "title": "Port WasmEdge and the WASI-NN ggml backend to the s390x platform",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "C++"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4010",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d82c102b-4f82-4ca8-9627-25ef9d745321"
+   },
+   {
+    "title": "Support bitnet.cpp as a new WASI-NN plugin",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "C++",
+     "WebAssembly",
+     "Machine learning"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4110",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d7ee97d4-ee89-4cce-a128-34f87fe2fb5a"
+   },
+   {
+    "title": "Use Runwasi with WasmEdge runtime to test multiple WASM apps as cloud services",
+    "year": 2025,
+    "term": 2,
+    "tags": [
+     "Rust",
+     "C++",
+     "Shell"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/4011",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/e54744c7-0435-42bb-b9aa-60e8df1c9081"
+   },
+   {
+    "title": "Create a Japanese translation agent for CNCF videos",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Machine learning",
+     "AI"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/3986",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5ba528fe-9704-4e11-b46d-607a5ad1e838"
+   },
+   {
+    "title": "Implement a new WasmEdge installer in Rust",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/3990",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/79119ceb-7c52-4b9f-b1f2-694b9d1117e3"
+   },
+   {
+    "title": "Implement component model's validator",
+    "year": 2025,
+    "term": 1,
+    "tags": [],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/3966",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/97f77900-7f5c-45e4-9b0c-638c2db6a8e4"
+   },
+   {
+    "title": "Improve the WasmEdge-based Rust coding assistant for inference-time scaling",
+    "year": 2025,
+    "term": 1,
+    "tags": [
+     "Rust",
+     "Machine learning",
+     "Documentation"
+    ],
+    "issue": "https://github.com/WasmEdge/WasmEdge/issues/3985",
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/626ca1e4-9869-4401-8e45-68041ebc98cf"
+   }
+  ]
+ }
+]

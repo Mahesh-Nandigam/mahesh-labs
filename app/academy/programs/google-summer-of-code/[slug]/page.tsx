@@ -24,11 +24,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${entry.org.name} · GSoC 2027 beginner guide`,
     description: entry.summary.description,
-    alternates: { canonical: `/gsoc/2027/${entry.org.slug}/` },
+    alternates: { canonical: `/academy/programs/google-summer-of-code/${entry.org.slug}/` },
     openGraph: {
       title: `${entry.org.name} · GSoC 2027 | MaheshLabs`,
       description: entry.summary.description,
-      url: `/gsoc/2027/${entry.org.slug}/`,
+      url: `/academy/programs/google-summer-of-code/${entry.org.slug}/`,
       type: "article",
       images: [entry.summary.logo],
     },
@@ -113,7 +113,7 @@ function Activity({ repo }: { repo: Research }) {
       )}
       <div className={s.links}>
         <External href={repo.prUrl}>All pull requests · 19 Nov–18 Dec</External>
-        <Link href="/gsoc/2027/start/#methods">How we counted</Link>
+        <Link href="/academy/programs/google-summer-of-code/start/#methods">How we counted</Link>
       </div>
     </section>
   );
@@ -254,7 +254,7 @@ function GettingStarted({ entry, repo }: { entry: Details; repo: string }) {
             <p>
               Check the tool versions and prerequisites in the linked
               instructions first.{" "}
-              <Link href="/gsoc/2027/start/#setup">New to Git?</Link>
+              <Link href="/academy/programs/google-summer-of-code/start/#setup">New to Git?</Link>
             </p>
           )
         )}
@@ -551,9 +551,9 @@ function GettingStarted({ entry, repo }: { entry: Details; repo: string }) {
               Explore {entry.snapshot.project}
             </External>
           ) : practiceOnly ? (
-            <Link href="/gsoc/2027/?setup=1">Explore hands-on guides →</Link>
+            <Link href="/academy/programs/google-summer-of-code/?setup=1">Explore hands-on guides →</Link>
           ) : (
-            <Link href="/gsoc/2027/start/#check">
+            <Link href="/academy/programs/google-summer-of-code/start/#check">
               Check for existing work →
             </Link>
           )}
@@ -614,7 +614,7 @@ export default async function OrgPage({ params, searchParams }: Props) {
   return (
     <main id="main" className={`wrap ${s.page} ${s.detail}`}>
       <div className={s.breadcrumb}>
-        <Link href={`/gsoc/2027/${suffix}`}>← GSoC 2027 directory</Link>
+        <Link href={`/academy/programs/google-summer-of-code/${suffix}`}>← GSoC 2027 directory</Link>
         <Save name={org.name} slug={org.slug} label />
       </div>
       <div className={s.identity}>
@@ -723,7 +723,7 @@ export default async function OrgPage({ params, searchParams }: Props) {
                   {paths.map((r) => (
                     <Link
                       key={r}
-                      href={`/gsoc/2027/${org.slug}/${suffix}${suffix ? "&" : "?"}repo=${encodeURIComponent(r)}#project`}
+                      href={`/academy/programs/google-summer-of-code/${org.slug}/${suffix}${suffix ? "&" : "?"}repo=${encodeURIComponent(r)}#project`}
                       aria-current={r === repo ? "true" : undefined}
                     >
                       {r}

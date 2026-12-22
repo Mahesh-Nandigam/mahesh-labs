@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Your first open source contribution · GSoC 2027",
   openGraph: {
     title: "Your first open source contribution | MaheshLabs",
-    url: "/gsoc/2027/start/",
+    url: "/academy/programs/google-summer-of-code/start/",
     type: "article",
   },
   twitter: {
@@ -21,7 +21,7 @@ export default function Start() {
   return (
     <main id="main" className={`wrap ${s.page} ${s.article}`}>
       <div className={s.breadcrumb}>
-        <Link href="/gsoc/2027/">← GSoC 2027 directory</Link>
+        <Link href="/academy/programs/google-summer-of-code/">← GSoC 2027 directory</Link>
       </div>
       <p className={`eyebrow ${s.kicker}`}>A first contribution</p>
       <h1>
@@ -68,8 +68,8 @@ export default function Start() {
           past work.
         </p>
         <div className={s.links}>
-          <Link href="/gsoc/2027/?setup=browser">Try a browser exercise →</Link>
-          <Link href="/gsoc/2027/?setup=local">Find local setups →</Link>
+          <Link href="/academy/programs/google-summer-of-code/?setup=browser">Try a browser exercise →</Link>
+          <Link href="/academy/programs/google-summer-of-code/?setup=local">Find local setups →</Link>
           <Link href="/episodes/?topic=GSoC">
             Hear from past contributors →
           </Link>
@@ -255,7 +255,7 @@ export default function Start() {
           This is an independent MaheshLabs guide. Google and the participating
           organizations make their own decisions.
         </p>
-        <Link className="button button-blue" href="/gsoc/2027/">
+        <Link className="button button-blue" href="/academy/programs/google-summer-of-code/">
           Explore organizations →
         </Link>
       </section>

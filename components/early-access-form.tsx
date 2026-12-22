@@ -22,7 +22,7 @@ export function EarlyAccessForm({ episode }: { episode: number }) {
       finally { setBusy(false); }
     }}>
       <label className="sr-only" htmlFor={id}>Your newsletter email address</label>
-      <div className="newsletter-input-row"><input id={id} type="email" name="email" placeholder="Your newsletter email" autoComplete="email" required maxLength={254} disabled={busy} /><button className="button button-blue" disabled={busy}>{busy ? "Requesting…" : "Email me access"}</button></div>
+      <div className="field"><input id={id} type="email" name="email" placeholder="Your newsletter email" autoComplete="email" required maxLength={254} disabled={busy} /><button className="button button-blue" disabled={busy}>{busy ? "Requesting…" : "Email me access"}</button></div>
       {message && <p className="form-message" role="status">{message}</p>}
     </form>
   </section>;

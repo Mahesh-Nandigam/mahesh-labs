@@ -8,11 +8,14 @@ import {
   type ReactNode,
 } from "react";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
+import { NewsletterIcon } from "./navigation-icons";
 import { NewsletterForm } from "./newsletter-form";
 
 const subscribedKey = "maheshlabs-newsletter-subscribed";
 const dismissalCountKey = "maheshlabs-newsletter-dismissals";
-const maxDismissals = 3;
+const maxDismissals = 1;
+const minimumVisit = 20_000;
 const NewsletterContext = createContext({
   subscribed: false,
   markSubscribed: () => {},
@@ -22,14 +25,17 @@ export function useNewsletter() {
 }
 
 export function NewsletterProvider({ children }: { children: ReactNode }) {
+  const pathname = usePathname();
   const [subscribed, setSubscribed] = useState(false);
   const [ready, setReady] = useState(false);
   const [open, setOpen] = useState(false);
   const prompted = useRef(false);
   const dismissalCount = useRef(0);
+  const visitStart = useRef(0);
   const dialog = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
+    visitStart.current ||= Date.now();
     try {
       setSubscribed(localStorage.getItem(subscribedKey) === "1");
       const storedCount = Number(localStorage.getItem(dismissalCountKey));
@@ -60,9 +66,17 @@ export function NewsletterProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     if (!ready || subscribed || open) return;
+    // Never interrupt someone who came to watch.
+    if (/^\/episodes\/\d/.test(pathname)) return;
     if (prompted.current || dismissalCount.current >= maxDismissals) return;
-    let timer: ReturnType<typeof setTimeout>;
+    // Ask once, after someone has spent time here and scrolled well into this page.
+    let engaged = false;
+    const onScroll = () => {
+      const { scrollHeight } = document.documentElement;
+      engaged ||= window.scrollY + window.innerHeight > scrollHeight * 0.6;
+    };
     const showPrompt = () => {
+      if (!engaged || Date.now() - visitStart.current < minimumVisit) return;
       // Wait while someone is typing, watching, or using another dialog.
       if (
         document.visibilityState !== "visible" ||
@@ -71,15 +85,18 @@ export function NewsletterProvider({ children }: { children: ReactNode }) {
         document.fullscreenElement ||
         Array.from(document.querySelectorAll("video")).some(video => !video.paused)
       ) {
-        timer = setTimeout(showPrompt, 5000);
         return;
       }
       rememberPrompt();
       setOpen(true);
     };
-    timer = setTimeout(showPrompt, 5000);
-    return () => clearTimeout(timer);
-  }, [ready, subscribed, open]);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    const timer = setInterval(showPrompt, 2000);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      clearInterval(timer);
+    };
+  }, [ready, subscribed, open, pathname]);
 
   useEffect(() => {
     const element = dialog.current;
@@ -111,21 +128,12 @@ export function NewsletterProvider({ children }: { children: ReactNode }) {
             setOpen(true);
           }}
         >
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.6"
-            aria-hidden="true"
-          >
-            <rect x="3" y="5" width="18" height="14" rx="3" />
-            <path d="m4 7 8 6 8-6" />
-          </svg>
+          <NewsletterIcon />
         </button>
       )}
       <dialog
         ref={dialog}
-        className="newsletter-dialog"
+        className="newsletter-dialog hue-green"
         aria-labelledby="newsletter-popup-title"
         aria-describedby="newsletter-popup-description"
         onCancel={() => setOpen(false)}
@@ -152,9 +160,10 @@ export function NewsletterProvider({ children }: { children: ReactNode }) {
             </svg>
           </button>
           <div className="newsletter-popup-brand">
+            <NewsletterIcon />
             <p className="newsletter-popup-name">
               The{" "}
-              <Image src="/assets/wordmark.svg" width={144} height={28} alt="Mahesh Labs" />
+              <Image src="/assets/wordmark.svg" width={144} height={28} alt="MaheshLabs" />
               {" "}newsletter
             </p>
           </div>

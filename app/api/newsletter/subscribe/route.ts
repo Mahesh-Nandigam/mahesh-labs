@@ -15,6 +15,7 @@ export async function POST(request: Request) {
         email: emailSchema,
         consent: z.literal(true),
         website: z.string().max(200).optional(),
+        source: z.enum(["website", "academy"]).default("website"),
       })
       .safeParse(await readJson(request));
     if (!parsed.success)
@@ -22,11 +23,11 @@ export async function POST(request: Request) {
     if (parsed.data.website) return Response.json({ ok: true });
     await rateLimit(request, "newsletter-signup", 10, 600);
     const result = await db().query(
-      `INSERT INTO newsletter_subscribers (email,consent_text) VALUES ($1,$2) ON CONFLICT (email) DO UPDATE SET email=EXCLUDED.email RETURNING status`,
-      [parsed.data.email, consentText],
+      `INSERT INTO newsletter_subscribers (email,consent_text,source) VALUES ($1,$2,$3) ON CONFLICT (email) DO UPDATE SET email=EXCLUDED.email RETURNING status`,
+      [parsed.data.email, consentText[parsed.data.source], parsed.data.source],
     );
     if (result.rows[0].status !== "subscribed")
-      throw new HttpError(409, "This address is unsubscribed. Please contact Mahesh Labs if you would like to rejoin.");
+      throw new HttpError(409, "This address is unsubscribed. Please contact MaheshLabs if you would like to rejoin.");
     return Response.json({ ok: true });
   } catch (error) {
     return apiError(error);

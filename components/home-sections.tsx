@@ -3,6 +3,13 @@ import Link from "next/link";
 import { creators } from "@/lib/creators";
 import { type Episode, episodePath } from "@/lib/episodes";
 import { FeaturedEpisodes } from "./featured-episodes";
+import {
+  ChatIcon,
+  ConversationsIcon,
+  IdeaIcon,
+  PeopleIcon,
+} from "./navigation-icons";
+import { ProfileLinks } from "./profile-links";
 import { SocialIcon } from "./social-icon";
 import type homepageContent from "@/content/homepage.json";
 
@@ -20,13 +27,11 @@ export function Hero({
     .sort((a, b) => b.number - a.number);
   const latestEpisode = releasedEpisodes[0];
   return (
-    <section className="hero wrap" aria-labelledby="hero-title">
+    <section className="hero wrap hue-blue" aria-labelledby="hero-title">
       <div className="hero-copy">
         <p className="eyebrow">
-          <span className="little-mark" aria-hidden="true">
-            <SocialIcon platform="youtube" />
-          </span>{" "}
-          NEW EPISODES EVERY SATURDAY
+          <ConversationsIcon />
+          New episodes every Saturday
         </p>
         <h1 id="hero-title" className="hero-mission-title">
           <span className="cms-lines">{content.heroTitle}</span>
@@ -44,7 +49,7 @@ export function Hero({
               latest podcast
             </Link>
           )}
-          <a className="text-link" href="#episodes">
+          <a className="button button-outline" href="#episodes">
             Explore the conversations
           </a>
         </div>
@@ -99,7 +104,7 @@ export function Hero({
         />
       ) : (
         <div className="hero-no-episodes">
-          <p className="eyebrow">SOMETHING GOOD IS ON THE WAY</p>
+          <p className="eyebrow">Something good is on the way</p>
           <h2>
             A new conversation
             <br />
@@ -118,15 +123,15 @@ export function TopicRibbon() {
   return (
     <div className="topic-ribbon" aria-label="Topics we talk about">
       <div className="wrap ribbon-inner">
-        <span>CAREERS &amp; GROWTH</span>
-        <span aria-hidden="true">◆</span>
-        <span>BUSINESS &amp; IDEAS</span>
-        <span aria-hidden="true">◆</span>
-        <span>CREATIVITY</span>
-        <span aria-hidden="true">◆</span>
-        <span>LIFE &amp; CULTURE</span>
-        <span aria-hidden="true">◆</span>
-        <span>HUMAN STORIES</span>
+        <span>Careers &amp; growth</span>
+        <i aria-hidden="true" />
+        <span>Business &amp; ideas</span>
+        <i aria-hidden="true" />
+        <span>Creativity</span>
+        <i aria-hidden="true" />
+        <span>Life &amp; culture</span>
+        <i aria-hidden="true" />
+        <span>Human stories</span>
       </div>
     </div>
   );
@@ -136,15 +141,12 @@ export function OurStory({ content }: { content: HomepageContent }) {
   return (
     <section
       id="about"
-      className="about-section section-space"
+      className="about-section panel wrap hue-amber"
       aria-labelledby="about-title"
     >
-      <div className="wrap about-layout">
+      <div className="about-layout">
         <div className="story-identity">
-          <p className="eyebrow">WHY WE’RE HERE</p>
-          <span className="about-asterisk" aria-hidden="true">
-            <Image src="/assets/brand-mark.svg" width={160} height={160} alt="" />
-          </span>
+          <IdeaIcon />
           <p className="small-note">
             A bit of curiosity
             <br />
@@ -152,6 +154,7 @@ export function OurStory({ content }: { content: HomepageContent }) {
           </p>
         </div>
         <div>
+          <p className="eyebrow">Why we’re here</p>
           <h2 id="about-title">
             <span className="cms-lines">{content.storyTitle}</span>{" "}
             <em>{content.storyEmphasis}</em>
@@ -171,17 +174,20 @@ export function OurTeam({ content }: { content: HomepageContent }) {
   return (
     <section
       id="team"
-      className="team-section wrap section-space"
+      className="team-section wrap section-space hue-amber"
       aria-labelledby="team-title"
     >
-      <div className="section-heading team-heading">
-        <p className="eyebrow">MEET THE CREATORS</p>
+      <div className="section-heading">
+        <div>
+        <p className="eyebrow">
+          <PeopleIcon />
+          Meet the creators
+        </p>
         <h2 id="team-title">
-          Two friends.
-          <br />
-          One shared <em>curiosity.</em>
+          Two friends. One shared <em>curiosity.</em>
         </h2>
-        <p className="team-intro">{content.teamIntro}</p>
+        </div>
+        <p>{content.teamIntro}</p>
       </div>
       <div className="team-grid">
         {creators.map((creator) => (
@@ -195,24 +201,15 @@ export function OurTeam({ content }: { content: HomepageContent }) {
                 alt={creator.name}
               />
               <div>
-                <p className="eyebrow">{creator.eyebrow.toUpperCase()}</p>
+                {creator.eyebrow !== creator.role && (
+                  <p className="eyebrow">{creator.eyebrow}</p>
+                )}
                 <h3>{creator.name}</h3>
                 <p>{creator.role}</p>
               </div>
             </div>
             <p>{creator.description}</p>
-            <div className="team-links">
-              {creator.links.map((link) => (
-                <a
-                  href={link.url}
-                  key={link.name}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {link.name}
-                </a>
-              ))}
-            </div>
+            <ProfileLinks links={creator.links} />
           </article>
         ))}
       </div>
@@ -222,17 +219,20 @@ export function OurTeam({ content }: { content: HomepageContent }) {
 
 export function Connect() {
   return (
-    <section id="connect" className="connect-section">
-      <div className="wrap connect-layout">
+    <section id="connect" className="connect-section panel wrap hue-purple">
+      <div className="connect-layout">
         <div>
-          <p className="eyebrow">LET’S KEEP THE CONVERSATION GOING</p>
+          <p className="eyebrow">
+            <ChatIcon />
+            Let’s keep the conversation going
+          </p>
           <h2>
             Stay curious.
             <br />
             <em>See you Saturday.</em>
           </h2>
           <p>
-            New episodes every Saturday on Mahesh Nandigam’s channel.
+            New episodes every Saturday on Mahesh Nandigam’s channel.{" "}
             <br />
             Subscribe and come along for the next conversation.
           </p>
@@ -242,14 +242,11 @@ export function Connect() {
             target="_blank"
             rel="noopener"
           >
-            <span className="play-icon" aria-hidden="true"></span> Subscribe on
-            YouTube
+            <SocialIcon platform="youtube" />
+            Subscribe on YouTube
           </a>
         </div>
         <aside className="conversation-invite">
-          <span className="invite-symbol" aria-hidden="true">
-            “
-          </span>
           <h3>Who should we invite next?</h3>
           <p>
             Want to join us as a guest? Tell us what you’d like to talk about.
@@ -262,9 +259,7 @@ export function Connect() {
             rel="noopener"
           >
             Get in touch on X{" "}
-            <span className="external-symbol" aria-hidden="true">
-              ↗
-            </span>
+            <span aria-hidden="true">↗</span>
           </a>
         </aside>
       </div>

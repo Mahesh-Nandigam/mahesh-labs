@@ -7,7 +7,7 @@ export function GsocBanner() {
     <Link
       id="gsoc"
       className={`wrap ${styles.banner}`}
-      href="/gsoc/2027/"
+      href="/academy/programs/google-summer-of-code/"
       aria-labelledby="gsoc-heading gsoc-action"
       aria-describedby="gsoc-caption"
     >
