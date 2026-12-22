@@ -10,6 +10,8 @@ export function BlogContents({
 }) {
   const sidebar = useRef<HTMLElement>(null);
   const [activeId, setActiveId] = useState(contents[0]?.id);
+  // On phones the list starts closed, so the article comes first.
+  const [open, setOpen] = useState(false);
 
   useEffect(() => {
     const article = sidebar.current?.parentElement?.querySelector("article");
@@ -72,13 +74,35 @@ export function BlogContents({
   return (
     <aside className="blog-toc" ref={sidebar}>
       <p>In this article</p>
-      <nav aria-label="Table of contents">
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-controls="article-contents"
+        onClick={() => setOpen(!open)}
+      >
+        In this article
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+          <path
+            d="m6 9 6 6 6-6"
+            stroke="currentColor"
+            strokeWidth="1.8"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </button>
+      <nav
+        id="article-contents"
+        className={open ? "is-open" : undefined}
+        aria-label="Table of contents"
+      >
         {contents.map((item) => (
           <a
             key={item.id}
             className={item.level === 3 ? "nested" : undefined}
             href={`#${item.id}`}
             aria-current={activeId === item.id ? "location" : undefined}
+            onClick={() => setOpen(false)}
           >
             {item.title}
           </a>

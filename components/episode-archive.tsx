@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { sortEpisodes, type Episode } from "@/lib/episodes";
 import { EpisodeCard } from "./episode-card";
-import { SearchIcon } from "./icons";
+import { ArrowIcon, SearchIcon } from "./icons";
 import { ConversationsIcon } from "./navigation-icons";
 
 export interface TopicFilter {
@@ -64,8 +64,13 @@ export function EpisodeArchive({
               autoComplete="off"
             />
             <input type="hidden" name="topic" value={initialTopic} />
-            <button className="button" type="submit">
-              Search
+            <button
+              className="button field-send"
+              type="submit"
+              aria-label="Search"
+              title="Search"
+            >
+              <ArrowIcon />
             </button>
           </form>
         )}

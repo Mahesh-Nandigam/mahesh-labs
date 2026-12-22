@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { authClient } from "@/lib/auth-client";
+import { ArrowIcon } from "./icons";
 
 type Provider = "google" | "discord";
 
@@ -159,10 +160,12 @@ export function AcademySignIn({
             disabled={!providers.email || Boolean(busy)}
           />
           <button
-            className="button button-blue"
+            className="button button-blue field-send"
             disabled={!providers.email || Boolean(busy)}
+            aria-label={busy === "email" ? "Sending…" : "Email me a link"}
+            title="Email me a link"
           >
-            {busy === "email" ? "Sending…" : "Email me a link"}
+            <ArrowIcon />
           </button>
         </div>
         <label>
