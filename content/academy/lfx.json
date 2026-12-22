@@ -211,7 +211,8 @@
      "Networking"
     ],
     "issue": "https://github.com/chaos-mesh/chaos-mesh/issues/4903",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/3ee1332b-7cdb-4b63-ba02-a4e6a8d67897"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3ee1332b-7cdb-4b63-ba02-a4e6a8d67897",
+    "listed": true
    }
   ]
  },
@@ -316,7 +317,8 @@
      "Kubernetes"
     ],
     "issue": "https://github.com/cloudnative-pg/cnpg-i-hello-world/issues/183",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/cabc7391-4956-42b2-b91c-d261816b7289"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/cabc7391-4956-42b2-b91c-d261816b7289",
+    "listed": true
    },
    {
     "title": "Implementing “Declarative Management of PostgreSQL Foreign Data Wrappers” in CloudNativePG",
@@ -405,7 +407,8 @@
      "Kubernetes"
     ],
     "issue": "https://github.com/envoyproxy/gateway/issues/4494",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/5c427ca3-19f3-4c66-887c-3a3489893300"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/5c427ca3-19f3-4c66-887c-3a3489893300",
+    "listed": true
    },
    {
     "title": "Enhancing Envoy Gateway Documentation Using CNCF Tech Docs Analysis Framework",
@@ -450,7 +453,8 @@
      "Go"
     ],
     "issue": "https://github.com/etcd-io/etcd/issues/21159",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/90bcea22-62eb-4e81-aa0f-89b517b2a620"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/90bcea22-62eb-4e81-aa0f-89b517b2a620",
+    "listed": true
    }
   ]
  },
@@ -648,7 +652,8 @@
      "Go"
     ],
     "issue": "https://github.com/goharbor/harbor-cli/issues/821",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/007ce352-4c84-441c-9665-5f2fdc4ffb42"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/007ce352-4c84-441c-9665-5f2fdc4ffb42",
+    "listed": true
    },
    {
     "title": "Harbor Satellite: Ground Control CLI and Kubernetes Fleet Operator",
@@ -724,7 +729,8 @@
     "term": 3,
     "tags": [],
     "issue": "https://github.com/goharbor/harbor/issues/21986",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/98096893-507a-4c78-a46a-e7541b441e2d"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/98096893-507a-4c78-a46a-e7541b441e2d",
+    "listed": true
    },
    {
     "title": "Harbor Satellite: Q&A and Docs",
@@ -732,7 +738,8 @@
     "term": 3,
     "tags": [],
     "issue": "https://github.com/goharbor/harbor/issues/21959",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/efdf193a-727e-4183-9f12-d72857922e2f"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/efdf193a-727e-4183-9f12-d72857922e2f",
+    "listed": true
    },
    {
     "title": "Harbor CLI",
@@ -750,7 +757,8 @@
     "term": 2,
     "tags": [],
     "issue": "https://github.com/goharbor/harbor/issues/21986",
-    "url": ""
+    "url": "",
+    "listed": true
    },
    {
     "title": "Implementing Ground Control for Harbor Satellite",
@@ -1540,7 +1548,8 @@
      "Rust"
     ],
     "issue": "https://github.com/kcl-lang/kpm/issues/593",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/b9fafd6f-194a-48c8-be37-05a644b00b6d"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/b9fafd6f-194a-48c8-be37-05a644b00b6d",
+    "listed": true
    },
    {
     "title": "KPM & LSP Integrated",
@@ -1718,7 +1727,8 @@
      "Docker"
     ],
     "issue": "https://github.com/kmesh-net/kmesh/issues/1571",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/2df8e950-a1cc-4c2b-9cbe-15574ce001ad"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2df8e950-a1cc-4c2b-9cbe-15574ce001ad",
+    "listed": true
    },
    {
     "title": "Improving Ipsec's Stability and Ease of Use",
@@ -1751,7 +1761,8 @@
      "Go"
     ],
     "issue": "https://github.com/kmesh-net/kmesh/issues/1210",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/2a955954-1a86-4835-be29-f4c70bfd77d2"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/2a955954-1a86-4835-be29-f4c70bfd77d2",
+    "listed": true
    },
    {
     "title": "Kmesh eBPF unit test",
@@ -2417,7 +2428,8 @@
      "Machine learning"
     ],
     "issue": "https://github.com/kubeedge/kubeedge/issues/6312",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/1d432ec0-17cf-4092-9356-f69b1d5e140e"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/1d432ec0-17cf-4092-9356-f69b1d5e140e",
+    "listed": true
    },
    {
     "title": "Embodied Intelligence Benchmarking Framework for Industrial Manufacturing with KubeEdge-Ianvs",
@@ -2940,7 +2952,8 @@
      "Kubernetes"
     ],
     "issue": "https://github.com/kubestellar/kubestellar/issues/3072",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/77a6f9f0-bd0f-4eb4-9d37-408b517f9208"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/77a6f9f0-bd0f-4eb4-9d37-408b517f9208",
+    "listed": true
    },
    {
     "title": "Developer Relations & Community Growth for KubeStellar UI",
@@ -3051,7 +3064,8 @@
     "term": 2,
     "tags": [],
     "issue": "https://github.com/kubestellar/ui/issues/607",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/161ae153-3d60-499e-9791-863635d68864"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/161ae153-3d60-499e-9791-863635d68864",
+    "listed": true
    },
    {
     "title": "UX/UI Mentorship: Design System Foundations for KubeStellar",
@@ -3101,7 +3115,8 @@
     "term": 1,
     "tags": [],
     "issue": "https://github.com/kubestellar/ui/issues/49",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/11478e3c-ac06-4d15-a11f-a7bf1f9994e3"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/11478e3c-ac06-4d15-a11f-a7bf1f9994e3",
+    "listed": true
    },
    {
     "title": "Implement an ITS Frontend Supported by ITS Backend Endpoints",
@@ -3229,7 +3244,8 @@
      "Security"
     ],
     "issue": "https://github.com/kyverno/kyverno/issues/15990",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/a37b94f5-b609-48be-9c5c-68825b3b7a73"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/a37b94f5-b609-48be-9c5c-68825b3b7a73",
+    "listed": true
    },
    {
     "title": "DevRel",
@@ -3291,7 +3307,8 @@
      "Kubernetes"
     ],
     "issue": "",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/bafc9296-3069-432e-b1fc-600b7a6ad590"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/bafc9296-3069-432e-b1fc-600b7a6ad590",
+    "listed": true
    },
    {
     "title": "Support Namespaced CEL-Based Policies",
@@ -3683,7 +3700,8 @@
      "Kubernetes"
     ],
     "issue": "https://github.com/meshery/meshery/issues/14793",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/8a048110-059d-4928-bd94-00fd5f5e500d"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/8a048110-059d-4928-bd94-00fd5f5e500d",
+    "listed": true
    },
    {
     "title": "Solutions Architecture of Popular Cloud Native Deployments",
@@ -4027,7 +4045,8 @@
      "Shell"
     ],
     "issue": "https://github.com/openkruise/openkruise.io/issues/316",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/c2c4ac27-70f0-41da-8969-7b22e3f21c68"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/c2c4ac27-70f0-41da-8969-7b22e3f21c68",
+    "listed": true
    },
    {
     "title": "Dynamic Volume Mounting for JuiceFS and Ceph in OpenKruise Agents",
@@ -4051,7 +4070,8 @@
      "Shell"
     ],
     "issue": "https://github.com/openkruise/agents/issues/314",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/fe38c553-a066-44b0-8192-f5a5bee5074b"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/fe38c553-a066-44b0-8192-f5a5bee5074b",
+    "listed": true
    },
    {
     "title": "KruiseGame Cloud-Hosted Version Development",
@@ -4062,7 +4082,8 @@
      "Kubernetes"
     ],
     "issue": "https://github.com/openkruise/kruise-game/issues/304",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/d1e7cffe-6363-4439-8715-33019490da7f"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/d1e7cffe-6363-4439-8715-33019490da7f",
+    "listed": true
    },
    {
     "title": "OpenKruise: Progressive Configmap Inplace Reloading",
@@ -4409,7 +4430,8 @@
      "CI/CD"
     ],
     "issue": "https://github.com/pipe-cd/pipecd/issues/6441",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/59990960-32be-4bb7-937f-4c749c02e715"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/59990960-32be-4bb7-937f-4c749c02e715",
+    "listed": true
    },
    {
     "title": "Multi-cluster Kubernetes plugin for Pipedv1",
@@ -4697,7 +4719,8 @@
      "Docker"
     ],
     "issue": "https://github.com/urunc-dev/urunc/issues/573",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/3581574f-5f52-40c7-9a3b-b1dc019949d7"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/3581574f-5f52-40c7-9a3b-b1dc019949d7",
+    "listed": true
    },
    {
     "title": "Extensive evaluation of urunc's sandboxing execution model",
@@ -4745,7 +4768,8 @@
      "Docker"
     ],
     "issue": "https://github.com/urunc-dev/urunc/issues/573",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/793f9d3c-179b-4e93-8f7a-2ef17caa1324"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/793f9d3c-179b-4e93-8f7a-2ef17caa1324",
+    "listed": true
    },
    {
     "title": "Create a dashboard and a notification system for CI testing in `urunc",
@@ -4928,7 +4952,8 @@
      "AI"
     ],
     "issue": "https://github.com/volcano-sh/agentcube/issues/301",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/9e7dd1c1-5d14-4c5e-af43-83454099e490"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/9e7dd1c1-5d14-4c5e-af43-83454099e490",
+    "listed": true
    },
    {
     "title": "Scheduler Management, Observability & Log Explorer UI",
@@ -5038,7 +5063,8 @@
      "Docker"
     ],
     "issue": "https://github.com/volcano-sh/kthena/issues/663",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/4127a1fe-a8cb-45fe-931f-2a31eb5ca57c"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/4127a1fe-a8cb-45fe-931f-2a31eb5ca57c",
+    "listed": true
    },
    {
     "title": "Volcano Documentation & Website Revamp with Docusaurus",
@@ -5241,7 +5267,8 @@
      "C++"
     ],
     "issue": "https://github.com/WasmEdge/WasmEdge/issues/4284",
-    "url": "https://mentorship.lfx.linuxfoundation.org/project/534539a6-9265-466e-8707-8f228a7e5c3d"
+    "url": "https://mentorship.lfx.linuxfoundation.org/project/534539a6-9265-466e-8707-8f228a7e5c3d",
+    "listed": true
    },
    {
     "title": "Support the Responses API in Llama Nexus",

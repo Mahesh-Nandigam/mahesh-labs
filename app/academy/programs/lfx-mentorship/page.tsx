@@ -3,7 +3,7 @@ import s from "@/app/academy/programs/google-summer-of-code/guide.module.css";
 import { ProgramDirectory } from "@/components/program-directory";
 import { ProgramHero } from "@/components/program-hero";
 import { programTheme } from "@/components/program-icons";
-import { lfxItems, lfxMentorshipCount } from "@/lib/program-projects";
+import { lfxItems, lfxListedCount, lfxMentorshipCount } from "@/lib/program-projects";
 
 export const metadata: Metadata = {
   title: "LFX Mentorship for beginners",
@@ -47,7 +47,7 @@ export default function LfxPage() {
         items={lfxItems}
         sizeLabel="Most mentorships"
         placeholder="Search projects or skills"
-        note={`${lfxMentorshipCount} CNCF mentorships from 2025 and 2026. Checked 22 Dec 2026. Projects for 2027 are announced each term.`}
+        note={`${lfxMentorshipCount} CNCF mentorships from 2025 and 2026, plus ${lfxListedCount} listings with no mentee confirmed. Checked 22 Dec 2026. Projects for 2027 are announced each term.`}
         filters={[
           { key: "tech", label: "Skill or technology", all: "All skills", options: technologies },
           {

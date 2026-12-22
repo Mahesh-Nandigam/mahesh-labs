@@ -4,7 +4,7 @@ import { programTheme } from "@/components/program-icons";
 import { notFound } from "next/navigation";
 import { Logo } from "@/app/academy/programs/google-summer-of-code/shared";
 import s from "@/app/academy/programs/google-summer-of-code/guide.module.css";
-import { lfxProjects, termName } from "@/lib/program-projects";
+import { lfxProjects, plural, splitMentorships, termName } from "@/lib/program-projects";
 
 type Props = { params: Promise<{ project: string }> };
 
@@ -32,7 +32,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function LfxProjectPage({ params }: Props) {
   const project = await find(params);
   if (!project) notFound();
-  const count = project.mentorships.length;
+  const { past, listed } = splitMentorships(project.mentorships);
+  const heading = [
+    past.length && plural(past.length, "past mentorship"),
+    listed.length && plural(listed.length, "listing"),
+  ]
+    .filter(Boolean)
+    .join(" and ");
   return (
     <main id="main" className={`wrap ${programTheme("lfx-mentorship").hue} ${s.page}`}>
       <Link className="back-link" href="/academy/programs/lfx-mentorship/">
@@ -65,12 +71,15 @@ export default async function LfxProjectPage({ params }: Props) {
         </div>
       </div>
       <h2 className="lfx-heading">
-        {count} past {count === 1 ? "mentorship" : "mentorships"}
+        {heading}
       </h2>
       <ul className="lfx-list">
         {project.mentorships.map((item) => (
           <li key={`${item.year}-${item.term}-${item.title}`}>
-            <small>{termName(item)}</small>
+            <small>
+              {termName(item)}
+              {item.listed && " · Listed, no mentee confirmed"}
+            </small>
             <h3>{item.title}</h3>
             {item.tags.length > 0 && (
               <div className="academy-tags">

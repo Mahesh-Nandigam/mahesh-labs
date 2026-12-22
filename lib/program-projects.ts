@@ -19,34 +19,48 @@ export interface DirectoryItem {
 }
 
 export const lfxProjects = lfx;
-export const lfxMentorshipCount = lfx.reduce(
-  (sum, project) => sum + project.mentorships.length,
-  0,
-);
+type Mentorships = (typeof lfx)[number]["mentorships"];
+/** Mentorships on CNCF's roster, and posted ones it never recorded a mentee for. */
+export const splitMentorships = (items: Mentorships) => ({
+  past: items.filter((item) => !item.listed),
+  listed: items.filter((item) => item.listed),
+});
+const all = splitMentorships(lfx.flatMap((project) => project.mentorships));
+export const lfxMentorshipCount = all.past.length;
+export const lfxListedCount = all.listed.length;
 
 const months = ["", "Mar–May", "Jun–Aug", "Sep–Nov"];
 export const termName = ({ year, term }: { year: number; term: number }) =>
   `${months[term]} ${year}`;
 
-const plural = (count: number, word: string) =>
+export const plural = (count: number, word: string) =>
   `${count} ${word}${count === 1 ? "" : "s"}`;
 
-export const lfxItems: DirectoryItem[] = lfx.map((project) => ({
-  slug: project.slug,
-  name: project.name,
-  logo: project.logo,
-  description: project.description,
-  tags: project.tags.slice(0, 3),
-  facts: [plural(project.mentorships.length, "past mentorship")],
-  status: `Last mentored ${termName(project.mentorships[0])}`,
-  href: `/academy/programs/lfx-mentorship/${project.slug}/`,
-  filters: {
-    tech: project.tags,
-    term: [...new Set(project.mentorships.map(termName))],
-  },
-  last: project.last,
-  size: project.mentorships.length,
-}));
+export const lfxItems: DirectoryItem[] = lfx.map((project) => {
+  const { past, listed } = splitMentorships(project.mentorships);
+  return {
+    slug: project.slug,
+    name: project.name,
+    logo: project.logo,
+    description: project.description,
+    tags: project.tags.slice(0, 3),
+    facts: [
+      past.length
+        ? plural(past.length, "past mentorship")
+        : plural(listed.length, "listing"),
+    ],
+    status: past.length
+      ? `Last mentored ${termName(past[0])}`
+      : `Listed ${termName(listed[0])}`,
+    href: `/academy/programs/lfx-mentorship/${project.slug}/`,
+    filters: {
+      tech: project.tags,
+      term: [...new Set(past.map(termName))],
+    },
+    last: project.last,
+    size: past.length,
+  };
+});
 
 const stars = new Intl.NumberFormat("en", { notation: "compact" });
 
